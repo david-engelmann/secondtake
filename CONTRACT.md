@@ -24258,3 +24258,92 @@ ST-61. The CodeRabbit disposition
   name, untouched, as it has stood
   since the fifty-second round's
   repair record.
+- ST-318. The base gate ran whole on
+  main
+  9eca696f4731cb31e3da6550e4ac37836ca224f5,
+  on the counted launch serialized
+  under this lane's own lock
+  (~/workspace/retro-line/st54-lane.lock),
+  acquired 2026-11-29T16:40:41Z and
+  released 2026-11-29T16:54:46Z, every
+  segment at exit 0 on its first
+  attempt within the launch. The
+  lane-lock form stands on the IP-130
+  precedent, and the switch and its
+  reason are stated plainly: the
+  shared build slot stood held by a
+  sibling lane's live payload, a muda
+  realistic driver whose python stood
+  in the process table, with a
+  flighttape closure gate queued
+  behind it; the patient holder
+  variant launched
+  2026-11-29T15:50:58Z and queued for
+  thirteen minutes with the holder's
+  payload mid-run and the second gate
+  still ahead, and the queued launch
+  was stopped by exact PID before it
+  ever acquired the slot, no segment
+  having run under it. The gate's
+  first launch under the lane lock,
+  begun 2026-11-29T16:03:42Z, banked
+  the scan, the format check, clippy,
+  the cargo suite, the release build,
+  both batteries, the realistic
+  battery, and the differential
+  harness, every segment at exit 0 on
+  its first attempt, and was killed
+  mid-run by a runtime restart at
+  about 2026-11-29T16:38Z during the
+  pin segment; it counts nowhere as a
+  gate, and the counted launch is the
+  second. The worktree is the pristine
+  fresh extraction of the base tree
+  af47ab6ceb245527ff5bccaecba96a9fcb9a25fc
+  through the API, verified 84 of 84
+  against that tree's manifest with no
+  extras, as ST-317 records. The
+  codepoint scan stands at U+2014 = 0
+  and U+2013 = 0 over the worktree's
+  sources, the scan's planted control
+  counted first in the append tool's
+  own form. The format check stands
+  clean at exit 0 with an empty log.
+  Clippy stands clean at exit 0 with
+  no warnings under -D warnings. The
+  cargo suite stands at 41 tests,
+  paired as 2 library, 0 binary, 22
+  compare, 17 judge, and 0 doc: the
+  compare and judge suites stand as
+  they have stood, and the library
+  suite carries two unit tests where
+  the pre-fold tree carried none,
+  cli::tests::fsdecode_and_fsencode_roundtrip_surrogateescape_and_utf8
+  and
+  cli::tests::windows_normpath_preserves_drive_and_unc_roots,
+  the cross-platform branch's own
+  tests landed with the fold, so the
+  pairing is stated as measured at 41
+  and not in the fifty-third round's
+  figure of 39. The release binary
+  stands at md5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  this round's target path, 822,232
+  bytes, stated as measured: it does
+  not stand at the fifty-third round's
+  d71227c59a09908659318f4b8c3facd6,
+  and the reason stands on the record
+  in ST-317, the folded Cargo.toml at
+  blob
+  970927b92afccd0e8e0042c2d55b448d6e0feadb
+  carrying the release profile, thin
+  LTO with symbol stripping, where the
+  pre-fold manifest carried none, the
+  banked fifty-third round binary
+  standing at
+  d71227c59a09908659318f4b8c3facd6 and
+  1,084,352 bytes at its own target
+  path. The figure is build-path
+  scoped, and the battery that follows
+  compares the two builds' behavior
+  cell for cell, not their bytes.
