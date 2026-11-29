@@ -23117,3 +23117,75 @@ ST-61. The CodeRabbit disposition
   before the append. ST-55(a) stays
   open, carried by name into the
   fifty-third round.
+- ST-310. Repair record for ST-304,
+  appended after the round's closure
+  on the fifty-second round's own
+  gate, the original item standing
+  unrewritten. The gate's standards
+  axis names one defect in item prose,
+  touching no executed figure: the
+  standards review's Minor F-1. The
+  spec axis returned PASS with no
+  findings and the red team returned
+  APPROVE with no findings at any
+  grade, every limb executed at its
+  own hand; the one defect is this
+  record's to correct. ST-304 states
+  the fifty-first round's gate in
+  these words: "The spec axis returned
+  REPAIR at 10,882 bytes with one
+  Minor, the body's summary of the
+  fiftieth round's post-closure record
+  stating that body's appendix at
+  offset 124 against the true offset
+  17,974 spanning 398, discharged by
+  the owner's landing body patch." The
+  attribution is false. The spec
+  fidelity review's Minor F-1, read
+  whole at this repair's hand, names
+  one statement and no other: the
+  Attempt history section of pull
+  request 84's own body, which states
+  "the appendix pair substituted with
+  the solved figures at offset 124
+  spanning 425". The offset 124 is
+  false against that same body, whose
+  appendix stands at offset 17,786
+  spanning 425, as that body's own
+  Step 0 statement of the same pair
+  also states. The standards review's
+  Minor F-2 and the red team's Minor
+  F-1 grade the identical statement in
+  the identical terms, and the spec
+  delta review names it "the same body
+  figure" as standards F-2. No report
+  of the fifty-first round's gate
+  attaches the figure 124 to any
+  statement about the fiftieth round's
+  body. The pair offset 17,974
+  spanning 398 is pull request 82's
+  own appendix pair: it stands true as
+  stated wherever the record states
+  it, the spec review mentions it only
+  in passing while grading pull
+  request 82's settlement, and it was
+  never the subject of any finding.
+  Only the attribution in ST-304's
+  sentence is false, and it stands
+  corrected here: the spec axis's
+  Minor concerned pull request 84's
+  own Attempt history sentence and
+  pull request 84's own appendix pair,
+  the stated offset 124 spanning 425
+  against the true offset 17,786
+  spanning 425. No figure the gate
+  rests on derives from the
+  misdescription, as the standards
+  review itself grades, and ST-304's
+  treatment of the gate's other
+  findings stands accurate at that
+  review's hand. This record stands
+  outside the Status range of ST-1 to
+  ST-308 that ST-308 states, as ST-309
+  does. ST-55(a) stays open, carried
+  by name into the fifty-third round.
