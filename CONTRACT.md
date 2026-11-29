@@ -22765,3 +22765,74 @@ ST-61. The CodeRabbit disposition
   closure. ST-55(a) stays open,
   carried by name into the fifty-third
   round.
+- ST-305. The base gate ran whole on
+  the Round 51 final tree, main at
+  2ec5ca85c3bea47d863b5917326f562be4da729f
+  with tree
+  23e690f9f29c9a8c28c3e63d4ee6acde6b12d4f1,
+  in the Round 52 worktree staged
+  fresh for this round and verified
+  blob for blob against that tree's
+  manifest before the gate relied on
+  it, 25 of 25 with no extras, its
+  files hardlinked from the
+  fifty-first round's closure
+  authoring staging, whose files are
+  this tree's files by construction,
+  ST-302 and ST-303 having been
+  appended there, the base manifest
+  differing from the fifty-first
+  round's closure tree manifest in
+  CONTRACT.md alone. The launch
+  history stands disclosed here whole:
+  the gate did not hold the shared
+  build slot for this round. Its first
+  launch, begun 2026-11-29T08:37:27Z
+  under the slot, was killed queued at
+  this lane's hand at
+  2026-11-29T08:55:09Z after about
+  eighteen minutes behind a
+  verified-live progressing hold, the
+  muda Round 35 red team's gate, and
+  it counts nowhere, no segment run
+  and no figure produced, the slot
+  standing free at the kill's own
+  check with the holder and both
+  fellow waiters gone in the same
+  window. Its second launch, begun
+  2026-11-29T08:55:33Z under the slot
+  on the free slot, queued again
+  behind the same red team's
+  relaunched gate, verified live and
+  progressing, and was killed queued
+  at this lane's hand at
+  2026-11-29T08:58:54Z, counting
+  nowhere likewise. On the owner's
+  scoped ruling the gate then ran
+  serialized under this lane's own
+  lock on the IP-130 precedent: its
+  third launch, begun
+  2026-11-29T08:59:10Z, held the lane
+  lock from 2026-11-29T08:59:10Z to
+  2026-11-29T09:25:26Z, ran whole in
+  one sitting, and counts once, every
+  segment at exit 0 on its first
+  attempt within the launch. The
+  worktree's own codepoint scan reads
+  U+2014 = 0 and U+2013 = 0. cargo fmt
+  stands clean at exit 0 with an empty
+  log. Clippy stands clean at exit 0
+  with no warnings under -D warnings.
+  The cargo suite stands paired at 39
+  tests, 0 library unit tests, 0
+  binary unit tests, 22 compare tests,
+  17 judge tests, and 0 doc tests,
+  every suite ok and none failed or
+  ignored. The release binary stands
+  at md5
+  d71227c59a09908659318f4b8c3facd6 at
+  this round's own target path and at
+  the banked Round 51 target path
+  alike, the figure build-path scoped,
+  standing as it has stood since Round
+  16.
