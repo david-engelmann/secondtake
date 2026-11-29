@@ -22457,3 +22457,47 @@ ST-61. The CodeRabbit disposition
   before the append. ST-55(a) stays
   open, carried by name into the
   fifty-second round.
+- ST-303. Repair record for ST-298,
+  appended after the round's closure
+  on the fifty-first round's own gate,
+  the original item standing
+  unrewritten. The gate's two read
+  axes name one defect between them in
+  item prose, touching no executed
+  figure: the standards review's Minor
+  F-1, the spec fidelity review's
+  observation O-1 naming the same
+  fact. ST-298 states the queue
+  weather its first base gate launch
+  waited behind: "the muda Round 35
+  realistic holding since
+  2026-11-28T02:48Z and building fresh
+  corpus teams at this lane's checks".
+  The date is false by one day. The
+  muda Round 35 realistic's own driver
+  log, read firsthand at this repair's
+  hand, records the driver launch at
+  2026-11-29T01:53:13Z and its fresh
+  launch 2 at 2026-11-29T02:48:08Z,
+  the run this round's base gate
+  queued behind from
+  2026-11-29T03:29:57Z; the Round 35
+  lane itself was seated after the
+  muda fold merged at
+  2026-11-29T00:27:50Z, and no Round
+  35 realistic existed on 2026-11-28.
+  This round's own attempt record and
+  its pull request body state the hold
+  at 2026-11-29T02:48Z, and they stand
+  true. Only the date in ST-298 is
+  false, and it stands corrected here:
+  the hold began 2026-11-29T02:48Z.
+  The launch it decorates counts
+  nowhere, as ST-298 itself states and
+  as the gate graded it, and no figure
+  in the round derives from the date.
+  This record stands outside the
+  Status range of ST-1 to ST-301 that
+  ST-301 states, as ST-302 does.
+  ST-55(a) stays open, carried by name
+  into the fifty-second round.
