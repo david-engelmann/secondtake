@@ -240,9 +240,7 @@ pub fn normalize_path_display(units: &[u16]) -> Vec<u16> {
     let backslash = '\\' as u16;
     let is_sep = |unit: &u16| *unit == slash || (cfg!(windows) && *unit == backslash);
     let absolute = units.first().is_some_and(is_sep);
-    let double = absolute
-        && units.get(1).is_some_and(is_sep)
-        && !units.get(2).is_some_and(is_sep);
+    let double = absolute && units.get(1).is_some_and(is_sep) && !units.get(2).is_some_and(is_sep);
     let mut parts: Vec<&[u16]> = Vec::new();
     for part in units.split(is_sep) {
         if part.is_empty() || part == ['.' as u16] {
