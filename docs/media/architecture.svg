@@ -30,8 +30,8 @@
   <text x="298" y="189" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">user message text</text>
   <text x="298" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">Compute Canonical Form 1</text>
   <text x="298" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">SHA-256 task key</text>
-  <text x="298" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">1:1 -&gt; pairs[]; 1:N -&gt;</text>
-  <text x="298" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">ambiguous[]</text>
+  <text x="298" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">1:1 -&gt; pairs[]; 1:0 / 0:1 -&gt;</text>
+  <text x="298" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">unmatched; N:M -&gt; ambiguous[]</text>
   <rect x="555" y="94" width="225" height="174" rx="10" fill="#111827" stroke="#334155" stroke-width="1.8"/>
   <text x="569" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#F8FAFC">3. Four-Axis Scoring</text>
   <text x="569" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">1. Cost (input + output tokens)</text>
