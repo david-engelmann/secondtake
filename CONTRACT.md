@@ -24976,3 +24976,40 @@ ST-61. The CodeRabbit disposition
   attempt, the converted fixture
   byte-identical to the oracle fixture
   tape.
+- ST-326. The realistic battery stands
+  at 160 steps with 0 problems on the
+  base gate's counted launch, in the
+  ST-183 decomposition as corrected by
+  ST-260: the proposals and the
+  judgment statuses are counted over
+  the 148 compare events, the 12
+  refusal steps standing outside the
+  decomposition. The proposals stand
+  at keep 60, revert 34, abstain 32,
+  and tune 22, summing to 148; the
+  judgment statuses stand at
+  not_consulted 88, judged 40, and
+  abstained 20, summing to 148. The
+  differential harness stands at 33
+  cases with 0 problems, the Rust
+  compare held to the Python it
+  replaced over the synthetic tape
+  sets, case for case. The round total
+  stands at 261, traced from its
+  parts: 34 battery cells on the fresh
+  build, 34 battery cells on the
+  banked build, 160 realistic steps,
+  and 33 differential cases. The
+  verification family therefore stands
+  whole on the folded main exactly as
+  it stood in the fifty-fourth round,
+  the cargo pairing at 41 with the
+  cross-platform branch's two library
+  tests and the release binary's
+  digest under the folded release
+  profile standing reproduced at this
+  round's own paths, the battery's
+  cell-for-cell agreement across the
+  two builds standing as the
+  behavioral evidence that the folded
+  surface moves no outcome.
