@@ -21857,3 +21857,260 @@ ST-61. The CodeRabbit disposition
   before the append. ST-55(a) stays
   open, carried by name into the
   fifty-first round.
+- ST-297. Round 51 opens with the
+  read-back of pull request 82, the
+  Round 50 pull request, read whole at
+  this round's hand through the API:
+  the pull request itself, its six
+  commits, its three issue comments,
+  its reviews and review comments
+  (none stand), its Actions runs on
+  its head, its queue pull request,
+  and main at the merge. Pull request
+  82, titled "refine: secondtake Round
+  50, ST-291 to ST-295" at 45 chars,
+  stands merged: the Trunk queue
+  squash-merged it at
+  2026-11-29T02:55:01Z as
+  aab76fcd273b7434be0364ef387fe8dee515b795,
+  whose tree
+  82b9e337a5c13412425046e01e506e7abf76640a
+  equals the reviewed tree byte for
+  byte, its single parent the Round 49
+  merge
+  7c0e9e7460b49eb9bcca3a6505326ba1da9c3ec4,
+  and main stands at that commit with
+  25 blobs, CONTRACT.md at 773,211
+  bytes at blob
+  f9babb941ddd9a7660846ab8ea6148629420d749,
+  and the README at blob
+  86abf831d87e94f77dec53024cc482b0fc2f8058
+  with its rounds line at 50 of 100.
+  The chain stands as the gate read
+  it: ST-291 in
+  7fad008e07a80707a77accc035ca7397a5ea8563
+  at contract 761,082 bytes on
+  CONTRACT.md alone, ST-292 in
+  05a7358b74e64f249ad95d998b8d0d2458a59e3a
+  at 763,304 on CONTRACT.md alone,
+  ST-293 in
+  6a39dc98fd9a70ce90bd3bbc7420537164481391
+  at 765,452 on CONTRACT.md alone,
+  ST-294 in
+  26c5511416663ab49a15eb60e566a1f452c704d0
+  at 766,691 on CONTRACT.md alone, the
+  closure ST-295 in
+  3aaf5da3b5c424d1c02ca6b55f5da1e2c553e3eb
+  at 769,735 on CONTRACT.md and
+  README.md with closure tree
+  9c2b77842e6707545644961138adaf06d146b0e8,
+  contract blob
+  585a51388248bbdf1d324f059a83794eeb966237,
+  and README blob 86abf831, and the
+  post-closure record ST-296 in
+  2e5538c68902a3fc47b3c7b7a499958231f2efa9
+  at 773,211 on CONTRACT.md alone, the
+  Signed-off-by trailer standing on
+  all six. Hosted CI stands green on
+  the head: push run 46212188186,
+  dynamic run 46212247386, and
+  pull_request run 46212249919, each
+  completed success. The body stands
+  at 18,372 chars in its final form:
+  the lane's authored body at 17,386
+  chars, extended by the owner's gate
+  record appended at landing ahead of
+  the appendix, the record standing at
+  offset 16,988 where the appendix
+  stood in the authored body, to the
+  18,372 that stands. The bot's
+  release-notes appendix stands on the
+  body at this read, at offset 17,974
+  spanning 398 chars and running to
+  the body's end exactly, preserved
+  byte for byte through the landing
+  append, the pair recomputed here
+  under the gate record's own charge,
+  the appendix in the lane's authored
+  body having stood at offset 16,988
+  spanning the same 398, the pair in
+  each form summing to its body's
+  whole length exactly. The census
+  stands at this read at three issue
+  comments, no reviews, and no review
+  comments, each read to its end, the
+  same census the owner's landing read
+  took. The Trunk note 7248938468,
+  created 2026-11-29T01:40:21Z, stands
+  in its merged form at 113 chars, its
+  last edit the merge's own at
+  2026-11-29T02:55:04Z. The owner's
+  enqueue comment 7249653025, the bare
+  merge command at 12 chars, created
+  2026-11-29T02:47:51Z and never
+  edited, stands as the last comment
+  created. The queue pull request 83
+  stands closed unmerged, created
+  2026-11-29T02:54:30Z and closed
+  2026-11-29T02:54:54Z on its queue
+  branch
+  trunk-merge/pr-82/c5acf591-c07f-4c23-bd01-5d9b4c9bdbec.
+  The CodeRabbit shell 7248940359
+  stands settled at its true final
+  form of 11,259 chars at this read
+  under the body's charge, created
+  2026-11-29T01:40:32Z and last edited
+  2026-11-29T02:47:53Z, before the
+  merge and not edited at or after it:
+  it stood at 12,846 chars at the
+  build lane's read, last edited
+  2026-11-29T01:42:01Z, and at 11,257
+  at the review lanes' reads after its
+  re-render at 2026-11-29T01:47:10Z,
+  the figure the owner's landing read
+  took at 11,259 standing unchanged at
+  this read, where it stands final. It
+  records that no actionable comments
+  were generated in the recent review,
+  and no review and no review comment
+  stands on the pull request. Its
+  walkthrough stands in three rows
+  over CONTRACT.md and README.md and
+  is accurate, the first row carrying
+  the Round 49 read-back, the second
+  the Round 50 base gate and
+  verification, and the third the
+  Round 50 closure and post-closure
+  checks with the README's move from
+  49 to 50 of 100. Its change
+  assessment stands pinned to
+  2e5538c68902a3fc47b3c7b7a499958231f2efa9
+  as source and covered commit at kind
+  reviewed, effort 2 (Simple) at about
+  ten minutes, priority p3, Change
+  type Other. Its merge risk stands
+  Minimal up to 2e553, its prose
+  noting the change has no runtime
+  impact and no merge-blocking risk.
+  Its pre-merge checks stand at four
+  passed and none inconclusive in this
+  final form: the Title check stands
+  Passed, its explanation still
+  holding that the title does not
+  describe the main change and is
+  partially related, the same check
+  the build lane's read found
+  inconclusive, its proposed rewrite
+  disposed on the pull request's body
+  with its reason stated and no reply
+  posted, the title standing in the
+  line's standing shape; and the
+  Description, Linked Issues, and Out
+  of Scope Changes checks passed as
+  skipped. Its finishing touches stand
+  unticked, and no "Addressed in
+  commit" line stands anywhere on the
+  pull request. The Round 50 gate
+  grades as follows, from exactly the
+  three reports on disk read at this
+  round's hand, the reports home
+  holding exactly three files, counted
+  at this hand. The spec axis returned
+  PASS at 13,173 bytes with no
+  findings at any grade and two
+  observations below severity: the
+  first recording a ten-second
+  disagreement over the base gate's
+  second launch's start,
+  2026-11-29T00:39:50Z in the attempt
+  file against 2026-11-29T00:40:00Z in
+  ST-292 and the body, over a launch
+  that counts nowhere and from which
+  no figure derives, no repair owed;
+  and the second recording the shell's
+  re-render after the build lane's
+  read, the moment-bound mechanism
+  working as designed with the true
+  final form charged to this round and
+  settled above. The standards axis
+  returned APPROVE at 9,061 bytes with
+  no findings at Minor or above and
+  one observation below severity, the
+  shell's same re-render,
+  moment-bounded in the body and
+  charged to this round. The red team
+  returned APPROVE at 16,031 bytes
+  with every limb executed at its own
+  hand and none stood down, and no
+  findings at any grade, its binary
+  digest d71227c5 reproduced outright
+  at both its target paths, its chain
+  digest standing at 18c839da0d at its
+  own oracle root against the lane's
+  bcf09df45e at the fiftieth round's,
+  the split structure matching
+  exactly. The gate stands FULLY
+  CLEAN, and no charge from that gate
+  stands open. The storefront's item 3
+  stands PASSING outright at this
+  read: the repository description,
+  the README's lede, and the
+  Cargo.toml description stand
+  byte-identical, the shared
+  description ST-51 settled, verified
+  at this round's hand. The
+  tape-format pin stands verified at
+  this round's hand before any item
+  prints it, against its object in the
+  flighttape clone:
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  is a commit there, its tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e
+  holding exactly 50 blobs, and the
+  false form 74a83298cfd9 answers no
+  object in the same store. The device
+  file /dev/full stands probed in this
+  lane's own opening process tree: it
+  stands as the genuine character
+  device 1,7, its writes failing with
+  no space on the device, the same
+  posture the forty-ninth and fiftieth
+  rounds' lanes probed in their own
+  trees, the posture session-variable
+  exactly as the line's record
+  describes; no cell in this round's
+  harness, oracle, or port sources
+  references it, searched at this
+  lane's hand, so no figure this round
+  is contracted from it. Antigravity's
+  pull requests 72 and 73 stand open
+  at this read on their own branches,
+  pull request 72 on
+  antigravity/launch-hygiene at
+  c046d2d15771 and pull request 73 on
+  antigravity/cross-platform-ci at
+  fcede6ab0809, the seventy-third's
+  head at exactly the head the
+  forty-ninth and fiftieth rounds'
+  lanes and their red teams read, the
+  other workstream's fold pull
+  requests under the takeover, read
+  only and untouched by this line,
+  their side standing down on
+  CONTRACT.md and README.md in every
+  notice naming this repository, as
+  this round's coordination read
+  verified whole before building. The
+  branch refine/st-round51 stands
+  created at the base
+  aab76fcd273b7434be0364ef387fe8dee515b795
+  and read back at this hand. The
+  verification family follows on this
+  base: the base gate whole on
+  aab76fcd273b7434be0364ef387fe8dee515b795,
+  the resolver band with the pin suite
+  and the golden, the realistic run
+  and the differential, then the
+  closure. ST-55(a) stays open,
+  carried by name into the
+  fifty-second round.
