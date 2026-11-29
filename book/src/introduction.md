@@ -30,6 +30,8 @@ Secondtake compares two sets of flighttape tapes, the runs recorded before a set
 curl -fsSL https://raw.githubusercontent.com/david-engelmann/secondtake/main/install.sh | sh
 ```
 
+The installer resolves the latest GitHub release and downloads its checksum-verified archive. No release has been published yet; the first release follows the launch release sequence, so until it lands, build from source below.
+
 ### Build from Source
 
 ```sh

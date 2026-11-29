@@ -28,8 +28,10 @@ Welcome to the documentation suite for `secondtake`, the matched-pair regression
 
 ## Distribution, Containers, Manual Page, and Reproducible Benchmarks
 
-- **Unix Installer**: [`../install.sh`](../install.sh) (`curl -fsSL https://raw.githubusercontent.com/david-engelmann/secondtake/main/install.sh | sh`)
-- **Windows PowerShell Installer**: [`../install.ps1`](../install.ps1) (`irm https://raw.githubusercontent.com/david-engelmann/secondtake/main/install.ps1 | iex`)
+- **Unix Installer**: [`../install.sh`](../install.sh) (`curl -fsSL https://raw.githubusercontent.com/david-engelmann/secondtake/main/install.sh | sh`); the script resolves the latest GitHub release and installs its checksum-verified archive
+- **Windows PowerShell Installer**: [`../install.ps1`](../install.ps1) (`irm https://raw.githubusercontent.com/david-engelmann/secondtake/main/install.ps1 | iex`); the script resolves the latest GitHub release and installs its checksum-verified archive
 - **Manual Page**: [`../man/secondtake.1`](../man/secondtake.1) (`man ./man/secondtake.1`)
 - **Container Image**: [`../Dockerfile`](../Dockerfile) (`docker build -t secondtake:local .`)
 - **Reproducible Scale Benchmark**: [`../scripts/bench.py`](../scripts/bench.py) (`python3 scripts/bench.py`)
+
+No GitHub release has been published yet; the first release follows the launch release sequence, so until it lands the one-line installers have no archive to fetch.
