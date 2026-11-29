@@ -22114,3 +22114,67 @@ ST-61. The CodeRabbit disposition
   closure. ST-55(a) stays open,
   carried by name into the
   fifty-second round.
+- ST-298. The base gate ran whole on
+  the Round 50 final tree, main at
+  aab76fcd273b7434be0364ef387fe8dee515b795
+  with tree
+  82b9e337a5c13412425046e01e506e7abf76640a,
+  in the Round 51 worktree staged
+  fresh for this round and verified
+  blob for blob against that tree's
+  manifest before the gate relied on
+  it, 25 of 25 with no extras, its
+  files hardlinked from the fiftieth
+  round's closure authoring staging,
+  whose files are this tree's files by
+  construction, ST-296 having been
+  appended there, the base manifest
+  differing from the fiftieth round's
+  closure tree manifest in CONTRACT.md
+  alone. The launch history stands
+  disclosed here whole: the gate did
+  not hold the shared build slot for
+  this round. Its first launch, begun
+  2026-11-29T03:29:57Z under the slot,
+  was killed queued at this lane's
+  hand at 2026-11-29T03:45:11Z after
+  about fifteen minutes behind
+  verified-live progressing holds, the
+  muda Round 35 realistic holding
+  since 2026-11-28T02:48Z and building
+  fresh corpus teams at this lane's
+  checks with the onrecord Round 34
+  closure gate, the touchstone Round
+  45 head gate, the tetlock Round 37
+  chain, and the bluepencil Round 53
+  run queued ahead, and it counts
+  nowhere, no segment run and no
+  figure produced. On the owner's
+  scoped ruling the gate then ran
+  serialized under this lane's own
+  lock on the IP-130 precedent: its
+  second launch, begun
+  2026-11-29T03:45Z, held the lane
+  lock from 2026-11-29T03:45:38Z to
+  2026-11-29T04:05:25Z, ran whole in
+  one sitting, and counts once, every
+  segment at exit 0 on its first
+  attempt within the launch. The
+  worktree's own codepoint scan reads
+  U+2014 = 0 and U+2013 = 0. cargo fmt
+  stands clean at exit 0 with an empty
+  log. Clippy stands clean at exit 0
+  with no warnings under -D warnings.
+  The cargo suite stands paired at 39
+  tests, 0 library unit tests, 0
+  binary unit tests, 22 compare tests,
+  17 judge tests, and 0 doc tests,
+  every suite ok and none failed or
+  ignored. The release binary stands
+  at md5
+  d71227c59a09908659318f4b8c3facd6 at
+  this round's own target path and at
+  the banked Round 50 target path
+  alike, the figure build-path scoped,
+  standing as it has stood since Round
+  16.
