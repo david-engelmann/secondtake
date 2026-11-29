@@ -24871,3 +24871,60 @@ ST-61. The CodeRabbit disposition
   name, untouched, as it has stood
   since the fifty-second round's
   repair record.
+- ST-324. The base gate ran whole on
+  main
+  ef2fe63b175c3ed005c6845a7ddc395738cbf402,
+  on its counted first launch
+  serialized under the shared build
+  slot by the patient holder, the
+  launch begun 2026-11-29T21:23:46Z,
+  the slot acquired
+  2026-11-29T21:32:43Z after a
+  nine-minute queue behind a sibling
+  lane's live hold, the muda Round 36
+  lane's differential driver, verified
+  progressing at its own close (14
+  cases, 240 steps, 0 failures) before
+  the slot turned over, and released
+  2026-11-29T22:04:41Z, every segment
+  at exit 0 on its first attempt
+  within the launch and no segment
+  exhausting its bound. The worktree
+  is the pristine fresh extraction of
+  the base tree
+  e812dbacbcc5bfb10d0178b90e0f4d0a45d350e8
+  through the API, verified 84 of 84
+  against that tree's manifest with no
+  extras, as ST-323 records. The
+  codepoint scan stands at U+2014 = 0
+  and U+2013 = 0 over the worktree's
+  sources, run by the repository's own
+  scripts/codepoint_scan.py. The
+  format check stands clean at exit 0
+  with an empty log. Clippy stands
+  clean at exit 0 with no warnings
+  under -D warnings. The cargo suite
+  stands at 41 tests, paired as 2
+  library, 0 binary, 22 compare, 17
+  judge, and 0 doc: the compare and
+  judge suites stand as they have
+  stood, and the library suite carries
+  the cross-platform branch's two unit
+  tests landed with the fold,
+  cli::tests::fsdecode_and_fsencode_roundtrip_surrogateescape_and_utf8
+  at src/cli.rs:1263 and
+  cli::tests::windows_normpath_preserves_drive_and_unc_roots
+  at src/cli.rs:1238, the pairing
+  stated as measured at 41. The
+  release binary stands at md5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  this round's target path, 822,232
+  bytes, under the folded manifest's
+  release profile, standing equal to
+  the banked fifty-fourth round binary
+  at its own target path, md5sum taken
+  on both in the gate itself, the
+  figure build-path scoped as ever,
+  and the battery that follows
+  compares the two builds' behavior
+  cell for cell, not their bytes.
