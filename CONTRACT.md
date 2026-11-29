@@ -24347,3 +24347,50 @@ ST-61. The CodeRabbit disposition
   scoped, and the battery that follows
   compares the two builds' behavior
   cell for cell, not their bytes.
+- ST-319. The resolver band, the pin
+  suite, and the golden stand as
+  follows, all on the base gate's
+  counted launch as ST-318 records it.
+  The battery stands at 34 cells with
+  0 problems on the fresh build and 34
+  cells with 0 problems on the banked
+  fifty-third round build, the two
+  builds compared cell for cell across
+  the judge band, the symlink
+  remainder cells, the chain cells,
+  and the remeet cells. The confidence
+  floor stands probed exact: the cell
+  judged at 0.6 stands judged, the
+  cell at 0.600001 stands judged to
+  revert, and the cell at 0.599999
+  stands abstained below the floor,
+  the three figures standing in the
+  battery's own cell lines. The chain
+  digest stands at 27d80cd409,
+  root-scoped to this round's own
+  oracle root and stated so, standing
+  identically on both builds' runs as
+  an oracle-side figure must; the S5
+  digest stands run-scoped on the
+  oracle side at daeb952836 on the
+  fresh build's run and 91a160fb3b on
+  the banked build's run. The pin
+  suite stands at 241 tests over its
+  19 result lines in its
+  memory-fitting form (jobs 2,
+  test-threads 2), with the screen
+  standing at 13 among them in
+  tests/screen.rs, the pin standing at
+  flighttape
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  as ST-317 verifies it, its staging
+  verified blob for blob at 50 of 50
+  against tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e.
+  The golden stands whole by its
+  digest alone: 1,663 bytes at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the convert and verify runs both at
+  exit 0, the converted fixture
+  byte-identical to the oracle fixture
+  tape.
