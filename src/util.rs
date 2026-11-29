@@ -231,13 +231,20 @@ pub fn stderr_render(units: &[u16]) -> String {
 /// components drop, duplicate slashes collapse (a
 /// leading pair of slashes is preserved), a trailing
 /// slash drops, and an empty result is a dot. Dot-dot
-/// components are kept; nothing is resolved.
+/// components are kept; nothing is resolved. On
+/// Windows a backslash is a separator as well, so a
+/// spelling with a trailing backslash or a trailing
+/// backslash-dot strips the same way.
 pub fn normalize_path_display(units: &[u16]) -> Vec<u16> {
     let slash = '/' as u16;
-    let absolute = units.first() == Some(&slash);
-    let double = absolute && units.get(1) == Some(&slash) && units.get(2) != Some(&slash);
+    let backslash = '\\' as u16;
+    let is_sep = |unit: &u16| *unit == slash || (cfg!(windows) && *unit == backslash);
+    let absolute = units.first().map_or(false, |unit| is_sep(unit));
+    let double = absolute
+        && units.get(1).map_or(false, |unit| is_sep(unit))
+        && !units.get(2).map_or(false, |unit| is_sep(unit));
     let mut parts: Vec<&[u16]> = Vec::new();
-    for part in units.split(|unit| *unit == slash) {
+    for part in units.split(|unit| is_sep(unit)) {
         if part.is_empty() || part == ['.' as u16] {
             continue;
         }

@@ -7,8 +7,8 @@
 //! replayable or live `jev-1.13.0` judge (`--judge`).
 //!
 //! ```text
-//! let registration = secondtake::load_registration(reg_bytes)?;
-//! let report = secondtake::compare(&before_dir, &after_dir, &registration, None)?;
+//! let registration = secondtake::load_registration(reg_path, "registration.json")?;
+//! let report = secondtake::compare(before_dir, "before", after_dir, "after", &registration, None)?;
 //! ```
 
 pub mod cli;
