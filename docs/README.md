@@ -16,10 +16,10 @@ Welcome to the documentation suite for `secondtake`, the matched-pair regression
 | [Operator & Integrator Guide](GUIDE.md) | Prompt & eval engineers | Installation, `compare` CLI, registration schema, Canonical Form 1 task-key pairing, JEV live/replay judge |
 | [Technical Architecture](ARCHITECTURE.md) | Systems engineers & contributors | Four-axis behavioral scoring, margin bands, one-regression decision card, write-isolation guard |
 | [Wire Formats & Schemas](FORMATS.md) | Integrators & CI authors | `registration.json`, `judgments.json`, `comparison.json` field contracts, exit codes `0`/`1`/`2` |
-| [Ecosystem Comparison](COMPARISON.md) | Evaluators & leads | How `secondtake` differs from ad-hoc vibe evals, Promptfoo/Braintrust, and `flighttape compare` |
-| [Performance & Scale](PERFORMANCE.md) | Infrastructure teams | Measured benchmarks up to `500` tapes / `250` matched pairs (`87.32 ms`, `5,726` tapes/sec) |
-| [Frequently Asked Questions](FAQ.md) | All users | Pre-registration rationale, `ambiguous` vs `unmatched` pairs, `JEV_CALL` live protocol, `flighttape` dependency |
-| [Storefront README Draft](STOREFRONT_README_DRAFT.md) | Maintainers & Muse seat | Drop-in visual storefront upgrade aligned with Round 45 (`45 of 100`) |
+| [Ecosystem Comparison](COMPARISON.md) | Evaluators & leads | How `secondtake` differs from ad-hoc vibe evals, general eval frameworks, and `flighttape compare` |
+| [Performance & Scale](PERFORMANCE.md) | Infrastructure teams | Measured benchmarks up to `500` tapes / `250` matched pairs (`160.72 ms`, `3,111` tapes/sec) |
+| [Frequently Asked Questions](FAQ.md) | All users | Pre-registration rationale, `ambiguous` vs `unmatched` pairs, when the judge is consulted |
+| [Storefront README Draft](STOREFRONT_README_DRAFT.md) | Maintainers & Muse seat | Drop-in visual storefront upgrade aligned with Round 51 (`51 of 100`) |
 
 ## Machine-Readable Contracts
 

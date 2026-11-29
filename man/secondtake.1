@@ -50,6 +50,8 @@ Comparison succeeded and JSON report was emitted.
 .TP
 .B 1
 Invalid registration, unreadable directory, judge error, or I/O refusal.
+A path that cannot be resolved (deleted working directory or symlink
+loop) also exits 1, silently.
 .TP
 .B 2
 Command-line usage error.

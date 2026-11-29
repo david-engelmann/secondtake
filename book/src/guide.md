@@ -85,9 +85,7 @@ Every comparison requires `--registration <path>` pointing to a JSON object writ
 
 ### Fields and Defaults
 
-- `change` (required): Non-empty single-line UTF-8 string naming the setup change (`
-`, `
-`, `	`, ASCII control characters `< 0x20`, `0x7F`, `U+0085`, `U+2028`, and `U+2029` are refused).
+- `change` (required): Non-empty single-line UTF-8 string naming the setup change (`\n`, `\r`, `\t`, ASCII control characters `< 0x20`, `0x7F`, `U+0085`, `U+2028`, and `U+2029` are refused).
 - `date` (required): Non-empty single-line UTF-8 string recording the registration date (conventionally `YYYY-MM-DD`).
 - `margins` (optional, or `null`): Object overriding one or more non-negative numeric regression margins. Unknown keys inside `margins` are refused immediately. Defaults when omitted:
   - `cost_pct`: `10` (percent increase allowed)
@@ -164,16 +162,12 @@ When invoked with `--judge live`, `secondtake` reads the `JEV_CALL` environment 
    ```sh
    python3 "$JEV_CALL" --state "<card>" --labels "keep,tune,revert,abstain"
    ```
-2. **Severity score call** (appends `
-
-Rate the severity of the tradeoff between the measures that improved and the measure that regressed, on the scale given.` to `<card>`):
+2. **Severity score call** (appends `\n\nRate the severity of the tradeoff between the measures that improved and the measure that regressed, on the scale given.` to `<card>`):
    ```sh
    python3 "$JEV_CALL" --state "<card + severity framing>" \
      --labels "keep,tune,revert,abstain" --question-type score
    ```
-3. **Match-confidence score call** (appends `
-
-Rate the confidence that the matched pairs compare like with like, given the ambiguous, unmatched, and excluded counts, on the scale given.` to `<card>`):
+3. **Match-confidence score call** (appends `\n\nRate the confidence that the matched pairs compare like with like, given the ambiguous, unmatched, and excluded counts, on the scale given.` to `<card>`):
    ```sh
    python3 "$JEV_CALL" --state "<card + match framing>" \
      --labels "keep,tune,revert,abstain" --question-type score
@@ -269,11 +263,9 @@ sys.exit(0 if proposal == "keep" else 1)
 
 ---
 
-## Shell Completions & `cargo-binstall`
+## Shell Completions
 
 ```sh
-cargo binstall secondtake
-
 # Shell completions (bash, zsh, fish, PowerShell)
 source completions/secondtake.bash
 ```

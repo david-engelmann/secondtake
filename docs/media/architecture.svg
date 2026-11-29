@@ -20,7 +20,7 @@
   <text x="42" y="189" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">  cost_pct (def 10%)</text>
   <text x="42" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">  time_pct (def 10%)</text>
   <text x="42" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">  rework_per_pair (def 1)</text>
-  <text x="42" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">  rescue_points (def 5pp)</text>
+  <text x="42" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">  rescue_points (def 5)</text>
   <text x="42" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">  min_pairs (def 1)</text>
   <rect x="284" y="94" width="235" height="174" rx="10" fill="#111827" stroke="#34D399" stroke-width="1.8"/>
   <text x="298" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#F8FAFC">2. Task-Key Pairing</text>
@@ -34,8 +34,8 @@
   <text x="298" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">ambiguous[]</text>
   <rect x="555" y="94" width="225" height="174" rx="10" fill="#111827" stroke="#334155" stroke-width="1.8"/>
   <text x="569" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#F8FAFC">3. Four-Axis Scoring</text>
-  <text x="569" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">1. Cost (USD or tokens)</text>
-  <text x="569" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">2. Duration (seconds)</text>
+  <text x="569" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">1. Cost (input + output tokens)</text>
+  <text x="569" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">2. Time (time_seconds)</text>
   <text x="569" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">3. Rework (redo moments)</text>
   <text x="569" y="189" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">4. Rescue rate (% of error</text>
   <text x="569" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">   tapes ending completed)</text>
@@ -57,13 +57,13 @@
   <rect x="28" y="298" width="491" height="160" rx="10" fill="#111827" stroke="#334155" stroke-width="1.8"/>
   <text x="42" y="322" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#F8FAFC">One-Regression Judge Protocol (Replay or Live JEV)</text>
   <text x="42" y="342" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">- Invoked ONLY when pairs &gt;= min_pairs and exactly 1 measure regresses</text>
-  <text x="42" y="359" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">- Deterministic comparison card passed to --judge &lt;file&gt; or --judge live</text>
+  <text x="42" y="359" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">- Live judge: card passed via --state to $JEV_CALL (3 calls)</text>
   <text x="42" y="376" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">- Judge verdict stands iff confidence &gt;= 0.60; below 0.60 -&gt; abstain</text>
   <text x="42" y="393" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">- Unavailable live judge preserves deterministic &#x27;tune&#x27; with status noted</text>
   <rect x="555" y="298" width="457" height="160" rx="10" fill="#111827" stroke="#334155" stroke-width="1.8"/>
   <text x="569" y="322" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#F8FAFC">Write-Isolation &amp; Determinism</text>
   <text x="569" y="342" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">- Refuses -o inside before/ or after/, or matching registration/judge</text>
-  <text x="569" y="359" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">- Atomic sibling tempfile via OS CSPRNG + rename into destination</text>
+  <text x="569" y="359" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">- Atomic sibling tempfile, renamed into destination</text>
   <text x="569" y="376" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">- Zero model calls on keep, revert, or pair-floor abstain paths</text>
   <text x="569" y="393" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">- Pinned JSON Schemas: registration, judgments, and comparison</text>
 </svg>

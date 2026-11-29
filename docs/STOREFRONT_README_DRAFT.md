@@ -30,12 +30,10 @@ Secondtake compares two sets of flighttape tapes, the runs recorded before a set
 curl -fsSL https://raw.githubusercontent.com/david-engelmann/secondtake/main/install.sh | sh
 ```
 
-### Cargo Binstall or Build from Source
+### Build from Source
 
 ```sh
-cargo binstall secondtake
-
-# Or build from source (fetches pinned flighttape crate)
+# Build from source (fetches pinned flighttape crate)
 git clone https://github.com/david-engelmann/secondtake.git
 cd secondtake
 cargo install --path . --locked
@@ -81,13 +79,13 @@ Below `min_pairs` the proposal is `abstain`. With zero regressions it is `keep`,
   <img src="media/benchmark-chart.svg" alt="benchmark profile" width="900">
 </p>
 
-Measured on Apple M3 Max (`--release`, `891.4 KiB` binary; details in [docs/PERFORMANCE.md](PERFORMANCE.md)):
+Measured on a GitHub-hosted `ubuntu-latest` runner (`--release`, `742.5 KiB` binary; details in [docs/PERFORMANCE.md](PERFORMANCE.md)):
 
 | Matched Pairs | Total Tapes Scored | `compare` Latency (`-o`) | Throughput |
 | ---: | ---: | ---: | ---: |
-| `10` | `20` | `22.7 ms` | `881 tapes/s` |
-| `50` | `100` | `54.39 ms` | `1,839 tapes/s` |
-| `250` | `500` | `314.04 ms` | `1,592 tapes/s` |
+| `25` | `50` | `18.15 ms` | `2,755 tapes/s` |
+| `100` | `200` | `65.75 ms` | `3,042 tapes/s` |
+| `250` | `500` | `160.72 ms` | `3,111 tapes/s` |
 
 ## Where `secondtake` Fits in the Retrospective Line
 
@@ -107,7 +105,7 @@ Measured on Apple M3 Max (`--release`, `891.4 KiB` binary; details in [docs/PERF
 
 ## Status
 
-The compare command is complete for its scope and is held to the Python it replaced by a differential harness over synthetic tape sets. Closed perfection rounds, 48 of 100. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
+The compare command is complete for its scope and is held to the Python it replaced by a differential harness over synthetic tape sets. Closed perfection rounds, 51 of 100. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
 
 ## License
 

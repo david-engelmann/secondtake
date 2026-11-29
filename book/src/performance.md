@@ -4,12 +4,12 @@
   <img src="media/benchmark-chart.svg" alt="secondtake benchmark profile" width="920">
 </p>
 
-Measured from a thin-LTO symbol-stripped `--release` build (`683.2 KiB` binary) on **Apple M3 Max** (macOS `14.6`, `rustc 1.99.1 (58cf8f9c3 2026-10-13) (Homebrew)`), median of 5 runs after warmup over validated `flighttape` `1.0` session pairs.
+Measured with `scripts/bench.py` from a thin-LTO symbol-stripped `--release` build (binary `742.5 KiB`, 760,272 bytes) on a GitHub-hosted `ubuntu-latest` runner (4 CPUs, `rustc 1.100.1`), median of 5 runs over synthetic validated `flighttape` `1.0` session pairs.
 
 ## Matched-Pair Evaluation Throughput
 
 | Matched Pairs | Total Tapes Scored | `compare` Latency (`-o`) | Throughput |
 | ---: | ---: | ---: | ---: |
-| `10` | `20` | `22.7 ms` | `881 tapes/s` |
-| `50` | `100` | `54.39 ms` | `1,839 tapes/s` |
-| `250` | `500` | `314.04 ms` | `1,592 tapes/s` |
+| `25` | `50` | `18.15 ms` | `2,755 tapes/s` |
+| `100` | `200` | `65.75 ms` | `3,042 tapes/s` |
+| `250` | `500` | `160.72 ms` | `3,111 tapes/s` |
