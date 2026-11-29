@@ -21760,3 +21760,100 @@ ST-61. The CodeRabbit disposition
   verified unchanged before the
   append. ST-55(a) stays open, carried
   by name into the fifty-first round.
+- ST-296. Post-closure record for the
+  fiftieth round, appended after the
+  round's closure, standing outside
+  the Status range of ST-1 to ST-295
+  that ST-295 states. ST-295 charged
+  the closure gate in its strongest
+  form, the whole gate executed on the
+  closure tree itself with its figures
+  standing on the pull request's
+  record; this record sets that
+  execution down in the contract
+  itself, whole. The gate's staging
+  stood at secondtake-r50-gate,
+  verified file by file against the
+  closure tree's own manifest at 25 of
+  25 with no extras before the gate
+  ran, the closure tree standing at
+  9c2b77842e6707545644961138adaf06d146b0e8
+  on the closure commit
+  3aaf5da3b5c424d1c02ca6b55f5da1e2c553e3eb.
+  The gate's launch history stands
+  disclosed whole: the gate ran on a
+  single launch, begun at
+  2026-11-29T01:14:36Z, serialized
+  under this lane's own lock on the
+  same footing ST-292 discloses for
+  the base gate, the shared build slot
+  standing held by a flighttape chain
+  run with an onrecord closure gate
+  queued behind it; the lane lock was
+  acquired at once at
+  2026-11-29T01:14:36Z and released at
+  2026-11-29T01:35:14Z, every segment
+  banking on its first attempt within
+  the launch: the codepoint scan
+  counted zero U+2014 and zero U+2013
+  over the closure tree, its planted
+  control counting one and one in the
+  gate's own control segment; the
+  format check exited 0 with its log
+  empty; clippy exited 0 with no
+  warnings; the test suite exited 0
+  with 39 tests paired as the base
+  gate's stood, 0 library, 0 binary,
+  22 compare, 17 judge, 0 doc; the
+  release build exited 0, and the
+  closure binary's digest stands at
+  d71227c59a09908659318f4b8c3facd6,
+  taken by md5sum at
+  st50-scratch/target-closure/release/secondtake,
+  build-path scoped as ever, standing
+  equal to the base gate's binary at
+  its own paths, the closing pair
+  equal. The battery ran 34 cells
+  against the closure build and 34
+  against the base build, every cell
+  ok on both, the floor exact at its
+  probes and the chain split standing
+  at ST-65's points with its digest at
+  bcf09df45e under this round's oracle
+  root on both runs, S5's Python side
+  again carrying a fresh run-scoped
+  digest at each run, 1063e18d98 on
+  the closure build and db4a14407f on
+  the base. The realistic run
+  completed at 160 steps with no
+  problems in the ST-183 decomposition
+  ST-294 states, and the differential
+  at 33 cases with no problems, the
+  round total standing at 261 as
+  ST-294 traced it. The pin suite ran
+  in its memory-fitting form and
+  banked 241 tests passed with none
+  failed, summed at this lane's hand
+  from its own 19 result lines in the
+  gate log, the screen suite among
+  them at 13. The golden tape
+  converted on its first attempt under
+  the same bound: 1,663 bytes whose
+  SHA-256 stands at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the verify step exiting 0 and the
+  output standing byte-identical to
+  the oracle fixture tape. No segment
+  exhausted its bound. The contract
+  stands at 773,211 bytes with this
+  record appended, the figure computed
+  by the placeholder method: this
+  record was composed with a
+  placeholder of the same digit count
+  standing where the figure now
+  stands, the wrapped record measured,
+  the total computed and substituted,
+  and the wrap verified unchanged
+  before the append. ST-55(a) stays
+  open, carried by name into the
+  fifty-first round.
