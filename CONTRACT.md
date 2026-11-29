@@ -23496,3 +23496,89 @@ ST-61. The CodeRabbit disposition
   closure. ST-55(a) stays open,
   carried by name into the
   fifty-fourth round.
+- ST-312. The base gate ran whole on
+  the Round 52 final tree, main at
+  f460ffab37c8ae7db2b56e377d4ee5318f700716
+  with tree
+  06d22b4381197d2a49a0a17aeb4bafbf9e93630c,
+  in the Round 53 worktree staged
+  fresh for this round and verified
+  blob for blob against that tree's
+  manifest before the gate relied on
+  it, 25 of 25 with no extras, its
+  files taken from the fifty-second
+  round's closure authoring staging,
+  whose files are this tree's files by
+  construction except CONTRACT.md,
+  which came from the fifty-second
+  round's repair scratch at the final
+  head's own blob
+  a9f3a29e4a3f82de02b01fa875dcb6c790a9f20c,
+  ST-310 having been appended there
+  after the closure, the base manifest
+  differing from the fifty-second
+  round's closure tree manifest in
+  CONTRACT.md alone. The launch
+  history stands disclosed here whole:
+  the gate did not hold the shared
+  build slot for this round. At
+  2026-11-29T12:40:47Z the slot probed
+  held, and the three flock wrappers
+  standing on its lock, one begun at
+  11:26 for a closure gate run, one at
+  11:56 for a sibling red team's pin
+  suite, and one at 12:15 queued for a
+  chain run, were each verified at
+  this lane's hand between 12:41 and
+  12:43Z to carry no live payload, no
+  children standing under any of them,
+  no payload process standing in the
+  process table for any of them, and
+  the pin suite's output file never
+  created, the slot standing jammed
+  behind payload-less wrappers, and no
+  launch under the slot was begun. On
+  the owner's scoped ruling the gate
+  then ran serialized under this
+  lane's own lock on the IP-130
+  precedent. Its first launch, begun
+  2026-11-29T12:44:10Z, held the lane
+  lock from its first moment and
+  banked the scan, the format check,
+  clippy, the cargo suite, and the
+  release build, each at exit 0 on its
+  first attempt within the launch, the
+  binary's md5 pair printing equal,
+  and was then killed mid-run by a
+  runtime restart at about
+  2026-11-29T12:53Z before the battery
+  segment banked; it counts nowhere as
+  a gate, its banked segment exits
+  standing in its log to be reproduced
+  by the counted launch. Its second
+  launch, begun 2026-11-29T12:53:41Z,
+  held the lane lock from
+  2026-11-29T12:53:42Z to
+  2026-11-29T13:12:08Z, ran whole in
+  one sitting, and counts once, every
+  segment at exit 0 on its first
+  attempt within the launch, the
+  golden on its first attempt. The
+  worktree's own codepoint scan reads
+  U+2014 = 0 and U+2013 = 0. cargo fmt
+  stands clean at exit 0 with an empty
+  log. Clippy stands clean at exit 0
+  with no warnings under -D warnings.
+  The cargo suite stands paired at 39
+  tests, 0 library unit tests, 0
+  binary unit tests, 22 compare tests,
+  17 judge tests, and 0 doc tests,
+  every suite ok and none failed or
+  ignored. The release binary stands
+  at md5
+  d71227c59a09908659318f4b8c3facd6 at
+  this round's own target path and at
+  the banked Round 52 target path
+  alike, the figure build-path scoped,
+  standing as it has stood since Round
+  16.
