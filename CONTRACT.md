@@ -26689,3 +26689,39 @@ ST-61. The CodeRabbit disposition
   digest d84d46d0aa, root-scoped to
   this round's own oracle root as
   ST-345 states.
+- ST-345. The pinned flighttape suite
+  ran whole against the pin staged at
+  pin74 and verified 50 of 50 against
+  tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e
+  in ST-342: 241 tests passed with 0
+  failed over its 19 result lines, the
+  screen standing at 13 among them,
+  under the owner's scoped execution
+  ruling. The golden stood whole by
+  its digest alone: the staged base
+  binary converted the pin's
+  claude_session_synthetic.jsonl
+  fixture at 1,661 bytes to a tape of
+  1,663 bytes whose SHA-256 stands at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the digest matching the canonical
+  form's golden value, the converted
+  tape standing byte-identical to the
+  oracle's own fixture tape, and the
+  verify command exiting 0 against it.
+  The chain digests in ST-344 are
+  root-scoped by construction and
+  stated so: the oracle-side stderr
+  digest d84d46d0aa is taken at this
+  round's oracle root, the
+  fifty-seventh round's 5b45efc263 at
+  its own root, the fifty-sixth
+  round's 7b714132db at its own root,
+  the fifty-fifth round's 9cad5e2ef4
+  at its own root, and the
+  fifty-fourth round's 27d80cd409 at
+  its own root, the resolver cell
+  compared by its contracted class
+  across roots and its digest within
+  one.
