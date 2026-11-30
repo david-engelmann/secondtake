@@ -26298,3 +26298,52 @@ ST-61. The CodeRabbit disposition
   the Status range. ST-55(a) stands
   carried into the fifty-eighth round,
   open, its routing unchanged.
+- ST-341. The closure gate ran whole
+  on the closure tree itself at
+  84656890b1e62137c3edbda9a03c086ba62c6f0f,
+  tree
+  eeb6e7246ffa2652ffadde69320543af5ece3d0c,
+  its staging extracted fresh through
+  the API into secondtake-r57-gate and
+  verified 84 of 84 against the
+  closure tree's own manifest in the
+  run that launched it, the gate
+  running whole on its counted launch
+  under this lane's own lock on the
+  IP-130 precedent, every segment at
+  exit 0 on its first attempt. The
+  closure head's CONTRACT.md stands at
+  930,385 bytes with sha256
+  24fa3a14dc9d74fdd546325d1db8d126d2569ee45076fa83b4473ff9c7c27c08,
+  byte-identical to the closure
+  worktree's final contract. On the
+  closure tree the codepoint scan
+  stood clean, its planted control
+  counted first, and the format check
+  and clippy stood clean. Cargo stood
+  at 41 with 0 failed, paired as 2
+  library, 0 binary, 22 compare, 17
+  judge, and 0 doc; its release build
+  reproduced the base gate's binary
+  byte for byte at
+  7baea629954e167a9d2e1aebf2d7a5ac,
+  822,232 bytes, the closing pair
+  equal. The battery stood at 34 cells
+  with 0 problems against the closure
+  build and 34 with 0 against the base
+  build, the floor probed exact again
+  at 0.6 judged tune, 0.600001 judged
+  revert, and 0.599999 abstained, and
+  the chain digest stood at 5b45efc263
+  root-scoped to this round's oracle
+  root. Realistic stood at 160 steps
+  with 0 problems, differential at 33
+  cases with 0 problems, the pin suite
+  at 241 tests with 0 failed over its
+  19 result lines with the screen at
+  13 among them, and the golden whole
+  by its digest alone, its tape
+  byte-identical to the oracle fixture
+  and verify exiting 0. The contract
+  at this post-closure head stands at
+  932,152 bytes.
