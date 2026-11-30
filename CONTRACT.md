@@ -26347,3 +26347,96 @@ ST-61. The CodeRabbit disposition
   and verify exiting 0. The contract
   at this post-closure head stands at
   932,152 bytes.
+- ST-342. Round 58 opens on main
+  09f0a31d3c6a2c3ce6bc15e6535119b4333938a7,
+  the fifty-seventh round's merge,
+  verified at this lane's hand before
+  anything built on it: its tree
+  stands at
+  9d63faf7d6516f92115152aa1220b6dd903173fc
+  on 84 blobs, its single parent is
+  main
+  780ff17a253340e4c8063151fc5d011df32d0d3b,
+  CONTRACT.md stands at 932,152 bytes
+  at blob
+  7565c371134ef2c14151dd3c597af722ef153d5e,
+  and the Status range reads ST-1 to
+  ST-340 with ST-341 outside it as the
+  fifty-seventh round's post-closure
+  record. The branch refine/st-round58
+  was created server-side at that base
+  and read back at it in the same run.
+  Coordination was read first, whole:
+  the notices directory enumerated
+  through the trees API at 1,856
+  files, 41 of them naming secondtake,
+  the fifty-seventh round's landing
+  notice (20261130T155355Z) and this
+  round's claim (20261130T155455Z)
+  read whole, eight Grokbot-named
+  notices standing fleet-wide (two
+  naming simraft-kv, one naming
+  verirun, two naming tetlock, two
+  naming flighttape, and the fleet
+  day-1 proposal), the day-1 proposal
+  read whole at this lane's hand and
+  naming secondtake zero times, no
+  Grokbot notice naming this round's
+  surface, and no notice claiming this
+  round's surface beyond the owner's
+  own claim. The pin
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  was verified against its object in
+  the flighttape store at this lane's
+  hand before any item printed it, its
+  tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e
+  at exactly 50 blobs, and the false
+  form 74a83298cfd9 answers no object
+  in the same store. This round's own
+  staging stands as follows. The base
+  worktree was extracted fresh through
+  the API from the base tree 9d63faf7
+  and verified 84 of 84 against that
+  tree's manifest with no extras,
+  every file written on its first
+  attempt under the temp-and-rename
+  discipline; the oracle was staged
+  locally from the fifty-seventh
+  round's verified extraction and
+  verified 35 of 35 against tree
+  b1ea368b770c7731bcc84af71ce138ff02411049's
+  manifest with no extras; and the pin
+  was staged locally from the
+  fifty-seventh round's verified
+  staging and verified 50 of 50
+  against its tree's manifest with no
+  extras. Item 3 stands passing
+  outright at this read: the
+  repository description, the README's
+  lede, and the crate manifest's
+  description field stand
+  byte-identical at 225 characters.
+  /dev/full was probed not genuine in
+  this lane's own opening process
+  tree, a regular file at mode 0100600
+  in place of the character device
+  1,7, its writes raising no error,
+  where the fifty-fourth, fifty-fifth,
+  fifty-sixth, and fifty-seventh
+  rounds' lanes probed it genuine in
+  theirs and the fifty-second and
+  fifty-third rounds' lanes probed a
+  regular file at the same mode in
+  theirs, the posture varying by
+  session on this box; and no cell in
+  the harness, the oracle sources, the
+  staged base sources, or the port
+  sources references it, the name
+  standing only in this contract's own
+  record prose, so no figure this
+  round is contracted from it.
+  ST-55(a) stands carried open by
+  name, untouched, as it has stood
+  since the fifty-second round's
+  repair record.
