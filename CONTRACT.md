@@ -25470,3 +25470,74 @@ ST-61. The CodeRabbit disposition
   name, untouched, as it has stood
   since the fifty-second round's
   repair record.
+- ST-330. The base gate ran whole on
+  main
+  e5626e22a2080a1566159a2fdbdf14bd4d390626,
+  on its counted launch under this
+  lane's own lock on the IP-130
+  precedent, the launch begun
+  2026-11-30T10:22:42Z, the lane lock
+  acquired 2026-11-30T10:22:43Z, and
+  released 2026-11-30T10:39:33Z, every
+  segment at exit 0 on its first
+  attempt within the launch and no
+  segment exhausting its bound. The
+  launch's lock history stands
+  disclosed whole: a first launch
+  under the shared build slot by the
+  patient holder, begun
+  2026-11-30T09:52:35Z, queued behind
+  the impatient-programming Round 45
+  red-team completion lane's fold run,
+  verified progressing at this lane's
+  hand across the queue (its fold log
+  moving through the hour, the Rust
+  arm done and the Python arm
+  convicting cell by cell), and after
+  some fifty-five minutes the queue
+  behind that hold had deepened with
+  further lanes' holders and waiters,
+  so this lane withdrew its own queued
+  holder by an exact-PID kill of its
+  own two processes, both verified
+  gone with no segment ever run, that
+  launch counting nowhere, and ran the
+  gate under the lane lock instead.
+  The worktree is the pristine fresh
+  extraction of the base tree
+  dd80f4cad6c937c9d795a57c77b2276808ac09f0
+  through the API, verified 84 of 84
+  against that tree's manifest with no
+  extras, as ST-329 records. The
+  codepoint scan stands at U+2014 = 0
+  and U+2013 = 0 over the worktree's
+  sources, run by the repository's own
+  scripts/codepoint_scan.py. The
+  format check stands clean at exit 0
+  with an empty log. Clippy stands
+  clean at exit 0 with no warnings
+  under -D warnings. The cargo suite
+  stands at 41 tests, paired as 2
+  library, 0 binary, 22 compare, 17
+  judge, and 0 doc: the compare and
+  judge suites stand as they have
+  stood, and the library suite carries
+  the cross-platform branch's two unit
+  tests landed with the fold,
+  cli::tests::fsdecode_and_fsencode_roundtrip_surrogateescape_and_utf8
+  at src/cli.rs:1263 and
+  cli::tests::windows_normpath_preserves_drive_and_unc_roots
+  at src/cli.rs:1238, the pairing
+  stated as measured at 41. The
+  release binary stands at md5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  this round's target path, 822,232
+  bytes, under the folded manifest's
+  release profile, standing equal to
+  the banked fifty-fifth round binary
+  at its own target path, md5sum taken
+  on both in the gate itself, the
+  figure build-path scoped as ever,
+  and the battery that follows
+  compares the two builds' behavior
+  cell for cell, not their bytes.
