@@ -26262,3 +26262,39 @@ ST-61. The CodeRabbit disposition
   the fresh build, 34 on the banked
   build, 160 realistic steps, and 33
   differential cases.
+- ST-340. Round 57 closes. Status:
+  ST-1 to ST-340. Outside the range
+  stand ST-110, ST-144, ST-150,
+  ST-156, ST-183, ST-189, ST-200,
+  ST-206, ST-217, ST-233, ST-246,
+  ST-253, ST-260, ST-303, ST-310,
+  ST-334 as the fifty-sixth round's
+  post-closure record, and ST-335 as
+  the fifty-sixth round's repair
+  record. The round's commits stand at
+  ST-336
+  760620b9d1c898b74d3ebc01fa87470464a9bb5e,
+  ST-337
+  f044a94ab7ac63299e74b8dc6c0e5417a157fd07,
+  ST-338
+  c084f5d355eb337736bc26d7674b2ea09e0cb8ba,
+  ST-339
+  d855f4fc211c567fc17ce98144eee2a9794d051e,
+  and this closure as the fifth.
+  CONTRACT.md stood at 924,852 bytes
+  after ST-336, 927,237 after ST-337,
+  928,447 after ST-338, 929,172 after
+  ST-339, and 930,385 at this closure
+  head, the README's rounds line
+  moving from 56 to 57 in this commit
+  alone. The closure gate ran whole on
+  this closure tree itself, its
+  staging extracted fresh through the
+  API and verified 84 of 84 against
+  the closure tree's own manifest
+  before the gate launched, and its
+  figures stand in the post-closure
+  record that follows this one outside
+  the Status range. ST-55(a) stands
+  carried into the fifty-eighth round,
+  open, its routing unchanged.
