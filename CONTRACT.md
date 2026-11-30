@@ -26786,3 +26786,45 @@ ST-61. The CodeRabbit disposition
   Status range. ST-55(a) stands
   carried into the fifty-ninth round,
   open, its routing unchanged.
+- ST-348. The closure gate for Round
+  58 ran whole on the closure tree
+  146a4392e485d6ba05d1471a3e7b7258d305bb9c
+  itself. Its staging was extracted
+  fresh through the API into its own
+  directory and verified 84 of 84
+  against the closure tree's own
+  manifest before the gate launched,
+  and the gate ran under the lane lock
+  on the IP-130 precedent, launched
+  2026-11-30T17:04:49Z with the lane
+  lock taken at once and released at
+  17:14:12Z, every segment at exit 0
+  on its first attempt, the codepoint
+  scan clean over the closure tree's
+  own authored surfaces with its
+  planted control counted first. On
+  that run cargo stood at 41 tests
+  with 0 failed, paired as 2 library,
+  0 binary, 22 compare, 17 judge, and
+  0 doc, and the closure build's
+  release binary stood at md5
+  7baea629954e167a9d2e1aebf2d7a5ac,
+  equal to the base build's digest in
+  ST-344, the closing pair equal. The
+  battery stood at 34 cells with 0
+  problems against the closure build
+  and 34 cells with 0 problems against
+  the base build, the realistic at 160
+  steps with 0 problems, the
+  differential at 33 cases with 0
+  problems, the pin suite at 241 tests
+  with 0 failed over its 19 result
+  lines, and the golden whole by its
+  digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  with the verify command exiting 0.
+  The closure head's contract, at
+  commit
+  de1a0a4ea729aa277d205ddf91dfe9d863167ecf,
+  stands at sha256
+  7f931d05cec368f1a768c0b1e2ca974dc25e957111f1ae50004b7e676266472f.
