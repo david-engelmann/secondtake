@@ -31,7 +31,7 @@ The after tape spent fewer tokens on the same task and nothing else moved past i
 | --- | --- |
 | Read two directories of flighttape tapes, from before and after one registered change | Record agent runs, which is flighttape's job |
 | Pair tapes by task key and set aside unmatched, ambiguous, and unreadable tapes with the reason | Pair two runs of the same task arbitrarily when either side holds more than one |
-| Compare each pair on cost, time, rework, and rescue rate against the margins registered before measuring | Accept margins chosen after the numbers are in, since the registration is required up front |
+| Compare each pair on cost, time, rework, and rescue rate against the margins in the required registration | Check when those margins were set, so registering them before measuring is left to the operator |
 | Propose keep, tune, revert, or abstain, and print the rule that reached it | Apply, roll back, or edit the setup change itself |
 | Ask a judge only when exactly one measure regresses, from recorded answers or a live call script | Ship the live call script, which is named by JEV_CALL and kept outside this repository |
 | Write one comparison document to stdout or atomically to a file | Write anything inside the tape sets it reads |
