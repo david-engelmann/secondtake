@@ -19,7 +19,6 @@ Welcome to the documentation suite for `secondtake`, the matched-pair regression
 | [Ecosystem Comparison](COMPARISON.md) | Evaluators & leads | How `secondtake` differs from general eval frameworks (Promptfoo, Braintrust, Inspect) and `flighttape compare` |
 | [Performance & Scale](PERFORMANCE.md) | Infrastructure teams | Measured benchmarks up to `500` tapes / `250` matched pairs (`160.72 ms`, `3,111` tapes/sec) |
 | [Frequently Asked Questions](FAQ.md) | All users | Pre-registration rationale, `ambiguous` vs `unmatched` pairs, when the judge is consulted |
-| [Storefront README Draft](STOREFRONT_README_DRAFT.md) | Maintainers & Muse seat | Drop-in visual storefront upgrade aligned with Round 52 (`52 of 100`) |
 
 ## Machine-Readable Contracts
 
