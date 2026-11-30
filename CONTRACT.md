@@ -26140,3 +26140,70 @@ ST-61. The CodeRabbit disposition
   name, untouched, as it has stood
   since the fifty-second round's
   repair record.
+- ST-337. The base gate ran whole on
+  the base tree at
+  9031b2e393ab4ab169b41550004b21fad67c2dc1,
+  staged fresh through the API at
+  secondtake-r57 and verified blob for
+  blob against that tree's manifest in
+  ST-336. Its course stands disclosed
+  whole. Its first launch began
+  2026-11-30T13:10:13Z under the
+  patient holder on the shared build
+  slot, the slot probed free at this
+  lane's hand immediately before,
+  queued about four minutes behind a
+  holder that took the slot in
+  between, acquired it at 13:14:34Z,
+  and banked the codepoint scan, the
+  format check, clippy, the cargo
+  suite, and the release build, every
+  segment at exit 0 on its first
+  attempt, with both binary digests
+  printed equal; the box restart of
+  about 13:19Z then killed it inside
+  the fresh battery at its fifteenth
+  cell, and that launch counts nowhere
+  as a gate. Its second launch began
+  13:25:01Z under the same holder,
+  acquired the slot at once, and ran
+  the gate whole, the slot released at
+  13:35:07Z with every segment at exit
+  0 on its first attempt. On that
+  counted launch the codepoint scan
+  over the base tree's own authored
+  surfaces stood clean, its planted
+  control counted first in the
+  standing form, and the format check
+  and clippy stood clean. Cargo stood
+  at 41 tests with 0 failed, paired as
+  2 library, 0 binary, 22 compare, 17
+  judge, and 0 doc. The release build
+  stood at 822,232 bytes with md5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  this round's own target path,
+  reproduced byte for byte against the
+  fifty-sixth round's banked build at
+  its own target path, the two digests
+  printed side by side in the gate log
+  and equal. The judgment and resolver
+  battery ran whole against both
+  builds under the owner's scoped
+  execution ruling, its inputs
+  assembled fresh through the API and
+  verified in ST-336: 34 cells with 0
+  problems on the fresh build and 34
+  cells with 0 problems on the banked
+  fifty-sixth build, the two arms
+  agreeing cell for cell. The
+  confidence floor stood probed exact
+  in the fresh arm: at 0.6 the
+  proposal stands judged tune, at
+  0.600001 judged revert, and at
+  0.599999 abstained, the floor
+  inclusive at its stated value. The
+  chain-split cells at 992, 993, and
+  1100 links carried the oracle stderr
+  digest 5b45efc263, root-scoped to
+  this round's own oracle root as
+  ST-338 states.
