@@ -26241,3 +26241,24 @@ ST-61. The CodeRabbit disposition
   compared by its contracted class
   across roots and its digest within
   one.
+- ST-339. The realistic battery ran
+  whole on the counted base-gate
+  launch: 160 steps with 0 problems,
+  its counts standing in the ST-183
+  decomposition as corrected by
+  ST-260, proposals and statuses
+  counted over the 148 compare events
+  only, the 32 abstentions standing as
+  the 20 band abstained-status steps
+  plus the 12 below-the-pair-floor
+  steps, and the 12 refusal steps
+  standing outside the 148 and
+  producing no proposals. The
+  differential ran whole on the same
+  launch: 33 cases with 0 problems.
+  The round total stands at 261,
+  traced from its parts and asserted
+  nowhere else: 34 battery cells on
+  the fresh build, 34 on the banked
+  build, 160 realistic steps, and 33
+  differential cases.
