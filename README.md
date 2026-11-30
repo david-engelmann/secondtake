@@ -6,11 +6,48 @@ Secondtake compares two sets of flighttape tapes, the runs recorded before a set
 
 [![ci](https://github.com/david-engelmann/secondtake/actions/workflows/ci.yml/badge.svg)](https://github.com/david-engelmann/secondtake/actions/workflows/ci.yml)
 
+## Run it in 30 seconds
+
+The repository ships one before tape, one after tape, and a registration under examples/. From a checkout, build the binary first.
+
+```sh
+cargo build
 ```
-$ secondtake compare demo/before demo/after --registration demo/registration.json -o demo/comparison.json
-$ grep '"proposal"' demo/comparison.json
+
+Then compare the two tape sets and read the verdict lines.
+
+```console
+$ ./target/debug/secondtake compare examples/before examples/after --registration examples/registration.json -o comparison.json
+$ grep -E '"(regressions|proposal)"' comparison.json
+  "regressions": [],
   "proposal": "keep",
 ```
+
+The after tape spent fewer tokens on the same task and nothing else moved past its margin, so no measure regressed and the proposal is keep. No model was asked, since the deterministic rule settles every case outside the one-regression band.
+
+## What it covers and what it does not
+
+| Secondtake does | Secondtake does not |
+| --- | --- |
+| Read two directories of flighttape tapes, from before and after one registered change | Record agent runs, which is flighttape's job |
+| Pair tapes by task key and set aside unmatched, ambiguous, and unreadable tapes with the reason | Pair two runs of the same task arbitrarily when either side holds more than one |
+| Compare each pair on cost, time, rework, and rescue rate against the margins registered before measuring | Accept margins chosen after the numbers are in, since the registration is required up front |
+| Propose keep, tune, revert, or abstain, and print the rule that reached it | Apply, roll back, or edit the setup change itself |
+| Ask a judge only when exactly one measure regresses, from recorded answers or a live call script | Ship the live call script, which is named by JEV_CALL and kept outside this repository |
+| Write one comparison document to stdout or atomically to a file | Write anything inside the tape sets it reads |
+
+## Related tools
+
+| Tool | What it covers |
+| --- | --- |
+| [flighttape](https://github.com/david-engelmann/flighttape) | Records the agent run itself as one tape of events, tool calls, diffs, spend, timings, and outcome |
+| [badbatch](https://github.com/david-engelmann/badbatch) | Lists every artifact downstream of a bad run so it can be recalled |
+| [paperproof](https://github.com/david-engelmann/paperproof) | Checks an agent's work report against the evidence it cites |
+| [recognitio](https://github.com/david-engelmann/recognitio) | Pulls a pull request or commit range into one verified review packet |
+
+## Documentation
+
+The [docs index](docs/README.md) lists every guide. The [operator guide](docs/GUIDE.md) covers the compare command, the registration file, task-key pairing, and the judge. [Wire formats](docs/FORMATS.md) and the JSON schemas under [schema/](schema/) describe each input and the comparison document. [Architecture](docs/ARCHITECTURE.md), [performance](docs/PERFORMANCE.md), [comparison with other tools](docs/COMPARISON.md), and the [FAQ](docs/FAQ.md) cover the rest.
 
 ## Install
 
@@ -30,13 +67,12 @@ Live judgment runs through a call script named by the JEV_CALL environment varia
 
 ## Quickstart
 
-The smallest complete run uses the synthetic tape the test suite ships. The sed step lowers the after tape's recorded output tokens so the comparison has a difference to report.
+The smallest complete run built by hand uses the synthetic tape the test suite ships. The sed step writes the after tape with its recorded output tokens lowered, so the comparison has a difference to report.
 
 ```
 mkdir -p demo/before demo/after
 cp tests/fixtures/tape_synthetic.json demo/before/session.json
-cp tests/fixtures/tape_synthetic.json demo/after/session.json
-sed -i 's/"output_tokens": 50/"output_tokens": 40/' demo/after/session.json
+sed 's/"output_tokens": 50/"output_tokens": 40/' tests/fixtures/tape_synthetic.json > demo/after/session.json
 printf '%s\n' '{"change": "new system prompt", "date": "2026-01-04"}' > demo/registration.json
 secondtake compare demo/before demo/after --registration demo/registration.json -o demo/comparison.json
 grep '"proposal"' demo/comparison.json
