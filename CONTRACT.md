@@ -26630,3 +26630,62 @@ ST-61. The CodeRabbit disposition
   closure gate whole on the closure
   tree itself on its counted launch
   under the lane lock.
+- ST-344. The base gate ran whole on
+  the base tree at
+  9d63faf7d6516f92115152aa1220b6dd903173fc,
+  staged fresh through the API at
+  secondtake-r58 and verified blob for
+  blob against that tree's manifest in
+  ST-342. Its course stands disclosed
+  whole. Its one counted launch began
+  2026-11-30T16:06:13Z under the
+  patient holder on the shared build
+  slot, the slot held at this lane's
+  probe immediately before by a
+  sibling lane's live gate; it queued
+  about twenty-three minutes behind
+  that one holder, verified live and
+  progressing at this lane's checks
+  throughout (its cargo processes
+  advancing at every probe), acquired
+  the slot at 16:29:26Z, and ran the
+  gate whole, the slot released at
+  16:43:35Z with every segment at exit
+  0 on its first attempt. On that
+  counted launch the codepoint scan
+  over the base tree's own authored
+  surfaces stood clean, its planted
+  control counted first in the
+  standing form, and the format check
+  and clippy stood clean. Cargo stood
+  at 41 tests with 0 failed, paired as
+  2 library, 0 binary, 22 compare, 17
+  judge, and 0 doc. The release build
+  stood at 822,232 bytes with md5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  this round's own target path,
+  reproduced byte for byte against the
+  fifty-seventh round's banked build
+  at its own target path, the two
+  digests printed side by side in the
+  gate log and equal. The judgment and
+  resolver battery ran whole against
+  both builds under the owner's scoped
+  execution ruling, its inputs
+  assembled fresh through the API and
+  verified in ST-342: 34 cells with 0
+  problems on the fresh build and 34
+  cells with 0 problems on the banked
+  fifty-seventh build, the two arms
+  agreeing cell for cell. The
+  confidence floor stood probed exact
+  in the fresh arm: at 0.6 the
+  proposal stands judged tune, at
+  0.600001 judged revert, and at
+  0.599999 abstained, the floor
+  inclusive at its stated value. The
+  chain-split cells at 992, 993, and
+  1100 links carried the oracle stderr
+  digest d84d46d0aa, root-scoped to
+  this round's own oracle root as
+  ST-345 states.
