@@ -29187,3 +29187,49 @@ ST-61. The CodeRabbit disposition
   course. No cell in the course
   references /dev/full, and no figure
   in this item is contracted from it.
+- ST-373. The pinned flighttape tree
+  stands at commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  on tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e,
+  its false form 74a83298cfd9
+  answering no object, and its suite
+  ran in the local course on the tree
+  extracted fresh through the API and
+  verified there at 50 of 50 blobs
+  against that tree's manifest: 241
+  tests passed with 0 failed over its
+  19 result lines on its counted
+  launch, the screen standing at 13
+  among them in its own result line.
+  The segment's course stands stated
+  plainly: its first launch failed at
+  link time (exit 101) under this
+  box's disk quota fault, the linker
+  refused the write of a test binary
+  with its quota answer while the
+  volume stood at 100 percent with
+  gigabytes free, the file-count quota
+  of the standing record and not a
+  failure of the suite; the lane
+  applied the standing cure at its own
+  hand, clearing the download caches
+  and pruning the spent target
+  directories of the landed
+  fifty-ninth, sixtieth, and
+  sixty-first rounds, and the
+  segment's second launch then ran the
+  suite whole. The golden ran whole by
+  its digest alone in the same course
+  on its first attempt: the pin
+  suite's own debug flighttape binary
+  converted the fixture
+  claude_session_synthetic.jsonl at
+  1,661 bytes to a tape of 1,663 bytes
+  whose SHA-256 digest prints
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the verify subcommand accepted that
+  digest at exit 0, and the converted
+  tape stands byte-identical to the
+  oracle's fixture tape
+  tests/fixtures/tape_synthetic.json.
