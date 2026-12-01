@@ -28351,3 +28351,113 @@ ST-61. The CodeRabbit disposition
   touching no README or docs surface
   and no Grokbot file. ST-55(a) stands
   carried open by name, untouched.
+- ST-364. Round 61 opens on main
+  2667dc25925798f2a4360f499a2b1fa93cb81850,
+  the sixtieth round's merge, verified
+  at this lane's hand before anything
+  built on it: its tree stands at
+  ee523be2a4f0042cf46ea5eccc576f9379829c35
+  on 84 blobs, its single parent is
+  main
+  f329162d734811b53e3563c4d24e0aeef96a4ec1,
+  CONTRACT.md stands at 994,412 bytes
+  at blob
+  951546aad09146630988ee5bc8171ea305cd8990,
+  and the Status range reads ST-1 to
+  ST-361 with ST-362 outside it as the
+  sixtieth round's post-closure
+  record. The branch refine/st-round61
+  was created server-side at that base
+  and read back at it in the same run.
+  Coordination was read first, whole:
+  the notices directory enumerated
+  through the trees API at 2,315
+  files, 52 of them naming secondtake,
+  the sixtieth round's landing notice
+  (20261201T082200Z) and this round's
+  claim (20261201T082300Z) read whole,
+  the Grokbot notices naming
+  secondtake standing dispositioned
+  live at ST-363, Main's DECISION
+  notice (20261130T184450Z) standing
+  read whole from the prior rounds,
+  and no notice claiming this round's
+  surface beyond the owner's own
+  claim, whose surface is CONTRACT.md
+  and this round's own pull request
+  body, the README and docs surface
+  not claimed, and no notice flagging
+  this lane's assembled gate inputs.
+  The pin
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  was verified against the staged
+  tree's manifest at this lane's hand
+  before any item printed it, its tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e
+  at exactly 50 blobs. This round's
+  own staging stands as follows. The
+  base worktree was extracted fresh
+  through the API from the base tree
+  ee523be2 and verified 84 of 84
+  against that tree's manifest with no
+  extras, every file written on its
+  first attempt at 84 total write
+  attempts under the temp-and-rename
+  discipline; a second pristine
+  extraction of the same tree stands
+  as this round's local gate tree,
+  also at 84 of 84 on first attempts;
+  the oracle was extracted fresh
+  through the API and verified 35 of
+  35 against tree
+  b1ea368b770c7731bcc84af71ce138ff02411049's
+  manifest with no extras, every file
+  on its first attempt; and the pin
+  was extracted fresh through the API
+  the same way and verified 50 of 50
+  against its tree's manifest with no
+  extras, every file on its first
+  attempt. Item 3 stands passing
+  outright at this read: the
+  repository description, the README's
+  lede, and the crate manifest's
+  description field stand
+  byte-identical at 225 characters,
+  and item 8 stands NOT PASSING at
+  this read, the repository homepage
+  standing null with its topics at
+  ai-agents and rust, verified live at
+  this lane's hand. The README stands
+  at 6,388 bytes and carries no rounds
+  sentence, the line having come out
+  at the fifty-ninth round's closure;
+  two stale copies of the rounds
+  sentence stand in the docs surface
+  at 52 of 100, one in
+  book/src/introduction.md and one in
+  docs/STOREFRONT_README_DRAFT.md,
+  read live at this lane's hand in the
+  base tree's own blobs, each standing
+  outside this round's claimed surface
+  under the owner's claim and standing
+  untouched, noted here for the
+  owner's next docs pass; this round
+  writes no rounds sentence into any
+  public text. /dev/full was probed
+  genuine in this lane's own opening
+  process tree, the character device
+  1,7 at mode 020666, a 4,096-byte
+  write raising ENOSPC, the same
+  posture as the fifty-ninth and
+  sixtieth rounds' lanes; and no cell
+  in the harness, the oracle sources,
+  the staged base sources, or the port
+  sources references it, verified by
+  scan at this lane's hand, the name
+  standing only in this contract's own
+  record prose, so no figure this
+  round is contracted from it.
+  ST-55(a) stands carried open by
+  name, untouched, as it has stood
+  since the fifty-second round's
+  repair record.
