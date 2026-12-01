@@ -27396,3 +27396,100 @@ ST-61. The CodeRabbit disposition
   open by name into the next round,
   untouched, as it has stood since the
   fifty-second round's repair record.
+- ST-355. This post-closure record
+  carries the fifty-ninth round's
+  closure gate, run whole on the
+  closure tree itself, and it stands
+  outside the Status range ST-354
+  closes. The closure head stands at
+  b2af525d76ab20367846407e7255b582c7f160b5
+  on tree
+  d714ee7d40a82b6cfb7dfec9e5e46e7670fad4ab,
+  its contract at 969,108 bytes with
+  SHA-256
+  dfed2b227131a9e73dc8d3cd621566abc7744b71a936461501b64c1db69ceea8
+  and its README at 6,388 bytes with
+  the rounds line removed. One
+  irregularity in the chain stands
+  disclosed here in the open: the
+  closure's first push attempt sourced
+  its files from this lane's main
+  append worktree by the lane's own
+  error and landed as commit
+  ac6f29c399c9027a86063cef8b504501264b15e6,
+  an empty commit whose tree stands
+  identical to the ST-353 head's tree
+  9238a0d5fd0890436de0aff8c7674c94ed81e9fa,
+  and the closure commit b2af525d
+  follows it carrying ST-354 and the
+  README removal; the contract's
+  byte-prefix growth is unaffected,
+  ST-354 appending onto the ST-353
+  contract exactly. The closure gate
+  ran on the closure tree itself in
+  the same two courses as the base
+  gate. The staging was extracted
+  fresh through the API from tree
+  d714ee7d and verified 84 of 84
+  against that tree's own manifest,
+  every file written on its first
+  attempt at 84 total write attempts,
+  and verified again in the Codespace
+  at 84 of 84 against the same
+  manifest after transfer. In the
+  Codespace, on the gate's counted
+  launches: the codepoint scan exits 0
+  (U+2014 at 0, U+2013 at 0); cargo
+  fmt --check is clean; clippy is
+  clean on its first launch; cargo
+  test counts 41, paired as 2 library,
+  0 binary, 22 compare, 17 judge, and
+  0 doc on its first launch; the
+  release build completes on its first
+  launch at that machine's own digest;
+  the realistic battery counts 160
+  steps with 0 problems on its first
+  launch; the pin suite counts 241
+  tests passed with 0 failed over its
+  19 result lines on its first launch,
+  the screen standing at 13 among
+  them; and the golden ran whole by
+  its digest alone on its first
+  attempt, the converted tape at 1,663
+  bytes printing
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  verify at exit 0, byte-identical to
+  the oracle's fixture tape. In the
+  local course under the shared build
+  slot, on the same verified gate
+  extraction: the release build on its
+  first launch reproduces
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes, the closing pair
+  equal; the battery counts 34 cells
+  with 0 problems on the fresh build
+  on its first launch and 34 cells
+  with 0 problems on the banked build
+  on its first launch, the confidence
+  floor standing probed exact at 0.6
+  as at ST-351 and the chain-split
+  digest standing at 9eb0831219,
+  root-scoped to this round's own
+  oracle root, the same root as the
+  base gate's course; the realistic
+  battery counts 160 steps with 0
+  problems in the ST-183 decomposition
+  as corrected by ST-260 on its
+  relaunch, its first launch having
+  died with a runtime restart at step
+  74 of 160 and standing counted
+  nowhere; and the differential
+  harness counts 33 cases with 0
+  problems on its first launch in the
+  same continuation. The Codespace
+  stood stopped the moment its closure
+  gate finished, and stood restarted
+  once only to read its logs back
+  before stopping again. ST-55(a)
+  stands carried open by name into the
+  sixtieth round, untouched.
