@@ -27366,3 +27366,33 @@ ST-61. The CodeRabbit disposition
   differential harness's 33 cases, 34
   + 34 + 160 + 33 making the 261 this
   round stands on.
+- ST-354. Round 59 closes here. The
+  Status range of this contract now
+  reads ST-1 to ST-354, this item
+  standing inside the range it names,
+  with ST-110, ST-144, ST-150, ST-156,
+  and ST-183 standing outside it as
+  earlier rounds' records, ST-348
+  standing outside it as the
+  fifty-eighth round's post-closure
+  record, and the repair records
+  ST-189, ST-200, ST-206, ST-217,
+  ST-233, ST-246, ST-253, ST-260,
+  ST-303, ST-310, and ST-335 standing
+  outside it. This file stands at
+  969,108 bytes in the final tree.
+  This closure also removes the README
+  rounds line, exactly, in this commit
+  alone: the Status section's two
+  sentences, the statement that closed
+  perfection rounds stand at 58 of 100
+  and the sentence on what a round
+  counts as, come out under the fleet
+  ruling (Main's DECISION notice
+  20261130T184450Z, item 7), the
+  README otherwise byte-identical, and
+  the counters living in the records
+  from here. ST-55(a) stands carried
+  open by name into the next round,
+  untouched, as it has stood since the
+  fifty-second round's repair record.
