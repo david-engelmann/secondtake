@@ -27863,3 +27863,86 @@ ST-61. The CodeRabbit disposition
   name, untouched, as it has stood
   since the fifty-second round's
   repair record.
+- ST-358. The base gate ran whole on
+  the folded base tree in the local
+  course, and this item states the
+  course whole. The heavy course stood
+  charged to the per-repo Codespace
+  under the standing order, and it
+  stands exhausted at its bound: three
+  creation attempts and one start of
+  the repo's own banked machine
+  (secondtake-build, standing Shutdown
+  with its toolchain and target cache
+  from the fifty-ninth round), every
+  one refused at the account's running
+  cap with the same answer, too many
+  codespaces running, two other seats'
+  machines standing Available and
+  untouched throughout, the refusals
+  waited out and disclosed here and in
+  this lane's attempts record. The
+  gate therefore ran on this box under
+  the shared build slot, on the
+  pristine extraction of exactly tree
+  7b7c02b558bcc342e42b093bac9cae53f168b543
+  verified at 84 of 84 blobs against
+  that tree's manifest, under rustc
+  1.91.1 and this box's CPython
+  3.12.3, the family's interpreter of
+  record: the course the programme's
+  gates ran before Codespaces stood
+  adopted, and the course the
+  fifty-ninth round's harness legs and
+  its red team's limbs already ran on
+  this box on the same
+  verified-extraction discipline. On
+  the gate's counted launches, every
+  segment on its first launch: the
+  codepoint scan over the base tree's
+  own authored surfaces exits 0
+  (U+2014 at 0, U+2013 at 0); cargo
+  fmt --check is clean; clippy
+  --all-targets -- -D warnings is
+  clean; cargo test counts 41, paired
+  as 2 library, 0 binary, 22 compare,
+  17 judge, and 0 doc; the release
+  build completes, reproducing the
+  banked release binary's digest
+  exactly,
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes, byte-equal to the
+  fifty-ninth round's banked build,
+  the closing pair equal; the judgment
+  and resolver battery counts 34 cells
+  with 0 problems on the fresh build,
+  and 34 cells with 0 problems on the
+  banked build; the confidence floor
+  stands probed exact at 0.6, a tune
+  proposal judged at 0.6 itself, a
+  revert proposal judged at 0.600001,
+  and a revert proposal abstained at
+  0.599999 with its reason naming the
+  floor, the floor standing inclusive;
+  and the resolver's chain-split cells
+  at 992, 993, and 1,100 links stand
+  compared by their contracted class,
+  the oracle's stderr digest at
+  7626b13367 standing root-scoped to
+  this round's own oracle root as
+  every round's digest stands scoped
+  to its own root, the fifty-ninth
+  round's standing at 9eb0831219 at
+  its root, the fifty-eighth's at
+  d84d46d0aa, the fifty-seventh's at
+  5b45efc263, the fifty-sixth's at
+  7b714132db, the fifty-fifth's at
+  9cad5e2ef4, and the fifty-fourth's
+  at 27d80cd409. The pin suite and the
+  golden stand at ST-359, and the
+  realistic and differential batteries
+  stand at ST-360, all run in the same
+  course on the same launches. No cell
+  in the course references /dev/full,
+  and no figure in this item is
+  contracted from it.
