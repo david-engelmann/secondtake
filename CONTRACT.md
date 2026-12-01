@@ -28044,3 +28044,70 @@ ST-61. The CodeRabbit disposition
   into the next round, untouched, as
   it has stood since the fifty-second
   round's repair record.
+- ST-362. This post-closure record
+  carries the sixtieth round's closure
+  gate, run whole on the closure tree
+  itself, and it stands outside the
+  Status range ST-361 closes. The
+  closure head stands at
+  2ed314f207c8605ac59b232446677d0a7ddf44bf
+  on tree
+  68b5c6ed51c2f9cd15ef0ef679b490bd578a011f,
+  its contract at 992,029 bytes with
+  SHA-256
+  fd16fb4b91d64656f2700e615f6fd44e903f74d8874951c90544440dedcdc87e
+  and its README at 6,388 bytes,
+  unchanged this round and carrying no
+  rounds line. The closure gate ran on
+  the closure tree itself in the local
+  course under the shared build slot,
+  the Codespace course standing
+  exhausted at its bound as ST-358
+  records. The staging was extracted
+  fresh through the API from tree
+  68b5c6ed and verified 84 of 84
+  against that tree's own manifest,
+  every file written on its first
+  attempt at 84 total write attempts.
+  On the gate's counted launches,
+  every segment on its first launch:
+  the codepoint scan exits 0 (U+2014
+  at 0, U+2013 at 0); cargo fmt
+  --check is clean; clippy is clean;
+  cargo test counts 41, paired as 2
+  library, 0 binary, 22 compare, 17
+  judge, and 0 doc; the release build
+  reproduces
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes, the closing pair
+  equal; the battery counts 34 cells
+  with 0 problems on the fresh build
+  and 34 cells with 0 problems on the
+  banked build, the confidence floor
+  standing probed exact at 0.6 as at
+  ST-358 and the chain-split digest
+  standing at 7626b13367, root-scoped
+  to this round's own oracle root, the
+  same root as the base gate's course;
+  the realistic battery counts 160
+  steps with 0 problems in the ST-183
+  decomposition as corrected by
+  ST-260; the differential harness
+  counts 33 cases with 0 problems; the
+  pin suite counts 241 tests passed
+  with 0 failed over its 19 result
+  lines, the screen standing at 13
+  among them; and the golden ran whole
+  by its digest alone on its first
+  attempt, the converted tape at 1,663
+  bytes printing
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  verify at exit 0, byte-identical to
+  the oracle's fixture tape. No
+  Codespace stands running for this
+  repo at this record's close, the
+  repo's banked machine standing
+  Shutdown and untouched since the cap
+  refusals. ST-55(a) stands carried
+  open by name into the sixty-first
+  round, untouched.
