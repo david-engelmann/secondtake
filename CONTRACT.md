@@ -27185,3 +27185,117 @@ ST-61. The CodeRabbit disposition
   name, untouched, as it has stood
   since the fifty-second round's
   repair record.
+- ST-351. The base gate ran on the
+  folded base tree in two disclosed
+  courses, and this item states both
+  whole. The heavy course ran in the
+  per-repo Codespace secondtake-build
+  (standardLinux32gb), created on this
+  lane's second creation attempt after
+  the first was refused at the
+  account's running cap, on the
+  pristine tree extracted fresh
+  through the API from exactly tree
+  9ebfb66af66d407f4777ff22aeee987369690e7c,
+  transferred over SSH and verified in
+  the machine at 84 of 84 blobs
+  against that tree's manifest before
+  the gate launched, the oracle and
+  the pin transferred and verified the
+  same way at 35 of 35 and 50 of 50.
+  In that machine, on the gate's
+  counted launches under rustc 1.91.1:
+  the codepoint scan over the base
+  tree's own authored surfaces exits 0
+  (U+2014 at 0, U+2013 at 0); cargo
+  fmt --check is clean; clippy
+  --all-targets -- -D warnings is
+  clean on its first launch; cargo
+  test counts 41, paired as 2 library,
+  0 binary, 22 compare, 17 judge, and
+  0 doc on its first launch; the
+  release build completes on its first
+  launch; the pin suite and the golden
+  ran in the same machine and stand at
+  ST-352; and the realistic battery
+  ran clean there too on that
+  machine's own build, 160 steps with
+  0 problems in the decomposition
+  ST-353 records. Two legs the machine
+  could not carry, each traced byte
+  for byte. Its battery launches,
+  three on the fresh build and three
+  on the banked build, all died at the
+  same cell, J19's replay of the
+  shipped fixture, on a
+  FileNotFoundError for a fixture path
+  this lane's harness copy carried
+  unpatched from its own box, a split
+  literal the derivation pass missed;
+  the path stands repaired, and the
+  batteries ran in the local course
+  below. Its differential stood at 33
+  cases with 1 problem on each of
+  three launches, the one cell
+  D04-unknown-subcommand isolated byte
+  for byte to the oracle's own stderr
+  under the machine's uv CPython
+  3.12.16 build, which renders the
+  invalid choice's alternatives
+  unquoted, (choose from compare),
+  where this box's CPython 3.12.3, the
+  family's interpreter of record
+  across the fifty-fourth through
+  fifty-eighth rounds, renders them
+  quoted, (choose from 'compare'), the
+  form the port carries; the
+  divergence stands in the oracle's
+  interpreter, not in the port, and
+  the cell passes under the
+  interpreter of record in the local
+  course. Its release build also
+  stands at its own digest,
+  73fb8871267194f71a5ada11520dba5f, in
+  the machine's glibc 2.35 link
+  environment, where the family's pair
+  stands in this box's glibc 2.39
+  environment. The local course
+  therefore ran under the shared build
+  slot on this box, on the same
+  verified base extraction, and it ran
+  whole on its counted launches: the
+  release build on its first launch
+  reproduces the banked release
+  binary's digest exactly,
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes, byte-equal to the
+  fifty-eighth round's banked build,
+  the closing pair equal; the judgment
+  and resolver battery counts 34 cells
+  with 0 problems on the fresh build
+  on its first launch, and 34 cells
+  with 0 problems on the banked build
+  on its first launch; the confidence
+  floor stands probed exact at 0.6, a
+  tune proposal judged at 0.6 itself,
+  a revert proposal judged at
+  0.600001, and a revert proposal
+  abstained at 0.599999 with its
+  reason naming the floor, the floor
+  standing inclusive; and the
+  resolver's chain-split cells at 992,
+  993, and 1,100 links stand compared
+  by their contracted class, the
+  oracle's stderr digest at 9eb0831219
+  standing root-scoped to this round's
+  own oracle root as every round's
+  digest stands scoped to its own
+  root, the fifty-eighth round's
+  standing at d84d46d0aa at its root,
+  the fifty-seventh's at 5b45efc263,
+  the fifty-sixth's at 7b714132db, the
+  fifty-fifth's at 9cad5e2ef4, and the
+  fifty-fourth's at 27d80cd409. No
+  cell in either course references
+  /dev/full, and no figure in this
+  item is contracted from it.
