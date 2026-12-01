@@ -29306,3 +29306,48 @@ ST-61. The CodeRabbit disposition
   round, untouched, as it has stood
   since the fifty-second round's
   repair record.
+- ST-376. The closure gate ran whole
+  on the closure tree itself, in the
+  local course under the shared build
+  slot, on the tree extracted fresh
+  through the API and verified at 84
+  of 84 blobs against exactly tree
+  11bf11462b7a7b9f761d6a2fff35ae5380d8c354,
+  the tree this record's own commit's
+  parent carries, under rustc 1.91.1
+  and the interpreter of record: the
+  codepoint scan over the closure
+  tree's own authored surfaces exits 0
+  (U+2014 at 0, U+2013 at 0); cargo
+  fmt --check is clean; clippy is
+  clean; cargo test counts 41, paired
+  as 2 library, 0 binary, 22 compare,
+  17 judge, and 0 doc; the release
+  build completes, reproducing the
+  banked release binary's digest
+  exactly,
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes, the closing pair
+  equal; the battery counts 34 cells
+  with 0 problems on the fresh build
+  and 34 with 0 problems on the banked
+  build; the realistic battery counts
+  160 steps with 0 problems; the
+  differential harness counts 33 cases
+  with 0 problems; the pinned
+  flighttape suite at
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  on its tree extracted fresh and
+  verified at 50 of 50 blobs counts
+  241 passed with 0 failed over 19
+  result lines with the screen at 13;
+  and the golden stands whole by its
+  digest alone, the closure contract's
+  own SHA-256 digest standing at
+  5a88b8a82885c77e77dffa31b757d59d46616850b9113e578fc047869e2617cb.
+  Every segment ran on its first
+  launch in this course. This record
+  is the sixty-second round's
+  post-closure record and stands
+  outside the Status range the closure
+  names.
