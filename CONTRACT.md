@@ -29882,3 +29882,43 @@ ST-61. The CodeRabbit disposition
   tape stands byte-identical to the
   oracle's fixture tape
   tests/fixtures/tape_synthetic.json.
+- ST-381. The realistic battery ran on
+  the fresh build in the local course
+  on its first launch, under the
+  interpreter of record: 160 steps
+  with 0 problems, its proposals
+  standing at 60 keep, 34 revert, 22
+  tune, and 32 abstain over the 148
+  compare events the run contains, its
+  judgment statuses standing at 40
+  judged, 20 abstained, and 88 not
+  consulted over the same events, in
+  the ST-183 decomposition as
+  corrected by ST-260: the 32
+  abstentions are the 20 band
+  abstained-status steps and the 12
+  below-the-pair-floor steps, and the
+  12 refusal steps stand outside the
+  148 and produce no proposals. The
+  differential harness ran in the same
+  course on its first launch: 33 cases
+  with 0 problems, every case's exit
+  code, stdout, and stderr standing
+  equal between the port and the
+  oracle across the help, parse, and
+  compare surfaces, the D04 cell that
+  diverged in the fifty-ninth round's
+  Codespace under its newer patch
+  interpreter standing equal here
+  under the interpreter of record, as
+  ST-379's course records. The round
+  total stands at 261 run steps and
+  cases with 0 problems, traced from
+  its parts and asserted here in
+  terms: the battery's 34 cells on the
+  fresh build, the battery's 34 cells
+  on the banked build, the realistic
+  battery's 160 steps, and the
+  differential harness's 33 cases, 34
+  + 34 + 160 + 33 making the 261 this
+  round stands on.
