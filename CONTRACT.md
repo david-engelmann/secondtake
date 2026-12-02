@@ -30381,3 +30381,81 @@ ST-61. The CodeRabbit disposition
   name, untouched, as it has stood
   since the fifty-second round's
   repair record.
+- ST-386. The base gate ran whole in
+  the local course under the shared
+  build slot, on the pristine base
+  extraction of ST-385, under CPython
+  3.12.3 and rustc 1.91.1, every
+  segment on its first launch of the
+  counted run: the codepoint scan over
+  the contract at 0 em dashes and 0 en
+  dashes with the planted control
+  proven; cargo fmt clean and cargo
+  clippy clean; the cargo suite at 41
+  tests with 0 failures in its
+  standing split, 2 unit, 0 in the
+  binary's own harness, 22 library
+  integration, 17 CLI integration, and
+  0 doc tests; the release build's
+  binary and the banked prior build
+  standing equal at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes; the behavior battery
+  at 34 cells with 0 problems on the
+  fresh build, the 0.6 floor probed
+  exact inside it (0.6 judged,
+  0.600001 judged with a revert,
+  0.599999 abstained); and the battery
+  again at 34 cells with 0 problems on
+  the banked build. The course stands
+  disclosed whole. The Codespace
+  segment closed at its bound of three
+  attempts, each refused on billing
+  before any machine stood: the first
+  start of the banked machine
+  secondtake-build (created
+  2026-11-26T15:36:47Z) answered at
+  10:41:47Z that a billing issue
+  prevents the start (HTTP 402), a
+  fresh creation answered at 10:42:06Z
+  that the account stands out of
+  monthly free usage or over its
+  Codespaces budget (HTTP 402), and a
+  third start answered the billing
+  refusal again at 10:42:16Z, the
+  local course then standing as the
+  round's disclosed course. The gate's
+  first launch (11:00Z) queued under
+  the shared build slot behind other
+  lanes' holders, among them a tetlock
+  red-team run and the muda Round 45
+  red team's realistic, acquired the
+  slot at 11:40:38Z, and ran the scan
+  and format segments clean before a
+  runtime restart killed the run
+  during the clippy segment at about
+  11:44Z; its two clean segments stand
+  in this lane's records and no figure
+  rests on them. The first relaunch
+  queued behind the fleet's
+  post-restart holders and was itself
+  killed queued by a second runtime
+  restart at about 13:43Z, having
+  executed no segment, and it counts
+  nowhere. The counted relaunch
+  acquired the slot at 14:01:39Z and
+  ran every segment whole on its first
+  launch, as the figures above record.
+  No EDQUOT refusal bit anywhere in
+  the course, and no cache clearing
+  was owed. The chain-split cells
+  inside the battery printed the
+  oracle's chain digest as
+  other:1e283c3676 at the split sizes,
+  root-scoped to this round's own
+  oracle root exactly as ST-183's law
+  states and stated so here: the
+  digest does not travel between
+  roots, and the roots proven in the
+  earlier rounds stand at the figures
+  their own records state.
