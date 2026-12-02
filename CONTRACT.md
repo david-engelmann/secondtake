@@ -30567,3 +30567,29 @@ ST-61. The CodeRabbit disposition
   name, untouched, as it has stood
   since the fifty-second round's
   repair record.
+- ST-390. The closure gate for Round
+  64 ran whole in the local course
+  under the shared build slot on the
+  closure tree itself, staged from a
+  fresh extraction verified 84 of 84
+  against tree
+  747f74c50397dfe44ca2b96076971fe2d88f63de,
+  and every segment stood clean on its
+  first launch: scan 0/0, fmt and
+  clippy clean, cargo 41 as
+  2+0+22+17+0, the closing pair equal
+  at 7baea629, battery 34/0 on both
+  builds, realistic 160/0,
+  differential 33/0, pin 241 over 19
+  with screen 13, golden OK on attempt
+  1. The counted launch acquired the
+  slot at 15:01:27Z after its first
+  launch died queued in a service
+  interruption at about 14:45Z having
+  executed no segment, as the round's
+  ledger records. The closure
+  contract's SHA-256 stands at
+  29871f622a0b0c24a55f17da3c14e4f53ff73e821d22296f8ae2eb00f91eef2e
+  in all 64 characters, stated here so
+  the head contract can be verified
+  against it.
