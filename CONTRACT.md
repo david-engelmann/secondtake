@@ -31233,3 +31233,47 @@ ST-61. The CodeRabbit disposition
   name, untouched, as it has stood
   since the fifty-second round's
   repair record.
+- ST-398. The closure gate ran whole
+  on the closure tree itself in the
+  local course under the shared build
+  slot, on a pristine extraction of
+  that tree verified 84 of 84 against
+  its own manifest, under CPython
+  3.12.3 and rustc 1.91.1: the
+  codepoint scan over the closure
+  contract at 0 em dashes and 0 en
+  dashes; cargo fmt clean and cargo
+  clippy clean; the cargo suite at 41
+  tests with 0 failures in its
+  standing split; the closure build's
+  release binary and the banked prior
+  build standing equal at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes; the battery at 34
+  cells with 0 problems on the fresh
+  closure build and 34 with 0 on the
+  banked build; the realistic battery
+  at 160 steps with 0 problems; the
+  differential harness at 33 cases
+  with 0 problems; the pinned tree's
+  suite at 241 tests passed with 0
+  failed over its 19 result lines; and
+  the golden whole by its digest
+  alone, the 1,663-byte tape digesting
+  to
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  with the verify subcommand at exit 0
+  and the converted tape
+  byte-identical to the oracle's
+  fixture tape. The gate's first
+  launch died queued under the shared
+  build slot in a runtime restart
+  after queueing from 19:09Z without
+  ever holding the slot, and counts
+  nowhere; its second launch acquired
+  the slot at 20:02:51Z and ran every
+  segment whole on its first launch,
+  done at 20:13:07Z. The closure
+  contract's SHA-256 over its whole
+  1,104,773 bytes stands at
+  99f3b6c20af5738d31e200bac29acad4bb268e748365a3c20b805b86dfb30b2f.
