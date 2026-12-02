@@ -30459,3 +30459,36 @@ ST-61. The CodeRabbit disposition
   roots, and the roots proven in the
   earlier rounds stand at the figures
   their own records state.
+- ST-387. The pinned flighttape tree
+  stands at commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  on tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e,
+  its false form 74a83298cfd9
+  answering no object (probed at this
+  lane's hand in this round, the true
+  commit resolving), and its suite ran
+  in the local course on the tree
+  extracted fresh through the API and
+  verified there at 50 of 50 blobs
+  against that tree's manifest: 241
+  tests passed with 0 failed over its
+  19 result lines on its first launch
+  in this course, the screen standing
+  at 13 among them in its own result
+  line, no link failure standing
+  against this round's segment. The
+  golden ran whole by its digest alone
+  in the same course on its first
+  attempt: the pin suite's own debug
+  flighttape binary converted the
+  fixture
+  claude_session_synthetic.jsonl at
+  1,661 bytes to a tape of 1,663 bytes
+  whose SHA-256 digest prints
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the verify subcommand accepted that
+  digest at exit 0, and the converted
+  tape stands byte-identical to the
+  oracle's fixture tape
+  tests/fixtures/tape_synthetic.json.
