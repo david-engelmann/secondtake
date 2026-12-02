@@ -30593,3 +30593,35 @@ ST-61. The CodeRabbit disposition
   in all 64 characters, stated here so
   the head contract can be verified
   against it.
+- ST-391. Repair record, appended
+  after the closure at the Step 0
+  disposition of pull request 113 and
+  standing outside the Status range,
+  which reads ST-1 to ST-389. The
+  CodeRabbit review of that pull
+  request (review 6153759743, its
+  inline comment 4771866513) found one
+  Minor against ST-390 and it is
+  valid: ST-390 states the closure
+  contract's SHA-256 and says it
+  stands so the head contract can be
+  verified against it, without naming
+  the prefix the digest covers. The
+  digest
+  29871f622a0b0c24a55f17da3c14e4f53ff73e821d22296f8ae2eb00f91eef2e
+  covers the closure contract exactly,
+  the 1,081,242 bytes of the contract
+  ending at ST-389, and it is the head
+  contract's prefix of that length
+  that verifies against it,
+  re-verified at this lane's hand
+  after the finding: the head contract
+  whole, at 1,082,162 bytes through
+  ST-390, hashes to
+  59d62db02521c877554b6d4e40eee4980d00744c3205a3b0afb0cfb840762adc,
+  a different digest, as it must.
+  ST-390 stands unrewritten; this
+  record carries the correction, and a
+  reader verifying the closure
+  contract takes the 1,081,242-byte
+  prefix ending at ST-389.
