@@ -1,10 +1,22 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/lockup-dark.svg">
+    <img src="docs/media/lockup-light.svg" alt="secondtake" width="780">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/david-engelmann/secondtake/actions/workflows/ci.yml"><img src="https://github.com/david-engelmann/secondtake/actions/workflows/ci.yml/badge.svg" alt="ci"></a>
+  <a href="https://github.com/david-engelmann/secondtake/actions/workflows/clean-install.yml"><img src="https://github.com/david-engelmann/secondtake/actions/workflows/clean-install.yml/badge.svg" alt="clean-install"></a>
+  <a href="https://github.com/david-engelmann/secondtake/actions/workflows/docs.yml"><img src="https://github.com/david-engelmann/secondtake/actions/workflows/docs.yml/badge.svg" alt="docs"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-emerald.svg" alt="MIT License"></a>
+</p>
+
 # secondtake
 
 The regression watch for setup changes: traces from before and after any change, matched by task class and compared on cost, time, rework, and rescue rate, ending in a keep, tune, or revert proposal with the numbers attached.
 
 Secondtake compares two sets of flighttape tapes, the runs recorded before a setup change and the runs recorded after it. A change is registered by hand, with its date, before any measurement is claimed. The tool matches the tapes by task, compares each pair on cost, time, rework, and rescue rate, and prints one document carrying the pairs, the aggregates, and a single proposal. Where exactly one measure regresses, a decision model judges the comparison from a deterministic card, and its choice stands only at the confidence the document states.
-
-[![ci](https://github.com/david-engelmann/secondtake/actions/workflows/ci.yml/badge.svg)](https://github.com/david-engelmann/secondtake/actions/workflows/ci.yml)
 
 ## Run it in 30 seconds
 
@@ -25,6 +37,10 @@ $ grep -E '"(regressions|proposal)"' comparison.json
 
 The after tape spent fewer tokens on the same task and nothing else moved past its margin, so no measure regressed and the proposal is keep. No model was asked, since the deterministic rule settles every case outside the one-regression band.
 
+<p align="center">
+  <img src="docs/media/money-shot.gif" alt="secondtake compare CLI capture" width="880">
+</p>
+
 ## What it covers and what it does not
 
 | Secondtake does | Secondtake does not |
@@ -40,14 +56,46 @@ The after tape spent fewer tokens on the same task and nothing else moved past i
 
 | Tool | What it covers |
 | --- | --- |
-| [flighttape](https://github.com/david-engelmann/flighttape) | Records the agent run itself as one tape of events, tool calls, diffs, spend, timings, and outcome |
+| [flighttape](https://github.com/david-engelmann/flighttape) | Records the agent run itself as one canonical `1.0` tape of events, tool calls, spend, timings, and outcome |
+| [touchstone](https://github.com/david-engelmann/touchstone) | Tracks each proposed setup change as a registered experiment with a keep, kill, or rerun verdict |
+| [retroforge](https://github.com/david-engelmann/retroforge) | Turns multi-session flight tapes into proposed setup hunks across rules, hooks, and rosters |
+| [unheard](https://github.com/david-engelmann/unheard) | Scores standing instructions by observed obedience across runs |
+| [bluepencil](https://github.com/david-engelmann/bluepencil) | Strikes ignored rules, rewrites misread ones, and promotes buried ones with quoted receipts |
+| [onrecord](https://github.com/david-engelmann/onrecord) | Keeps cross-session claims with their evidence receipts and supersession chains |
+| [tetlock](https://github.com/david-engelmann/tetlock) | Records pre-action expectations and grades them against what happened |
+| [muda](https://github.com/david-engelmann/muda) | Meters monthly Git rework back to the commit that caused it |
+| [impatient-programming](https://github.com/david-engelmann/impatient-programming) | States the ten engineering principles and executable document guard governing the line |
 | [badbatch](https://github.com/david-engelmann/badbatch) | Lists every artifact downstream of a bad run so it can be recalled |
 | [paperproof](https://github.com/david-engelmann/paperproof) | Checks an agent's work report against the evidence it cites |
 | [recognitio](https://github.com/david-engelmann/recognitio) | Pulls a pull request or commit range into one verified review packet |
 
+<p align="center">
+  <img src="docs/media/retrospective-arc.svg" alt="Retrospective Line ten-repository architecture" width="900">
+</p>
+
+## Architecture
+
+<p align="center">
+  <img src="docs/media/architecture.svg" alt="secondtake four-axis evaluation architecture" width="900">
+</p>
+
+## Performance
+
+<p align="center">
+  <img src="docs/media/benchmark-chart.svg" alt="secondtake benchmark profile" width="900">
+</p>
+
+Measured on a GitHub-hosted `ubuntu-latest` runner (`AMD EPYC 7763`, `--release`, `744.4 KiB` stripped thin-LTO binary). Details in [docs/PERFORMANCE.md](docs/PERFORMANCE.md):
+
+| Matched Pairs | Total Tapes Scored | `compare` Latency (`-o`) | Throughput |
+| ---: | ---: | ---: | ---: |
+| `25` | `50` | `15.36 ms` | `3,255 tapes/s` |
+| `100` | `200` | `56.51 ms` | `3,539 tapes/s` |
+| `250` | `500` | `138.57 ms` | `3,608 tapes/s` |
+
 ## Documentation
 
-The [docs index](docs/README.md) lists every guide. The [operator guide](docs/GUIDE.md) covers the compare command, the registration file, task-key pairing, and the judge. [Wire formats](docs/FORMATS.md) and the JSON schemas under [schema/](schema/) describe each input and the comparison document. [Architecture](docs/ARCHITECTURE.md), [performance](docs/PERFORMANCE.md), [comparison with other tools](docs/COMPARISON.md), and the [FAQ](docs/FAQ.md) cover the rest.
+The [docs index](docs/README.md) and [searchable handbook](https://david-engelmann.github.io/secondtake/) list every guide. The [operator guide](docs/GUIDE.md) covers the compare command, the registration file, task-key pairing, and the judge. [Wire formats](docs/FORMATS.md) and the JSON schemas under [schema/](schema/) describe each input and the comparison document. [Architecture](docs/ARCHITECTURE.md), [performance](docs/PERFORMANCE.md), [examples](examples/README.md), [comparison with other tools](docs/COMPARISON.md), and the [FAQ](docs/FAQ.md) cover the rest.
 
 ## Install
 

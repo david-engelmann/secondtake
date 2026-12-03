@@ -81,13 +81,13 @@ Below `min_pairs` the proposal is `abstain`. With zero regressions it is `keep`,
   <img src="media/benchmark-chart.svg" alt="benchmark profile" width="900">
 </p>
 
-Measured on a GitHub-hosted `ubuntu-latest` runner (`--release`, `742.5 KiB` binary; details in [docs/PERFORMANCE.md](performance.md)):
+Measured on a GitHub-hosted `ubuntu-latest` runner (`--release`, `744.4 KiB` binary; details in [docs/PERFORMANCE.md](performance.md)):
 
 | Matched Pairs | Total Tapes Scored | `compare` Latency (`-o`) | Throughput |
 | ---: | ---: | ---: | ---: |
-| `25` | `50` | `18.15 ms` | `2,755 tapes/s` |
-| `100` | `200` | `65.75 ms` | `3,042 tapes/s` |
-| `250` | `500` | `160.72 ms` | `3,111 tapes/s` |
+| `25` | `50` | `15.36 ms` | `3,255 tapes/s` |
+| `100` | `200` | `56.51 ms` | `3,539 tapes/s` |
+| `250` | `500` | `138.57 ms` | `3,608 tapes/s` |
 
 ## Where `secondtake` Fits in the Retrospective Line
 
@@ -107,7 +107,7 @@ Measured on a GitHub-hosted `ubuntu-latest` runner (`--release`, `742.5 KiB` bin
 
 ## Status
 
-The compare command is complete for its scope and is held to the Python it replaced by a differential harness over synthetic tape sets. Closed perfection rounds, 52 of 100. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
+The compare command is complete for its scope and is held to the Python it replaced by a differential harness over synthetic tape sets.
 
 ## License
 
