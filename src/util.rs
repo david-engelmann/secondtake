@@ -19,18 +19,22 @@ pub fn obj(pairs: Vec<(&str, Value)>) -> Value {
     )
 }
 
+/// A reader integer value from a canonical digit string.
 pub fn int(digits: &str) -> Value {
     Value::Int(digits.to_string())
 }
 
+/// A reader integer value from an `i128`.
 pub fn int_i128(value: i128) -> Value {
     Value::Int(value.to_string())
 }
 
+/// A reader integer value from a `usize`.
 pub fn int_usize(value: usize) -> Value {
     Value::Int(value.to_string())
 }
 
+/// A reader string value.
 pub fn text(value: &str) -> Value {
     Value::Str(Text::from_str(value))
 }
@@ -331,9 +335,11 @@ pub fn text_cmp_py(a: &[u16], b: &[u16]) -> std::cmp::Ordering {
 /// message. Each error type implements FromMessage;
 /// the one constructor lives here.
 pub trait FromMessage: Sized {
+    /// Wrap an error message as this type.
     fn from_message(message: String) -> Self;
 }
 
+/// Construct an error of type `T` from a message.
 pub fn err<T: FromMessage>(message: impl Into<String>) -> T {
     T::from_message(message.into())
 }

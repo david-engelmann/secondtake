@@ -19,6 +19,8 @@ use crate::util::{
     is_number, json_text_depth, obj, stderr_render, text, text_cmp_py, FromMessage,
 };
 
+/// The deterministic proposal rule, as written on the
+/// comparison document.
 pub const PROPOSAL_RULE: &str = "abstain for insufficient evidence below the pair \
 floor; keep when no measure regresses past its margin, revert when two or more \
 do; in the one-regression band a configured judge's choice stands at \
@@ -27,6 +29,8 @@ the tune standing; a measure with no usable pairs neither regresses nor clears";
 
 const MARGIN_KEYS: [&str; 4] = ["cost_pct", "time_pct", "rework_per_pair", "rescue_points"];
 
+/// A refused comparison or a refused registration,
+/// carrying the error text printed to the operator.
 #[derive(Debug, Clone, PartialEq)]
 pub struct CompareError(pub String);
 
@@ -49,13 +53,21 @@ impl FromMessage for CompareError {
 /// pair floor.
 #[derive(Clone, Debug)]
 pub struct Registration {
+    /// The registered setup change, as given.
     pub change: String,
+    /// The date the change was registered, as given.
     pub date: String,
+    /// The four margins in canonical order: cost_pct,
+    /// time_pct, rework_per_pair, and rescue_points.
     pub margins: [Value; 4],
+    /// The pair floor. Below this count the proposal is
+    /// abstain for insufficient evidence.
     pub min_pairs: Value,
 }
 
 impl Registration {
+    /// The registration as a document object, with
+    /// margins under their canonical keys.
     pub fn to_value(&self) -> Value {
         obj(vec![
             ("change", text(&self.change)),
@@ -146,6 +158,8 @@ fn single_line_check(value: &Text) -> Result<String, &'static str> {
     Ok(value.as_str().unwrap_or_default())
 }
 
+/// Load and validate a registration from `path`.
+/// `display` is the path as shown in error text.
 pub fn load_registration(path: &Path, display: &str) -> Result<Registration, CompareError> {
     let raw = match std::fs::read(path) {
         Ok(raw) => raw,
@@ -538,6 +552,12 @@ fn judge_outcome(
     Ok((choice, Value::Object(judgment)))
 }
 
+/// Compare the before and after tape directories under
+/// `registration`, optionally consulting `judge` in the
+/// one-regression band, and return the comparison
+/// document. `before_display` and `after_display` are
+/// the directory paths as shown in the document and in
+/// error text.
 pub fn compare(
     before_dir: &Path,
     before_display: &str,

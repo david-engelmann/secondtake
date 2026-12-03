@@ -26,9 +26,15 @@ use flighttape::value::{Text, Value};
 
 use crate::util::int_to_i128;
 
+/// One redo moment: a later tool call that repeats an
+/// earlier call after an error result for that earlier
+/// call.
 pub struct RedoMoment {
+    /// The seq of the later, repeating tool call.
     pub seq: i128,
+    /// The seq of the earlier tool call it repeats.
     pub earlier_seq: i128,
+    /// The tool name shared by both calls.
     pub tool: Text,
 }
 

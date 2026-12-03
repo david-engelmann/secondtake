@@ -17,8 +17,14 @@ use crate::emit::py_float;
 use crate::compare::Registration;
 use crate::util::{err, int_is_negative, json_text_depth, number_as_f64, obj, text, FromMessage};
 
+/// The judge model name written on the card and on the
+/// comparison document.
 pub const MODEL: &str = "jev-1.13.0";
+/// The four proposal labels a judge may choose, in
+/// document order.
 pub const LABELS: [&str; 4] = ["keep", "tune", "revert", "abstain"];
+/// The confidence at which a judged choice stands.
+/// Below this floor the proposal is abstain.
 pub const CONFIDENCE_FLOOR: f64 = 0.6;
 
 const FRAMING_SEVERITY: &str = "\n\nRate the severity of the tradeoff between \
@@ -27,6 +33,8 @@ const FRAMING_MATCH: &str = "\n\nRate the confidence that the matched pairs \
 compare like with like, given the ambiguous, unmatched, and excluded counts, \
 on the scale given.";
 
+/// A refused or unavailable judgment, carrying the
+/// error text recorded on the document.
 #[derive(Debug, Clone, PartialEq)]
 pub struct JudgeError(pub String);
 
@@ -46,8 +54,13 @@ impl FromMessage for JudgeError {
 
 /// The counts the card's second line states.
 pub struct CardCounts {
+    /// Task keys that could not be paired because
+    /// either side held more than one tape.
     pub ambiguous: usize,
+    /// Tapes whose task key had no counterpart on the
+    /// other side.
     pub unmatched: usize,
+    /// Tapes set aside as unreadable, with the reason.
     pub excluded: usize,
 }
 
@@ -121,6 +134,8 @@ fn counted_line(
 
 const UNMEASURED: &str = "unmeasured, no pair records it on both sides.";
 
+/// Build the judge card for one comparison, the text
+/// a transport is asked to answer.
 pub fn build_card(
     registration: &Registration,
     aggregates: &Value,
@@ -254,6 +269,8 @@ pub fn confidence_below_floor(confidence: &Value) -> bool {
 /// A judge transport: answers a card with the recorded
 /// response shapes, or raises JudgeError.
 pub trait Transport {
+    /// Answer one call on `card`. `kind` is `choice`,
+    /// `severity`, or `match`.
     fn ask(&self, card: &str, kind: &str) -> Result<Value, JudgeError>;
 }
 
@@ -339,6 +356,9 @@ pub struct FixtureTransport {
 }
 
 impl FixtureTransport {
+    /// Load recorded answers from a judgments file at
+    /// `path`. `display` is the path as shown in error
+    /// text.
     pub fn load(path: &Path, display: &str) -> Result<FixtureTransport, JudgeError> {
         let raw = match std::fs::read(path) {
             Ok(raw) => raw,
@@ -442,6 +462,8 @@ pub struct LiveTransport {
 }
 
 impl LiveTransport {
+    /// A live transport that runs `script` for each
+    /// call, as named by JEV_CALL.
     pub fn new(script: std::ffi::OsString) -> LiveTransport {
         LiveTransport { script }
     }
