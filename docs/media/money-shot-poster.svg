@@ -7,20 +7,21 @@
   <circle cx="52" cy="31" r="6" fill="#F59E0B"/>
   <circle cx="72" cy="31" r="6" fill="#10B981"/>
   <text x="106" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94A3B8">secondtake  --  verified CLI capture</text>
-  <rect x="24" y="68" width="912" height="25" rx="5" fill="#152036"/>
-  <text x="34" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#F8FAFC">$ secondtake compare examples/before examples/after --registration examples/registration.json</text>
-  <text x="34" y="115" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#34D399">{ &quot;registration&quot;: { &quot;change&quot;: &quot;new system prompt&quot;, &quot;min_pairs&quot;: 1 },</text>
-  <text x="34" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#94A3B8">  &quot;matching_rule&quot;: &quot;canonical form 1 digest of first main-chain user message&quot;,</text>
-  <text x="34" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#E2E8F0">  &quot;pairs&quot;: [{ &quot;key&quot;: &quot;ac3c7df17a5e22f8...&quot;, &quot;before_file&quot;: &quot;session.json&quot;, &quot;after_file&quot;: &quot;session.json&quot;,</text>
-  <text x="34" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#34D399">              &quot;deltas&quot;: { &quot;cost&quot;: -10, &quot;time_seconds&quot;: 0.0, &quot;rework&quot;: 0 } }],</text>
-  <text x="34" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#E2E8F0">  &quot;aggregates&quot;: { &quot;pairs&quot;: 1, &quot;cost&quot;: { &quot;before_mean&quot;: 200.0, &quot;after_mean&quot;: 190.0, &quot;delta_pct&quot;: -5.0 },</text>
-  <text x="34" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#E2E8F0">                  &quot;time&quot;: { &quot;delta_pct&quot;: 0.0 }, &quot;rework&quot;: { &quot;delta&quot;: 0.0 }, &quot;regressions&quot;: [] },</text>
-  <text x="34" y="301" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#34D399">  &quot;proposal&quot;: &quot;keep&quot;,</text>
-  <text x="34" y="332" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#94A3B8">  &quot;judgment&quot;: { &quot;status&quot;: &quot;not_consulted&quot;, &quot;reason&quot;: &quot;the deterministic rule is conclusive&quot; } }</text>
-  <rect x="24" y="347" width="912" height="25" rx="5" fill="#152036"/>
-  <text x="34" y="363" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#F8FAFC">$ secondtake compare examples/before examples/after --registration examples/registration.json -o examples/before/out.json</text>
-  <text x="34" y="394" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#F87171">error, secondtake writes nothing inside the tape sets it reads   [exit 1]</text>
+  <rect x="24" y="65" width="912" height="27" rx="5" fill="#152036"/>
+  <text x="34" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F8FAFC">$ secondtake compare examples/before examples/after --registration examples/registration.json -o comparison.json</text>
+  <rect x="24" y="95" width="912" height="27" rx="5" fill="#152036"/>
+  <text x="34" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F8FAFC">$ grep -E &#x27;&quot;(change|delta_pct|regressions|proposal|status|reason)&quot;&#x27; comparison.json</text>
+  <text x="34" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#34D399">    &quot;change&quot;: &quot;new system prompt&quot;,</text>
+  <text x="34" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#34D399">      &quot;delta_pct&quot;: -5.0</text>
+  <text x="34" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#E2E8F0">      &quot;delta_pct&quot;: 0.0</text>
+  <text x="34" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#34D399">  &quot;regressions&quot;: [],</text>
+  <text x="34" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#34D399">  &quot;proposal&quot;: &quot;keep&quot;,</text>
+  <text x="34" y="290" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">    &quot;status&quot;: &quot;not_consulted&quot;,</text>
+  <text x="34" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">    &quot;reason&quot;: &quot;the deterministic rule is conclusive&quot;</text>
+  <rect x="24" y="335" width="912" height="27" rx="5" fill="#152036"/>
+  <text x="34" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F8FAFC">$ secondtake compare examples/before examples/after --registration examples/registration.json -o examples/before/out.json</text>
+  <text x="34" y="380" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#F87171">error, secondtake writes nothing inside the tape sets it reads</text>
   <line x1="12" y1="492" x2="948" y2="492" stroke="#1E293B" stroke-width="1"/>
   <circle cx="32" cy="510" r="4.5" fill="#10B981"/>
-  <text x="44" y="514" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#34D399">KEEP VERDICT  |  742.5 KiB binary  |  500 tapes (250 pairs) scored in 160.72 ms (3,111 tapes/s)</text>
+  <text x="44" y="514" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#34D399">KEEP VERDICT  |  744.4 KiB LTO binary  |  500 tapes (250 pairs) scored in 138.57 ms (3,608 tapes/s)</text>
 </svg>

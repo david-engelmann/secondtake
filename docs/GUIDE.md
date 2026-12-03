@@ -25,6 +25,8 @@ JSON Schemas (Draft 2020-12) for every input and output document ship under `sch
 
 ## 1. Installation
 
+> **Note**: No tagged GitHub Release or `crates.io` package has been published yet (`secondtake` publishes to `crates.io` after `flighttape` `1.0.0`), so building from source is the active route today. The `install.sh` and `install.ps1` release-archive installers activate once `v0.1.0` is tagged.
+
 ### Prebuilt Binary (`install.sh`)
 
 On Linux and macOS (`x86_64` and `aarch64`), `install.sh` downloads a release archive, verifies its SHA-256 checksum against `SHA256SUMS`, and installs `secondtake` to `$HOME/.local/bin` (or `--bin-dir`):
