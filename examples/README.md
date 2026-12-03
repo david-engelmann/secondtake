@@ -9,7 +9,7 @@ The repository ships one before tape, one after tape, a registration, and a refe
 
 ## Compare the shipped tapes
 
-From a checkout, build the binary first.
+From the repository root, build the binary first.
 
 ```sh
 cargo build

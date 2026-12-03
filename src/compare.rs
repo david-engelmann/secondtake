@@ -556,8 +556,8 @@ fn judge_outcome(
 /// `registration`, optionally consulting `judge` in the
 /// one-regression band, and return the comparison
 /// document. `before_display` and `after_display` are
-/// the directory paths as shown in the document and in
-/// error text.
+/// used only in `load_set` error text, not in the
+/// comparison document.
 pub fn compare(
     before_dir: &Path,
     before_display: &str,
