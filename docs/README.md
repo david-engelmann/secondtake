@@ -17,7 +17,7 @@ Welcome to the documentation suite for `secondtake`, the matched-pair regression
 | [Technical Architecture](ARCHITECTURE.md) | Systems engineers & contributors | Four-axis behavioral scoring, margin bands, one-regression decision card, write-isolation guard |
 | [Wire Formats & Schemas](FORMATS.md) | Integrators & CI authors | `registration.json` input fields, `comparison.json` output members, `judgments.json` replay file and live connector |
 | [Ecosystem Comparison](COMPARISON.md) | Evaluators & leads | How `secondtake` differs from general eval frameworks (Promptfoo, Braintrust, Inspect) and `flighttape compare` |
-| [Performance & Scale](PERFORMANCE.md) | Infrastructure teams | Measured benchmarks up to `500` tapes / `250` matched pairs (`160.72 ms`, `3,111` tapes/sec) |
+| [Performance & Scale](PERFORMANCE.md) | Infrastructure teams | Measured benchmarks up to `500` tapes / `250` matched pairs (`138.57 ms`, `3,608` tapes/sec) |
 | [Frequently Asked Questions](FAQ.md) | All users | Pre-registration rationale, `ambiguous` vs `unmatched` pairs, when the judge is consulted |
 
 ## Machine-Readable Contracts
