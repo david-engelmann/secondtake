@@ -14,6 +14,7 @@ Welcome to the documentation suite for `secondtake`, the matched-pair regression
 | Document | Audience | Contents |
 | :--- | :--- | :--- |
 | [Operator & Integrator Guide](GUIDE.md) | Prompt & eval engineers | Installation, `compare` CLI, registration schema, Canonical Form 1 task-key pairing, JEV live/replay judge |
+| [Examples](../examples/README.md) | Operators | Shipped before and after tapes, the registration, the compare command with captured output, and the reference live-judge script |
 | [Technical Architecture](ARCHITECTURE.md) | Systems engineers & contributors | Four-axis behavioral scoring, margin bands, one-regression decision card, write-isolation guard |
 | [Wire Formats & Schemas](FORMATS.md) | Integrators & CI authors | `registration.json` input fields, `comparison.json` output members, `judgments.json` replay file and live connector |
 | [Ecosystem Comparison](COMPARISON.md) | Evaluators & leads | How `secondtake` differs from general eval frameworks (Promptfoo, Braintrust, Inspect) and `flighttape compare` |
@@ -23,7 +24,7 @@ Welcome to the documentation suite for `secondtake`, the matched-pair regression
 ## Machine-Readable Contracts
 
 - Schemas: [`../schema/registration.schema.json`](../schema/registration.schema.json), [`../schema/judgments.schema.json`](../schema/judgments.schema.json), [`../schema/comparison.schema.json`](../schema/comparison.schema.json)
-- Runnable Examples: [`../examples/before/`](../examples/before/), [`../examples/after/`](../examples/after/), [`../examples/registration.json`](../examples/registration.json), [`../examples/jev_call_example.py`](../examples/jev_call_example.py)
+- Runnable Examples: [`../examples/README.md`](../examples/README.md), [`../examples/before/`](../examples/before/), [`../examples/after/`](../examples/after/), [`../examples/registration.json`](../examples/registration.json), [`../examples/jev_call_example.py`](../examples/jev_call_example.py)
 
 ## Distribution, Containers, Manual Page, and Reproducible Benchmarks
 
