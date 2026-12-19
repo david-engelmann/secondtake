@@ -32505,3 +32505,40 @@ ST-61. The CodeRabbit disposition
   differential harness's 33 cases, 34
   + 34 + 160 + 33 making the 261 this
   round stands on.
+- ST-411. The round closes with the
+  Status range at ST-1 to ST-411 and
+  this item inside it, its own closing
+  figure carried by the placeholder
+  construction this contract's closure
+  items have used since the
+  forty-third round: the size below
+  was solved against the closure text
+  itself before this item was
+  appended, the placeholder replaced
+  by the solved figure at matching
+  digit width, and the post-closure
+  record outside the range replaces
+  the solved figure with the true
+  closure head size and carries the
+  closure contract's SHA-256 and the
+  closure gate's figures, so no solved
+  figure is ever the record's last
+  word on the closure head's size. The
+  contract stands at 1,151,096 bytes
+  at the closure head. The round's
+  verified content stands as its items
+  record: the settlement at ST-406,
+  the opening at ST-407, the base gate
+  at ST-408, the pin suite and the
+  golden at ST-409, and the realistic
+  battery, the differential harness,
+  and the round total of 261 at
+  ST-410, the total asserted in terms
+  there. ST-55(a) stands carried open
+  by name into the next round,
+  untouched, as ST-406 records. The
+  storefront re-verification stands as
+  ST-406 and ST-407 record it, item 3
+  passing outright and item 8 standing
+  NOT PASSING while the homepage
+  stands null.
