@@ -31711,3 +31711,78 @@ ST-61. The CodeRabbit disposition
   name, untouched, as it has stood
   since the fifty-second round's
   repair record.
+- ST-401. The base gate ran whole in
+  the local course under the shared
+  build slot, on the pristine base
+  extraction of ST-400, under CPython
+  3.12.3 and rustc 1.91.1, every
+  segment on its first launch of the
+  counted run: the codepoint scan over
+  the contract at 0 em dashes and 0 en
+  dashes with the planted control
+  proven; cargo fmt clean and cargo
+  clippy clean; the cargo suite at 41
+  tests with 0 failures in its
+  standing split, 2 unit, 0 in the
+  binary's own harness, 22 library
+  integration, 17 CLI integration, and
+  0 doc tests; the release build's
+  binary and the banked prior build
+  standing equal at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes; the behavior battery
+  at 34 cells with 0 problems on the
+  fresh build, the 0.6 floor probed
+  exact inside it (0.6 judged,
+  0.600001 judged with a revert,
+  0.599999 abstained); and the battery
+  again at 34 cells with 0 problems on
+  the banked build. The course stands
+  disclosed whole. The Codespace
+  segment closed at its bound of three
+  attempts, each refused on billing
+  before any machine stood: the first
+  start of the banked machine
+  secondtake-build (created
+  2026-11-26T15:36:47Z) answered at
+  08:26:02Z that a billing issue
+  prevents the start (HTTP 402), a
+  fresh creation answered at 08:26:31Z
+  that the account stands out of
+  monthly free usage or over its
+  Codespaces budget (HTTP 402), and a
+  third start answered the billing
+  refusal again at 08:26:38Z, the
+  local course then standing as the
+  round's disclosed course. The gate's
+  first launch, launched at 08:27:37Z,
+  queued under the shared build slot
+  behind other lanes' holders (a muda
+  driver holding the slot for about
+  105 minutes, then a gated62 and ww62
+  pair) and died queued in a runtime
+  restart, its flock process standing
+  gone at the 10:25Z read with no log
+  ever written and the slot never
+  held; it counts nowhere, as the
+  line's restart-killed queued
+  launches count nowhere. The gate's
+  counted launch, launched at
+  10:25:43Z, queued behind other
+  lanes' holders, acquired the slot at
+  10:41:34Z, and ran every segment
+  whole on its first launch, done at
+  11:17:40Z; no figure rests on a
+  queued or partial run. No EDQUOT
+  refusal bit anywhere in the course,
+  and no cache clearing was owed. The
+  chain-split cells inside the battery
+  printed the oracle's chain digest as
+  other:6296fcf322 at the split sizes,
+  root-scoped to this round's own
+  oracle root exactly as ST-183's law
+  states and stated so here: the
+  digest does not travel between
+  roots, and the roots proven in the
+  earlier rounds stand at the figures
+  their own records state.
