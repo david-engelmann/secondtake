@@ -32542,3 +32542,90 @@ ST-61. The CodeRabbit disposition
   passing outright and item 8 standing
   NOT PASSING while the homepage
   stands null.
+- ST-412. Post-closure record for
+  Round 67, outside the Status range.
+  The closure head stands at
+  544c002f0bb67f546f051974f2a99819497e9907
+  on tree
+  347a0c5ba0af5c0b387dce3c705ed5167e142d68,
+  the contract there at 1,151,096
+  bytes, which is the true closure
+  head size replacing the solved
+  figure ST-411 carries, and the
+  closure contract's SHA-256 stands at
+  1f49a24a243fe117ed2acf8238de89077b997ccb68625b80d0b7c57b9c28ebb8,
+  verified at this lane's hand:
+  ST-411's append stands as an exact
+  byte prefix over the ST-410 head's
+  contract at its first 1,149,778
+  bytes, and the closure head's
+  contract carries headings for every
+  item ST-1 to ST-411 (409 in the
+  standing dash form, ST-61 and ST-67
+  in the variant heading form those
+  two items have always carried), its
+  last range statement reading ST-1 to
+  ST-411. The closure gate ran whole
+  on the closure tree itself, on the
+  pristine extraction of that tree
+  verified 84 of 84 against its own
+  manifest, in the local course under
+  the shared build slot, and its
+  course stands disclosed whole: its
+  first launch, launched at 21:06:02Z,
+  queued behind another lane's driver
+  holding the slot for about 80
+  minutes, acquired the slot at
+  22:02:47Z, and ran six segments
+  whole (the scan, the format check,
+  clippy, the cargo suite, the release
+  build, and the battery on the fresh
+  build) before a runtime restart at
+  about 22:15Z killed it during the
+  remaining segments; it counts
+  nowhere as a gate, its completed
+  segments standing in the logs for
+  what they are. Its counted launch,
+  launched at 22:16:29Z in the thin
+  post-restart queue, ran every
+  segment whole on its first launch
+  and finished at 22:31:55Z: the
+  codepoint scan at 0 em dashes and 0
+  en dashes with the planted control
+  proven; cargo fmt clean and cargo
+  clippy clean; the cargo suite at 41
+  tests with 0 failures in its
+  standing split, 2 unit, 0 in the
+  binary's own harness, 22 library
+  integration, 17 CLI integration, and
+  0 doc tests; the closure tree's own
+  release build standing equal to the
+  banked build at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac;
+  the behavior battery at 34 cells
+  with 0 problems on the closure build
+  and again at 34 cells with 0
+  problems on the banked build, the
+  0.6 floor probed exact inside it and
+  the chain-split digest standing
+  equal at 981403d5cf at this round's
+  own oracle root, the fourteenth root
+  of ST-408's account; the realistic
+  battery at 160 steps with 0 problems
+  in the ST-183 decomposition as
+  corrected by ST-260; the
+  differential harness at 33 cases
+  with 0 problems; the pin suite at
+  241 tests passed with 0 failed over
+  its 19 result lines with the screen
+  standing at 13; and the golden whole
+  by its digest alone on its first
+  attempt, the converted tape at 1,663
+  bytes printing
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  and the verify subcommand accepting
+  it at exit 0. The Status range
+  stands at ST-1 to ST-411 with this
+  record outside it, and ST-55(a)
+  stands carried open by name into
+  Round 68, untouched.
