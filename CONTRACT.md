@@ -33225,3 +33225,66 @@ ST-61. The CodeRabbit disposition
   this closure tree itself, its
   figures standing for the
   post-closure record.
+- ST-420. Post-closure record for
+  Round 68. The closure head stands as
+  commit
+  4248715c8329deaae5b7185dc258956423e68b61
+  on tree
+  fa24ea992cd78d6dd0f69d749a7da9eb7ee55220.
+  The closure contract stands at
+  1,175,403 bytes, the figure ST-419
+  carries solved against the closure
+  text itself by the standing
+  placeholder method, and its SHA-256
+  over the whole of the closure
+  contract stands at
+  b3561c1e3f0c90b64ebdc349061283d7d99f7706f425afc1fac2b5da9aef0e06,
+  the span covered being the closure
+  contract entire from its first byte
+  to its last. The closure gate stands
+  run whole on the closure tree itself
+  in the local course, the gate tree
+  extracted fresh from the closure
+  tree's own manifest (tree
+  fa24ea992cd78d6dd0f69d749a7da9eb7ee55220)
+  through the API and verified blob
+  for blob and mode for mode. Its
+  first launch waited queued on the
+  shared build slot and died in a
+  runtime restart before it started,
+  counting nowhere, and its counted
+  launch then ran whole, every segment
+  at exit 0 on its first attempt. The
+  scan stands at 0 and 0, the format
+  check stands clean, clippy stands
+  clean, cargo stands at 41 tests in
+  its decomposition at 0 failures, and
+  the closing pair stands equal at
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes on the closure tree
+  itself. The battery stands at 34
+  cells at 0 problems on both builds,
+  the realistic at 160 steps at 0
+  problems, the differential at 33
+  cases at 0 problems, the pin suite
+  at 241 tests over exactly 19 result
+  lines with screen at 13, and the
+  golden by digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  with verify exit 0 and the tape
+  byte-identical to the oracle fixture
+  tape. The name /dev/full stands only
+  in the contract's record prose,
+  carrying 33 occurrences of the
+  device name in the closure contract,
+  counted mechanically at this lane's
+  hand, ST-415's own mention having
+  carried the count from the 32 the
+  base carried, and the device stands
+  as the genuine character device in
+  this lane's process trees, a write
+  refused with ENOSPC. ST-55(a) stands
+  carried open by name into Round 69,
+  untouched, its disposition routed as
+  it has stood since the fifty-second
+  round's repair record.
