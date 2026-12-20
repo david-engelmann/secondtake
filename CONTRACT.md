@@ -34413,3 +34413,28 @@ ST-61. The CodeRabbit disposition
   both stand at MD5
   7baea629954e167a9d2e1aebf2d7a5ac at
   822,232 bytes.
+- ST-432. The pin suite and the golden
+  stand verified whole at the base
+  gate. The pinned flighttape tree
+  stands at commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  on tree
+  afd4d7d16a9f2f37b5ea3d67bfe2aef83f0aec4b,
+  extracted fresh through the API at
+  50 of 50 blobs, and its suite stands
+  at 241 tests over exactly 19 result
+  lines with the screen target at 13,
+  every result line ok. The golden
+  stands by its digest alone. The
+  flighttape binary built from the pin
+  tree converted the synthetic session
+  fixture to a tape of 1,663 bytes
+  whose digest stands at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the verify against that digest
+  exiting 0, and the converted tape
+  also stands byte-identical to the
+  oracle fixture tape, that comparison
+  standing as a check and not as the
+  contracted identity, the digest
+  alone being what the pin contracts.
