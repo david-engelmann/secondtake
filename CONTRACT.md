@@ -32629,3 +32629,41 @@ ST-61. The CodeRabbit disposition
   record outside it, and ST-55(a)
   stands carried open by name into
   Round 68, untouched.
+- ST-413. Repair record for Round 67,
+  outside the Status range. This
+  record corrects one phrase in the
+  round's settlement language, found
+  inexact by the round's red team and
+  graded Minor there. ST-406 states
+  that headings stand for every item
+  ST-1 to ST-405, 403 in the standing
+  dash form with ST-61 and ST-67
+  standing in a variant heading form
+  from the contract's early rounds,
+  and ST-412 repeats the phrase for
+  the closure census, at 409 in the
+  standing dash form with ST-61 and
+  ST-67 in the variant heading form
+  those two items have always carried.
+  The true account stands whole here:
+  ST-61 stands in paragraph form, and
+  no heading of any form stands in
+  this contract for ST-67; ST-67
+  stands as the owner's record comment
+  on pull request 12, referenced
+  inside ST-68, exactly as ST-121
+  records it. The heading census and
+  every figure resting on it stand
+  unchanged, the dash-form counts
+  exact at each census and the
+  numbered records standing at 405 to
+  ST-405 and 411 to ST-411 counting
+  the record comment, as the census
+  arithmetic always had them. ST-406
+  and ST-412 stand unrewritten, and
+  the pull request body's settlement
+  paragraph, which repeats the phrase,
+  is corrected on the body itself by
+  the owner's patch naming this
+  record; the correction stands here
+  for the contract.
