@@ -33939,3 +33939,40 @@ ST-61. The CodeRabbit disposition
   process tree whose own probe
   verifies the device genuine and
   refusing.
+- ST-428. Repair record. ST-422 states
+  the canonical description
+  byte-identical at 225 characters at
+  the repository description, the
+  README lede, and the Cargo.toml
+  description, each read in the base
+  tree's own blobs. The attribution
+  stands corrected here, the original
+  unrewritten. The repository
+  description is repository metadata
+  and was read through the API, not
+  from any blob in the base tree; the
+  README lede and the Cargo.toml
+  description were read in the base
+  tree's own blobs, exactly as stated.
+  The parity itself stands verified
+  and unchanged at all three homes,
+  the repository description at 225
+  characters read live at this round's
+  settlement and opening, the README
+  lede and the Cargo.toml description
+  byte-identical to it in the base
+  tree's own blobs. The defect stands
+  in the distribution of the reading
+  route over the three homes and
+  nowhere else, and no other statement
+  in this round's records distributes
+  a route over a home it does not
+  cover. The finding stands recorded
+  in the shell 7882093358 on pull
+  request 125, in its Merge Risk
+  paragraph, graded Low with the
+  correction named a bounded
+  documentation follow-up; this record
+  is that correction, appended in the
+  same round at the lane's own hand on
+  reading the shell whole.
