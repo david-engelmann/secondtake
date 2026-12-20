@@ -35174,3 +35174,47 @@ ST-61. The CodeRabbit disposition
   standing as a check and not as the
   contracted identity, the digest
   alone being what the pin contracts.
+- ST-442. The verification family
+  stands whole at the base gate. The
+  battery stands at 34 cells at 0
+  problems on both builds, the fresh
+  base build and the banked build of
+  record, 19 judgment cells and 15
+  resolver cells, with the 0.6 floor
+  probed exact in three cells, 0.6
+  judged with a tune proposal,
+  0.600001 judged with a revert
+  proposal, and 0.599999 abstained
+  below the floor. The chain-split
+  digest stands at
+  4d110c5fa0b22096364891c94d4b7ba7e3eff800c642a55fcebd59a61664ceda,
+  reproduced at this lane's own hand
+  by re-running the oracle on the
+  battery's preserved 992-link fixture
+  and hashing its stderr whole at
+  1,084 bytes, its first ten digits
+  matching the battery's recorded
+  class, and the digest stands
+  root-scoped to this round's own
+  oracle root at st71-scratch, the
+  twentieth root of its series, stated
+  so and never as a portable figure.
+  The realistic stands at 160 steps at
+  0 problems in the ST-183
+  decomposition as corrected by
+  ST-260, 60 keep, 34 revert, 22 tune,
+  and 32 abstain proposals over 148
+  compare events, with 40 judged, 20
+  abstained, and 88 not consulted, the
+  148 compare events and the 12
+  refusal steps summing to the 160
+  steps. The differential stands at 33
+  cases at 0 problems, D04 standing
+  equal under the interpreter of
+  record, both arms under this box's
+  CPython 3.12.3. The round total
+  stands asserted in terms: 34 battery
+  cells on the fresh build, 34 battery
+  cells on the banked build, 160
+  realistic steps, and 33 differential
+  cases sum to 261.
