@@ -34573,3 +34573,34 @@ ST-61. The CodeRabbit disposition
   7ebc2f403930b50b4cff455b3450f978d2819f98de1d138bdcbe2f92a7b76bcc,
   the digest any later round can
   re-verify the closure span against.
+- ST-436. Repair record of the
+  seventieth round, appended at the
+  bot's finding and correcting one
+  figure in ST-435, the original
+  unrewritten. ST-435 states the
+  closure contract's digest over its
+  first 1,220,265 bytes, the span the
+  pre-closure head carried, which ends
+  immediately before ST-434 and so
+  cannot verify the closure record
+  itself. The closure contract stands
+  at 1,222,077 bytes whole at the
+  closure head
+  2a4a1ff732ddca0ea1847a17682804716079a0f1,
+  and its SHA-256 over the complete
+  span, ST-434 included, stands at
+  ea9ee15e2f2903ff45e535859e7794238c0e50bfff10a345749afec69cb1df9c,
+  measured at this lane's hand on the
+  closure gate's own extraction, and
+  that whole-span digest is the figure
+  any later round re-verifies the
+  closure against. The finding stands
+  in the bot's formal review
+  6429863337 (COMMENTED) and its
+  inline comment 4992683707 on this
+  round's pull request 127, raised as
+  a Minor under Data Integrity and
+  Integration, and stands FIXED by
+  this record in the standing course.
+  Every other figure in ST-435 stands
+  as stated.
