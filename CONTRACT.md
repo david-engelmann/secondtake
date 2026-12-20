@@ -33872,3 +33872,70 @@ ST-61. The CodeRabbit disposition
   closure tree itself, its figures
   standing for the post-closure
   record.
+- ST-427. Post-closure record for
+  Round 69. The round closes at ST-426
+  with the contract at 1,198,502
+  bytes, its SHA-256 digest over its
+  whole span standing at
+  e268b7ca28db152d634f58ad7291dc7ac59681fe9972c9a306e4753c1b05aaed.
+  The closure gate stands run whole on
+  the closure tree itself, extracted
+  fresh from the closure head's own
+  tree and verified blob for blob and
+  mode for mode. Its first launch died
+  mid-run in a runtime restart after
+  its scan, format, and clippy
+  segments had each run clean,
+  counting nowhere, and its counted
+  launch then ran whole in the local
+  course under the shared build slot,
+  every segment at exit 0 on its first
+  attempt. The scan stands at 0 hits
+  for U+2014 and 0 for U+2013 with the
+  planted control counted first, the
+  format check stands clean, and
+  clippy stands clean. The cargo suite
+  stands at 41 tests, 0 failures, in
+  its standing decomposition (2 unit,
+  0 lib integration, 22 CLI
+  integration, 17 MCP integration, 0
+  doc). The closing pair stands equal.
+  The fresh closure build and the
+  banked prior build both hash to MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes, byte-identical, the
+  standing pair figure. The battery
+  stands at 34 cells at 0 problems on
+  both builds, the chain split
+  standing at 991 named refusals
+  against 992 splits and the
+  re-meetings at 4096 named refusals
+  against 4097 splits. The realistic
+  stands at 160 steps at 0 problems in
+  the ST-183 decomposition as
+  corrected by ST-260, and the
+  differential at 33 cases at 0
+  problems. The pin suite stands at
+  241 tests over exactly 19 result
+  lines, 0 failures, with screen at
+  13, and the golden stands by digest
+  alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  with the verify exit at 0 and the
+  converted tape byte-identical to the
+  oracle fixture tape at 1,663 bytes.
+  The name /dev/full stands at 35
+  occurrences in the closure
+  contract's record prose, counted
+  mechanically at this hand, ST-422's
+  own mention having carried the count
+  from the 34 the base contract
+  carried, and the device stands as
+  the genuine character device 1,7
+  (mode 020666) in this lane's process
+  trees, a write to it refused with
+  ENOSPC at this lane's own probe, the
+  contract's cells stated only from a
+  process tree whose own probe
+  verifies the device genuine and
+  refusing.
