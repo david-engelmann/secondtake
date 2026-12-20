@@ -33136,3 +33136,36 @@ ST-61. The CodeRabbit disposition
   tape stands byte-identical to the
   oracle fixture tape. No other figure
   is carried for the golden.
+- ST-418. The realistic and the
+  differential stand run whole in the
+  same counted launch as the base
+  gate, and the round total stands
+  asserted in terms. The realistic
+  stands at 160 steps at 0 problems,
+  in the ST-183 decomposition as
+  corrected by ST-260. Its proposals
+  stand at 60 keep, 34 revert, 22
+  tune, and 32 abstain over 148
+  compare events, its judgment
+  statuses at 40 judged, 20 abstained,
+  and 88 not consulted, and its
+  remaining 12 steps stand as refusal
+  steps, 148 and 12 summing to the
+  160. The differential stands at 33
+  cases at 0 problems against the
+  oracle (commit
+  18bf37b4aaec5d96ed680c0050b9af758db8e393,
+  tree
+  b1ea368b770c7731bcc84af71ce138ff02411049,
+  extracted fresh through the API and
+  verified blob for blob and mode for
+  mode), D04 standing equal under the
+  interpreter of record, CPython
+  3.12.3. The round total therefore
+  stands at 261 cells and cases at 0
+  problems, asserted in terms as the
+  sum of its parts, 34 battery cells
+  on the fresh build and 34 on the
+  banked build and 160 realistic steps
+  and 33 differential cases, 34 + 34 +
+  160 + 33 = 261.
