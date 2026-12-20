@@ -33678,3 +33678,79 @@ ST-61. The CodeRabbit disposition
   disposition routed as it has stood
   since the fifty-second round's
   repair record.
+- ST-423. The base gate stands run
+  whole on the merged base in the
+  local course. The Codespaces segment
+  stands exhausted at its bound of
+  three before the gate, each attempt
+  refused on billing. The first
+  attempt started the repo's own
+  banked machine by the standing
+  recipe and was refused (HTTP 402, a
+  billing issue disallowing the
+  start), the second was a fresh
+  creation and was refused (HTTP 402,
+  out of monthly free usage or over
+  the Codespaces budget), and the
+  third started the banked machine
+  again and was refused as the first,
+  each refusal logged in the lane's
+  attempt ledger. No other seat's
+  machine was touched. The local gate
+  then waited queued on the shared
+  build slot behind other lanes' runs
+  before it started, the wait counting
+  nowhere, and the counted launch ran
+  whole under the slot, every segment
+  at exit 0 on its first attempt. The
+  codepoint scan stands at 0 hits for
+  U+2014 and 0 for U+2013 with the
+  planted control counted first. The
+  format check stands clean and clippy
+  stands clean under -D warnings. The
+  cargo suite stands at 41 tests, 0
+  failures, in its standing
+  decomposition (2 unit, 0 lib
+  integration, 22 CLI integration, 17
+  MCP integration, 0 doc), run against
+  the pristine tree extracted fresh
+  from the merged base's own tree and
+  verified blob for blob. The release
+  build stands whole, and the closing
+  pair stands equal. The fresh build
+  and the banked prior build both hash
+  to MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes, byte-identical, the
+  standing pair figure. The toolchain
+  of record stands at cargo 1.91.1 and
+  rustc 1.91.1, and the interpreter of
+  record at CPython 3.12.3. The
+  judgment and resolver battery stands
+  run whole against the fresh build
+  and against the banked build, 34
+  cells at 0 problems on each, the two
+  builds agreeing cell for cell (19
+  judgment cells and 15 resolver
+  cells, per ST-174). The 0.6 floor
+  stands probed exact. A tune at
+  confidence 0.6 stands judged, a
+  revert at 0.600001 stands judged,
+  and a revert at 0.599999 stands
+  abstained with the below-floor
+  reason. The chain split stands at
+  991 named refusals against 992
+  splits, the re-meetings at 4096
+  named refusals against 4097 splits.
+  The chain-split digest at 992 stands
+  at
+  e3334799996ae73cd4d56312a3996ea795266b7f1cea8924aba441ab347ebbfb,
+  root-scoped to this round's own
+  oracle root, the eighteenth root of
+  its series, the full digest
+  reproduced by re-running the oracle
+  in the battery's C992 cell directory
+  at the identical path and hashing
+  its stderr, exactly the battery's
+  short form e333479999 over the same
+  bytes.
