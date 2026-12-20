@@ -34604,3 +34604,55 @@ ST-61. The CodeRabbit disposition
   this record in the standing course.
   Every other figure in ST-435 stands
   as stated.
+- ST-437. Repair record of the
+  seventieth round, appended at the
+  gate's red team finding and
+  correcting one spelled identifier in
+  ST-430 and ST-432, the originals
+  unrewritten. ST-430 states that the
+  pin commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  resolves to tree
+  afd4d7d16a9f2f37b5ea3d67bfe2aef83f0aec4b
+  at exactly 50 blobs, and ST-432
+  repeats the same spelled string for
+  the pin tree. That string names no
+  object, verified at the red team's
+  hand and at this lane's hand. The
+  pin commit, read through the commits
+  endpoint, resolves to the true tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e,
+  and that tree stands at exactly 50
+  blobs, verified by fresh extraction
+  at the red team's hand and at this
+  lane's hand, every blob by its
+  recomputed git blob id. The wrong
+  string's first eight characters are
+  the true tree's and its remaining
+  thirty-two are wrong. It stands 0
+  times in the base contract and
+  exactly twice in this round's items
+  ahead of this record, at ST-430 and
+  ST-432, and the true string stands
+  71 times in the contract ahead of
+  this record. The defect is the
+  spelled identifier alone: the
+  round's extraction, pin suite, and
+  golden all ran against the true
+  tree, the extraction at 50 of 50
+  blobs, the suite at 241 tests over
+  exactly 19 result lines, and the
+  golden by its digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  and the red team re-ran each of
+  those limbs against the true tree at
+  its own hand and found the substance
+  true in every particular. No figure,
+  digest, or count in the round
+  derives from the spelled string. The
+  finding stands as F-1, a Minor, in
+  the gate's red team review of this
+  round's pull request 127, and stands
+  FIXED by this record in the standing
+  course. Every other figure in ST-430
+  and ST-432 stands as stated.
