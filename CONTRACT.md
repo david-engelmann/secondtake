@@ -33112,3 +33112,27 @@ ST-61. The CodeRabbit disposition
   its stderr, exactly the battery's
   short form 953730d97d over the same
   bytes.
+- ST-417. The pin suite and the golden
+  stand run whole in the same counted
+  launch as the base gate. The pinned
+  flighttape tree (commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e,
+  tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e,
+  50 blobs, extracted fresh through
+  the API and verified blob for blob
+  and mode for mode) stands at 241
+  tests passed over exactly 19 result
+  lines, 0 failures, run offline under
+  its lockfile at two jobs, the screen
+  suite standing at 13 tests within
+  them. The golden stands by digest
+  alone. The converted tape stands at
+  1,663 bytes, its SHA-256 digest
+  stands at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the convert exit stands at 0, the
+  verify exit stands at 0, and the
+  tape stands byte-identical to the
+  oracle fixture tape. No other figure
+  is carried for the golden.
