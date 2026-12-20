@@ -35271,3 +35271,53 @@ ST-61. The CodeRabbit disposition
   width matched and disclosed here,
   its true value stated in the
   post-closure record that follows.
+- ST-444. Post-closure record of the
+  seventy-first round. The closure
+  head's true size stands at 1,248,565
+  bytes, the figure ST-443 carries,
+  solved at its fixed point against
+  the closure bytes themselves before
+  the closure commit was pushed. The
+  closure gate ran whole on the
+  closure tree itself in the local
+  course, on the pristine fresh API
+  extraction at secondtake-r71-gate,
+  84 of 84 blobs verified against tree
+  ac3123b456ed43219c7324da966130ec767b7a48.
+  Its first launch queued on the
+  shared build slot behind another
+  lane's run and was killed mid-run by
+  a runtime restart after its scan and
+  format segments, and its counted
+  launch then ran whole under the
+  slot, every segment at exit 0 on
+  that launch, the interruption
+  disclosed here and in the lane's
+  attempt ledger. The codepoint scan
+  stands clean, the format check
+  clean, and clippy clean. Cargo
+  stands at 41 in its standing
+  decomposition, and the closing pair
+  stands equal on the closure tree,
+  the fresh closure build and the
+  banked build of record both at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes. The battery stands at
+  34 cells at 0 problems on both
+  builds, the realistic at 160 steps
+  at 0 problems in its standing
+  decomposition, the differential at
+  33 cases at 0 problems, the pin
+  suite at 241 tests over exactly 19
+  result lines with screen at 13, and
+  the golden by digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  at 1,663 bytes. The closure
+  contract's complete span of
+  1,248,565 bytes, the closure record
+  itself included, hashes to
+  5ca304ce0387a752b9870e323cd15c1d395dd937f3691a5a4445e3faf1e7731b,
+  the digest any later round can
+  re-verify the whole closure contract
+  against, stated over the complete
+  span in the form ST-436 settled.
