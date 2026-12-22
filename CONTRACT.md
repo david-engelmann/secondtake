@@ -35876,3 +35876,41 @@ ST-61. The CodeRabbit disposition
   the contract at the closure head)
   standing at
   2bfc71c14a77a0620a837965f03e6ff7756dd14d62e7acf48532a633249e1507.
+- ST-452. Repair record for Round 72,
+  standing outside the round's Status
+  range, appended on the bot's one
+  finding in its formal review of this
+  round's pull request (a Minor,
+  correct the attempt order or
+  timestamps, at the ST-447 lines).
+  The finding stands sustained in
+  substance. The three Codespaces
+  attempts that reached the API ran in
+  the order the lane's log records
+  them: the fresh creation first,
+  refused at 2026-12-22T11:07:48Z with
+  the budget text ST-447 quotes; the
+  start of the banked machine second,
+  refused at 2026-12-22T11:07:59Z with
+  the billing-issue text ST-447
+  quotes; and the start of the banked
+  machine again third, refused at
+  2026-12-22T11:08:02Z with the
+  billing-issue text. ST-447 numbered
+  the attempts by their subjects (the
+  banked machine's starts as its first
+  and third, the creation as its
+  second) rather than by their logged
+  sequence, so its second attempt
+  carries a timestamp eleven seconds
+  before its first. Its timestamps and
+  refusal texts stand as logged and
+  unrewritten; the chronology stands
+  corrected here. The two invocations
+  that failed on an unknown shorthand
+  flag before any API call (at
+  2026-12-22T11:07:48Z and
+  2026-12-22T11:07:54Z) stand
+  disclosed in the lane's ledger and
+  are not attempts. The bound of three
+  stands unaffected.
