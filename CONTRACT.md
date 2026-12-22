@@ -35758,3 +35758,24 @@ ST-61. The CodeRabbit disposition
   build and the banked binary each at
   MD5
   7baea629954e167a9d2e1aebf2d7a5ac.
+- ST-448. The pinned flighttape suite
+  ran whole on the fresh API
+  extraction of the pin tree, 50 of 50
+  blobs against tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e's
+  manifest at the pin commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e.
+  The suite stands at 241 tests passed
+  over exactly 19 targets, the screen
+  suite carrying 13 of them. The
+  golden stands by digest alone. The
+  pin extraction's own converter
+  converted the shipped fixture at
+  convert exit 0, the converted tape
+  standing at 1,663 bytes, its digest
+  standing at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the verify command accepting that
+  digest at exit 0, and the converted
+  tape standing byte-identical to the
+  oracle fixture tape.
