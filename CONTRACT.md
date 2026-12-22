@@ -35706,3 +35706,55 @@ ST-61. The CodeRabbit disposition
   disposition routed as it has stood
   since the fifty-second round's
   repair record.
+- ST-447. The base gate ran whole on
+  the pristine fresh API extraction of
+  the seventy-first round's landed
+  tree, the gate tree standing at
+  secondtake-r72base with 84 of 84
+  blobs against tree
+  9ca46d172cda0aee5203f419f9556b376b890b4f's
+  manifest, under the family's
+  interpreter of record (this box's
+  CPython 3.12.3) and rustc 1.91.1.
+  The Codespaces course stands
+  exhausted at its bound of three this
+  round. The first attempt started the
+  repo's own banked machine
+  secondtake-build-9x4x99qjx963prrj at
+  2026-12-22T11:07:59Z and was refused
+  in terms (Usage of this codespace is
+  currently disallowed, there is a
+  billing issue with the codespace,
+  HTTP 402). The second attempted a
+  fresh creation for the repo at
+  2026-12-22T11:07:48Z and was refused
+  in terms (the creation could not
+  proceed, out of monthly free usage
+  or the budget exceeded, HTTP 402).
+  The third started the banked machine
+  again at 2026-12-22T11:08:02Z and
+  was refused as the first. No other
+  seat's machine was touched, and the
+  refusals stand as the fleet-wide
+  block of record since 2026-12-01.
+  The whole gate therefore ran here,
+  the course the programme's gates ran
+  before Codespaces stood adopted. The
+  counted launch queued behind another
+  lane's run for its first sixteen
+  minutes and then ran whole under the
+  shared build slot, every segment at
+  exit 0 on its first launch, the run
+  completing at 2026-12-22T11:39:01Z.
+  The codepoint scan stands clean
+  (U+2014 at 0, U+2013 at 0), the
+  format check clean, and clippy
+  clean. The cargo suite stands at 41
+  tests (2 in the library target, 0 in
+  the binary target, 22 in the compare
+  suite, 17 in the judge suite, 0 in
+  the doc tests). The release build's
+  closing pair stands equal, the fresh
+  build and the banked binary each at
+  MD5
+  7baea629954e167a9d2e1aebf2d7a5ac.
