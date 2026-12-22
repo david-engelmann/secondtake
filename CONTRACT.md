@@ -35779,3 +35779,38 @@ ST-61. The CodeRabbit disposition
   digest at exit 0, and the converted
   tape standing byte-identical to the
   oracle fixture tape.
+- ST-449. The verification family ran
+  whole on the merged base in its
+  standing forms. The judgment battery
+  stands at 34 cells with 0
+  disagreements on the fresh build and
+  34 cells with 0 disagreements on the
+  banked build, the 0.6 floor probed
+  exact (the cell at 0.6 judged tune,
+  the cell at 0.600001 judged revert,
+  the cell at 0.599999 abstained). The
+  chain-split digest stands at
+  23c6d5f95a at this round's own fresh
+  oracle root (st72-scratch), in full
+  23c6d5f95a06a9842b5d0daa2f5c515b1bc01a943e3140bcdcb3a06b7e651142,
+  reproduced at this lane's own hand
+  from the battery's split cells and
+  stated root-scoped as every root
+  before it, the twenty-first root in
+  the series. The realistic stands at
+  160 steps with 0 disagreements in
+  the ST-183 decomposition as
+  corrected by ST-260 (60 keep, 34
+  revert, 22 tune, 32 abstain over 148
+  compare events, of those events 40
+  judged, 20 abstained, and 88 not
+  consulted, the 148 compare events
+  and the 12 refusal steps together
+  making the 160). The differential
+  stands at 33 cases with 0
+  disagreements. The round total
+  stands at 261 cells in terms, the
+  battery's 34 on the fresh build and
+  its 34 on the banked build and the
+  realistic's 160 and the
+  differential's 33.
