@@ -36495,3 +36495,52 @@ ST-61. The CodeRabbit disposition
   this closure tree itself, its
   figures standing in the post-closure
   record.
+- ST-459. Post-closure record for
+  Round 73, standing outside the
+  round's Status range. The closure
+  head stands at
+  d08add2994d3f7a6107b04fe94f4bccc260795f4
+  on tree
+  f78143d7ff13358c2e9e7f6a1b3341a85bf82328,
+  the contract standing at 1,292,206
+  bytes there, the figure ST-458
+  carries. The closure gate ran whole
+  on the closure tree itself at a
+  fresh API extraction (84 of 84 blobs
+  against the closure tree's manifest)
+  and stands clean (the codepoint scan
+  clean, the format check clean,
+  clippy clean, the cargo suite at 41
+  tests as 2 + 0 + 22 + 17 + 0, the
+  closing pair equal at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac,
+  the battery at 34 cells with 0
+  disagreements on each build, the
+  realistic at 160 steps with 0
+  disagreements, the differential at
+  33 cases with 0 disagreements, the
+  pin suite at 241 tests over exactly
+  19 targets, and the golden by digest
+  alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3).
+  The gate's course ran in three parts
+  under the shared build slot: its
+  Rust segments at exit 0 on the
+  gate's own first launch, its harness
+  segments exhausted unrun in the
+  gate's own course on the box's
+  write-fault wave, and the harness
+  segments then completed whole in two
+  continuation launches, the battery
+  on the fresh build completing in the
+  first and the remaining segments in
+  the second, the second
+  continuation's launches gated on a
+  sustained write probe. The
+  whole-span digest stands in the form
+  ST-436 settled, the SHA-256 of the
+  complete closure contract (1,292,206
+  bytes, the whole span of the
+  contract at the closure head)
+  standing at
+  e2635f0f681d0ff835f8f686dfd61710b71da0c96eb436cd93c8f0db1842da93.
