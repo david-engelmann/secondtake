@@ -1117,6 +1117,9 @@ fn emit(document: &flighttape::value::Value, out: Option<&Text>) -> i32 {
     }
 }
 
+/// The CLI over the process arguments, after skipping
+/// the program name. Returns the process exit code
+/// (`0`, `1`, or `2`).
 pub fn run_cli() -> i32 {
     let tokens: Vec<Token> = std::env::args_os()
         .skip(1)
