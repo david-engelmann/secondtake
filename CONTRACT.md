@@ -36392,3 +36392,40 @@ ST-61. The CodeRabbit disposition
   pair stands equal, the fresh build
   and the banked binary each at MD5
   7baea629954e167a9d2e1aebf2d7a5ac.
+- ST-456. The pin suite and the golden
+  ran on the pinned flighttape tree
+  (commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e,
+  tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e),
+  extracted fresh through the API at
+  50 of 50 blobs. The pin segment's
+  course ran long this round. Its
+  first launch exited 101 when the cli
+  target's printing panicked on a full
+  home volume (No space left on
+  device, the volume at 100 percent
+  under concurrent fleet writes, no
+  test failing on its own logic, two
+  result lines standing at 3 passed),
+  and its retry reached 17 result
+  lines at 216 passed before dying
+  mid-validate with the gate script
+  itself in the same window, the
+  golden segment never running in the
+  gate's own course. The pin suite and
+  the golden therefore stand completed
+  whole in the gate's continuation
+  launch under the same build slot,
+  started 2026-12-26T15:25:04Z after
+  the slot's long queue and done
+  2026-12-26T15:26:55Z. The suite
+  stands at 241 tests over exactly 19
+  result lines with 0 failures, the
+  screen target at 13 among them. The
+  golden stands proven by digest alone
+  at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  verify exit 0, the tape
+  byte-identical to the oracle fixture
+  tape.
