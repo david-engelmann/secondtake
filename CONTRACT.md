@@ -36469,3 +36469,29 @@ ST-61. The CodeRabbit disposition
   261 in terms (34 + 34 + 160 + 33),
   asserted in terms and not as a bare
   figure.
+- ST-458. The round closes. Round 73
+  closes with the Status range reading
+  ST-1 to ST-458, the contract
+  standing at 1,292,206 bytes at the
+  closure head, the repair census
+  standing as ST-453 states it (the
+  eleven ST-189, ST-200, ST-206,
+  ST-217, ST-233, ST-246, ST-253,
+  ST-260, ST-303, ST-310, and ST-335;
+  the post-closure records ST-398,
+  ST-405, ST-412, ST-420, ST-427,
+  ST-435, ST-444, and ST-451; ST-413
+  standing in its own repair form;
+  ST-428, ST-436, ST-437, and ST-452
+  standing as repair records). The
+  closure figure in this item stands
+  solved at its fixed point by the
+  width-matched placeholder method,
+  the placeholder and the figure it
+  resolves to carrying the same digit
+  width, so the size stated is the
+  size of the contract that carries
+  it. The closure gate runs whole on
+  this closure tree itself, its
+  figures standing in the post-closure
+  record.
