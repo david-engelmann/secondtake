@@ -38445,3 +38445,46 @@ ST-61. The CodeRabbit disposition
   verify exit 0, the tape
   byte-identical to the oracle fixture
   tape.
+- ST-479. The verification family ran
+  whole on the base gate's launch,
+  each leg on its first attempt in
+  that launch. The battery stands at
+  34 cells with 0 problems on the
+  fresh build and at 34 cells with 0
+  problems on the banked binary, the
+  count standing as 19 judgment cells
+  and 15 resolver cells per ST-174,
+  the floor mechanism probed exact
+  (0.6 judged tune, 0.600001 judged
+  revert, 0.599999 abstained with the
+  floor named in its reason). The
+  chain-split stderr digest stands
+  computed at this round's own oracle
+  root, the method validated first by
+  reproducing the seventy-fifth
+  round's digest exactly at its root
+  and the seventy-fourth round's
+  digest exactly at its root before
+  the move (stderr 1,084 bytes at
+  SHA-256
+  c3dd8303f907bf44603715a90854b739ce9ab71391c7315fa0f619493f159d21
+  in both battery runs of this round's
+  computation), and the digest is
+  stated root-scoped as the
+  twenty-fifth root of the series, the
+  same digest the battery's own C992
+  cell records in its class prefix at
+  this root. The realistic suite
+  stands at 160 steps with 0 problems
+  in the ST-183 decomposition as
+  corrected by ST-260 (60 keep, 34
+  revert, 22 tune, 32 abstain over 148
+  compare events; 40 judged, 20
+  abstained, 88 not consulted; 148
+  compare events and 12 refusal steps
+  making the 160). The differential
+  suite stands at 33 cases with 0
+  problems. The round total stands at
+  261 in terms (34 + 34 + 160 + 33),
+  asserted in terms and not as a bare
+  figure.
