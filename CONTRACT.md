@@ -38497,3 +38497,43 @@ ST-61. The CodeRabbit disposition
   asserting the head and tree it
   resolves, its outcome standing in
   the post-closure record at ST-481.
+- ST-481. Post-closure record for
+  Round 76, standing outside the
+  round's Status range. The closure
+  head stands at
+  66e963fe0ea4fc0cb07b089e360f9944d8783e9e
+  on tree
+  001e96750e285513f7720306901c1ef73955306e,
+  the contract standing at 1,363,290
+  bytes there, the figure ST-480
+  carries. The closure gate ran whole
+  on the closure tree itself at a
+  fresh API extraction (84 of 84 blobs
+  against the closure tree's manifest)
+  and stands clean (the codepoint scan
+  clean, the format check clean,
+  clippy clean, the cargo suite at 41
+  tests as 2 + 0 + 22 + 17 + 0, the
+  closing pair equal at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac,
+  the battery at 34 cells with 0
+  disagreements on each build, the
+  realistic at 160 steps with 0
+  disagreements, the differential at
+  33 cases with 0 disagreements, the
+  pin suite at 241 tests over exactly
+  19 result lines, and the golden by
+  digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3).
+  The gate's course ran in one launch
+  under the shared build slot, running
+  from 2026-12-27T13:52:21Z to
+  2026-12-27T14:24:08Z, every segment
+  at exit 0 on its first launch in
+  that launch. The whole-span digest
+  stands in the form ST-436 settled,
+  the SHA-256 of the complete closure
+  contract (1,363,290 bytes, the whole
+  span of the contract at the closure
+  head) standing at
+  0544f9e41e579e427ab9eccc005f2a697f57732d393c4becac1fd1e520fac065.
