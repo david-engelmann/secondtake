@@ -37719,3 +37719,68 @@ ST-61. The CodeRabbit disposition
   untouched, its disposition routed as
   it has stood since the fifty-second
   round's repair record.
+- ST-470. The base gate ran on the
+  pristine fresh API extraction of the
+  seventy-fourth round's landed tree,
+  the gate tree standing at
+  secondtake-r75base with 84 of 84
+  blobs against tree
+  ae27cfa0e794bb68a3635af97a16c662e06dbd29's
+  manifest, under the family's
+  interpreter of record (this box's
+  CPython 3.12.3) and rustc 1.91.1.
+  Codespaces stands refused
+  account-wide on billing (HTTP 402),
+  established fleet-wide since
+  2026-12-01 and stated from the
+  record this round at the owner's
+  instruction, no fresh attempts
+  burned. The whole gate therefore ran
+  here, the course the programme's
+  gates ran before Codespaces stood
+  adopted. The counted course ran in
+  two launches. The first launch
+  queued on the shared build slot from
+  2026-12-27T04:46:05Z behind another
+  lane's runs and never acquired it:
+  the slot's holder stood hard-blocked
+  on a home volume standing at 100
+  percent full, its driver at nine
+  seconds of CPU in over one hundred
+  minutes on one corpus team of its
+  own round, and this lane pruned its
+  own line's spent target directories
+  of landed rounds (192 target
+  directories of build output, on the
+  standing precedent) toward the
+  volume's relief, free space
+  recovering from 91 megabytes to
+  above four gigabytes in the course.
+  At 2026-12-27T06:22Z, about
+  ninety-six minutes into the queue
+  and far past the slot's standing
+  bound, this lane killed its own
+  queued wrapper by exact PID and
+  relaunched the gate whole as the
+  second launch under this lane's own
+  lock, on the standing precedent form
+  the review lanes have used when the
+  shared slot stood queued past its
+  bound, disclosed here and in the
+  attempts ledger. The second launch
+  ran whole from 2026-12-27T06:24:08Z,
+  completing at 2026-12-27T07:18:40Z,
+  every segment at exit 0 on its first
+  launch in that launch. The codepoint
+  scan stands clean (U+2014 at 0,
+  U+2013 at 0), the format check
+  clean, and clippy clean. The cargo
+  suite stands at 41 tests (2 in the
+  library target, 0 in the binary
+  target, 22 in the compare suite, 17
+  in the judge suite, 0 in the doc
+  tests). The release build's closing
+  pair stands equal, the fresh build
+  and the banked binary each at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes.
