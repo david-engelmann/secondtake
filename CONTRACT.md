@@ -37931,3 +37931,609 @@ ST-61. The CodeRabbit disposition
   the contract at the closure head)
   standing at
   e3c85a891ef0f0717c70fdecb8916c7f00d3403270ae29216721aeb5f638b9b9.
+- ST-475. Settlement of the
+  seventy-fifth round, recorded whole.
+  Pull request 137, refine: secondtake
+  Round 75, ST-468 to ST-473, stands
+  merged through the Trunk merge queue
+  on 2026-12-27T10:46:19Z as commit
+  1409352e1158fd8d1e73321ddc3a803ded06055c,
+  a squash on the single parent
+  fe0f08f6f155f41215ac2ebf794ef2c9d3d229db,
+  whose tree
+  9233b60808aee160a35792e47a7ed72309ef8a52
+  is identical to the reviewed head's
+  tree whole, main having not moved
+  between the review and the merge.
+  CONTRACT.md stands at blob
+  c2bfc07a3748fbee2f9781b2e0883cd7aa8a47c4,
+  byte-identical to the reviewed
+  head's contract at 1,343,171 bytes.
+  The final body stands at 13,399
+  chars with the appendix pair at
+  offset 13,043 spanning 356 to the
+  body's end under the marker-start
+  convention, re-measured at this
+  lane's hand and summing exactly. The
+  chain behind the merge stands
+  verified whole at this lane's hand.
+  Seven single-parent commits, the
+  Signed-off-by trailer exactly once
+  each, CONTRACT.md alone in each, the
+  diff against the base at +714/-0 as
+  the additions sum: ST-468 as
+  963ff1f787100884d1603d3398c91fa74c598624
+  at 1,332,252 bytes, ST-469 as
+  ac947cc395865630a5dabc78d9026fa422bf7c2b
+  at 1,335,671, ST-470 as
+  6090abbb0b7a38cfe9a4bc3a71ef78ba0268fb2e
+  at 1,337,965, ST-471 as
+  393c020942038561f13a3fd417838469d7c97207
+  at 1,338,612, ST-472 as
+  de88da8218827f8757c1b5a04c1ca5059028a26b
+  at 1,340,141, ST-473 the closure
+  head as
+  7a5e37653fe2a4f81cdeb44660aa46d3dc48c99d
+  at 1,340,452, and ST-474 as
+  b74ee20fe29fc86435eb61d87618083b6109f527
+  at 1,343,171. The census in merged
+  form reads 4 issue comments, 0
+  reviews, and 0 review comments. The
+  Trunk note 8116220459 stands at 228
+  chars in merged form, created
+  2026-12-27T08:47:48Z with its last
+  edit the merge's own at
+  2026-12-27T10:46:21Z, recording
+  submission on 2026-12-27 10:38:07
+  UTC and merge on 2026-12-27 10:46:20
+  UTC. The owner's gate record
+  8118253029 stands at 1,123 chars,
+  created 2026-12-27T10:38:03Z and
+  never edited, grading the gate fully
+  CLEAN with no findings on any axis
+  and no discharge owed. The enqueue
+  8118253568 stands at 12 chars,
+  created 2026-12-27T10:38:04Z and
+  never edited, the last comment
+  created. Queue pull request 138
+  stands closed unmerged, created
+  2026-12-27T10:44:27Z and closed
+  2026-12-27T10:46:18Z, on the branch
+  trunk-merge/pr-137/b5762a5a-6754-4891-a19d-b9eb8d12a1bb.
+  Hosted CI on the head stands at 19
+  check runs (18 success, 1 skipped)
+  and six workflow runs all success at
+  this settlement read, one check run
+  beyond the owner's gate record's
+  count of 18 (17 success, 1 skipped)
+  having appended after it, as runs
+  do, and the merge commit's own
+  hosted CI stands at 12 check runs
+  (11 success, 1 cancelled) and five
+  workflow runs (4 success, 1 failure)
+  at this settlement read, its runs
+  still appending at the read, as runs
+  do, the cancelled check run standing
+  as the clean archive smoke leg on
+  macos-latest, platform-cancelled,
+  and the one failed workflow run
+  standing as the clean-install
+  aggregate over that cancelled leg,
+  the ci workflow itself at success,
+  with no completed job failing on any
+  test in either count. The shell
+  8116231063 stands in true final form
+  at 11,400 chars, created
+  2026-12-27T08:48:26Z with its last
+  edit at 2026-12-27T10:46:25Z,
+  standing after the enqueue and the
+  merge and unmoved since, read whole
+  at this settlement. Its form is the
+  final-review form with the review
+  stack entry standing at its head,
+  the Merge Risk at Minimal, Level 1
+  of 5, up to b74ee with its coverage
+  pinned to
+  b74ee20fe29fc86435eb61d87618083b6109f527
+  as source and covered commit at kind
+  reviewed, its summary standing that
+  this pull request adds historical
+  settlement and verification records
+  to CONTRACT.md without changing
+  runtime behavior and that no
+  actionable merge-blocking risk is
+  established, the Architecture risk
+  at Low standing, the walkthrough
+  accurate in grouped rows over
+  CONTRACT.md, the effort at 2
+  (Simple) at about ten minutes, the
+  priority at p3, the Change type at
+  Other, the pre-merge checks at 4
+  passed with the Title check Passed
+  and its explanation calling the
+  title mostly internal tracking
+  jargon, noting it cites ST-468 to
+  ST-473 while the objectives cover
+  ST-468 through ST-474, dispositioned
+  with no action where the title
+  stands in the owner's settled shape,
+  a Possibly related PRs block
+  standing and naming pull request
+  135, no CodeRabbit Verify invitation
+  block standing in this final form,
+  an autopilot block standing, its
+  finishing touches standing unticked,
+  no release-notes appendix standing
+  in the shell itself, the appendix
+  the bot appended standing on the
+  pull request body itself, Run ID
+  2c271355-e7bc-4e24-9f57-47ca7c1f81d1
+  standing in its Merge Risk details
+  link. No formal review stands on the
+  reviews endpoint, which reads 0, and
+  no inline comment stands on the
+  review-comments endpoint, which
+  reads 0. No finding stood in the
+  seventy-fifth round, so no repair
+  record was owed and none stands
+  appended for it. The shell stood at
+  12,295 chars at the build lane's
+  read, at 11,848 at the completion
+  seating's read after the body patch,
+  and stands at 11,400 chars in its
+  true final form after its last edit
+  just after the merge. The
+  seventy-fifth round's gate stands
+  graded from the three reports on
+  disk in st75-reviews, read whole at
+  this settlement. The spec axis
+  returned PASS at 9,883 chars with no
+  findings at any grade and three
+  observations owing nothing. The
+  standards axis returned APPROVE at
+  6,224 chars with no findings at any
+  grade. The red team returned APPROVE
+  at 8,794 chars with no findings at
+  any grade, executed whole at its own
+  hand on fresh assemblies verified
+  blob for blob and mode for mode,
+  both gates run whole with the
+  closing pair equal, the battery at
+  34 cells at 0 on both builds, the
+  chain-split digest proven at its own
+  hand and root-scoped to the round's
+  own twenty-fourth oracle root
+  (c0350cd9970384d0b9c63bc20e5ab37e687cf6377369a8aaef84510b0bf9f54c),
+  the realistic and the differential
+  reproduced whole, and hosted CI on
+  the exact head green at its reads.
+  The gate therefore stands fully
+  CLEAN, and no charge from it stands
+  open into this round. The round's
+  build course ran in two lanes,
+  stated whole. The first build lane
+  built the round whole through the
+  closure commit, ran the base gate
+  whole in two launches as its base
+  gate item records, and ran the
+  closure gate's segments from the
+  codepoint scan through the
+  differential whole on its first
+  launch under the shared build slot,
+  every segment at exit 0; its pin
+  suite launch began at
+  2026-12-27T07:42:19Z, and that lane
+  then died on a database write
+  admission timeout mid pin suite, no
+  exit line standing for that launch
+  and no test result flushed by it,
+  the golden unlaunched, and the round
+  stood handed back at the pin suite.
+  The completion seating verified the
+  standing chain whole at its own
+  hand, re-verified the closure tree's
+  extraction whole at its own hand (84
+  of 84 blobs matching on content by
+  recomputed git blob ids and on mode,
+  no extras on disk) before running
+  anything on it, launched the
+  completion under the shared build
+  slot, and, the queue standing behind
+  another lane's runs for about
+  thirty-six minutes, killed its own
+  queued wrapper by exact PID and
+  relaunched the completion under its
+  own lock on the standing precedent
+  form the round itself used for its
+  base gate; the completion ran from
+  2026-12-27T08:38:38Z to 08:39:42Z,
+  the pin suite at exit 0 on its
+  completing run and the golden
+  standing OK on its first attempt,
+  and that seating appended the
+  post-closure record ST-474 and
+  carried the pull request and its
+  Step 0. The repair census stands
+  recounted mechanically in the head
+  contract at this lane's hand. The
+  headings cover every item ST-1 to
+  ST-474, 472 in the standing dash
+  form and each unique, ST-61 standing
+  in paragraph form, and ST-67
+  standing as no heading of any form,
+  the owner's record comment on pull
+  request 12 referenced inside ST-68,
+  exactly as ST-121 records. The last
+  range statement in an item's own
+  voice reads ST-1 to ST-467, standing
+  in ST-468 itself. The repair records
+  outside the range are the eleven
+  ST-189, ST-200, ST-206, ST-217,
+  ST-233, ST-246, ST-253, ST-260,
+  ST-303, ST-310, and ST-335, standing
+  beside ST-398, ST-405, and ST-412 as
+  post-closure records of their
+  rounds, ST-420 as the sixty-eighth
+  round's post-closure record, ST-427
+  as the sixty-ninth round's, ST-435
+  as the seventieth round's, ST-444 as
+  the seventy-first round's, ST-451 as
+  the seventy-second round's, ST-459
+  as the seventy-third round's, ST-466
+  as the seventy-fourth round's, and
+  ST-474 as the seventy-fifth round's,
+  with ST-413 standing in its own
+  repair form, ST-428 as the
+  sixty-ninth round's repair record,
+  ST-436 as the seventieth round's
+  repair record at the bot's finding,
+  ST-437 as the seventieth round's
+  repair record at the gate's red team
+  finding, ST-452 as the
+  seventy-second round's repair record
+  at the bot's finding, and ST-467 as
+  the seventy-fourth round's repair
+  record at the bot's finding.
+  ST-474's whole-span closure digest
+  stands re-verified at this lane's
+  hand. The landed contract's first
+  1,340,452 bytes hash to
+  e3c85a891ef0f0717c70fdecb8916c7f00d3403270ae29216721aeb5f638b9b9,
+  exactly the figure ST-474 carries
+  over that span, ST-473 and ST-474
+  standing unrewritten. The round it
+  closed banked the standing family
+  whole, cargo at 41 in its
+  decomposition, the closing pair
+  equal at
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes, the battery at 34
+  cells at 0 on both builds with the
+  0.6 floor probed exact, the chain
+  digest at
+  c0350cd9970384d0b9c63bc20e5ab37e687cf6377369a8aaef84510b0bf9f54c
+  root-scoped to the round's own
+  oracle root as the twenty-fourth
+  root of its series, the realistic at
+  160 cells at 0 in the ST-183
+  decomposition as corrected by
+  ST-260, the differential at 33 cells
+  at 0, the pin suite at 241 tests
+  over exactly 19 result lines with
+  screen at 13, the golden by digest
+  alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  at 1,663 bytes, the round total of
+  261 asserted in terms at ST-472, and
+  the closure gate whole on the
+  closure tree itself under resolve75c
+  in the local course at ST-474, its
+  course in two lanes as stated above,
+  with Codespaces refused account-wide
+  on billing, the base gate's counted
+  course in two launches under the
+  shared build slot, the first queued
+  behind another lane's runs for about
+  ninety-six minutes and killed by
+  exact PID past the slot's bound, the
+  second running whole under the
+  lane's own lock. Grokbot
+  coordination stands dispositioned
+  live at this settlement. The notices
+  directory was enumerated through the
+  pulled fleet-records clone at 5,382
+  files, 106 naming secondtake, and
+  the Round 75 landing
+  (20261227T031000Z-claude-seat-secondtake-1409352e)
+  and this round's claim
+  (20261227T031100Z-claude-seat-secondtake-1409352e)
+  were read whole. No Grokbot notice
+  naming secondtake stands newer than
+  the catch-up landing
+  20261226T231818Z, dispositioned at
+  ST-468 in the round just closed.
+  Pull request 116 stands open at head
+  26a282c6e8b8f33334a67be1653d23e5e531c92d
+  on base
+  09f3239af36d702576209d7256cbe7256123dbf4,
+  updated 2026-12-26T23:02:14Z, its
+  title docs: rustdoc comments,
+  examples guide, and docs index at 54
+  chars, nine commits, nine files
+  (rustdoc comments in seven source
+  files, examples/README.md, and
+  docs/README.md) at +120/-9, standing
+  AMBER on the publish dry-run that
+  fails on main as well. It stands on
+  Main's route, and this round acts on
+  none of it. ST-55(a) stands carried
+  open by name, untouched, its
+  disposition routed as it has stood
+  since the fifty-second round's
+  repair record.
+- ST-476. The seventy-sixth round
+  opens on main
+  1409352e1158fd8d1e73321ddc3a803ded06055c,
+  verified whole before anything was
+  built. The base is the seventy-fifth
+  round's merge, the single parent
+  fe0f08f6f155f41215ac2ebf794ef2c9d3d229db
+  behind it, on tree
+  9233b60808aee160a35792e47a7ed72309ef8a52
+  with 84 blobs, CONTRACT.md at blob
+  c2bfc07a3748fbee2f9781b2e0883cd7aa8a47c4
+  and 1,343,171 bytes, the Status
+  range reading ST-1 to ST-473 with
+  ST-474 standing outside as the
+  post-closure record, the fuller
+  census standing at ST-475. The
+  branch refine/st-round76 was created
+  server-side at that base and read
+  back at it before any item was
+  pushed. This lane is the round's
+  second seating. A first seating of
+  the lane died in a daemon restart
+  before banking anything, and this
+  seating verified that live at its
+  own hand before building: the first
+  seating's scratch stood empty of
+  round state, no refine/st-round76
+  branch stood, and no round pull
+  request stood open, the only open
+  pull request on the repository
+  standing as the Grokbot pull request
+  116 dispositioned at ST-475. The
+  coordination notices were read first
+  and whole. The notices directory was
+  enumerated through the pulled
+  fleet-records clone at 5,382 files,
+  106 naming secondtake, and the Round
+  75 landing and this round's claim
+  were read whole, with the Grokbot
+  coordination dispositioned at
+  ST-475: no notice claims this
+  round's surface beyond the owner's
+  own claim, the Grokbot side claiming
+  the pull request 116 docs surfaces
+  only, and no notice flags this
+  lane's assembled gate inputs. The
+  pinned flighttape tree stands
+  verified at the opening by its own
+  hand. The commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  resolves to tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e
+  at exactly 50 blobs, and the false
+  form 74a83298cfd9 answers no object.
+  The round's staging stands verified
+  blob for blob and mode for mode
+  against the merged base and the pin.
+  The base worktree took 84 of 84
+  blobs on first attempts, the
+  pristine gate tree 84 of 84, the
+  oracle tree 35 of 35 against tree
+  b1ea368b770c7731bcc84af71ce138ff02411049,
+  and the pin tree 50 of 50, each at
+  exactly its blob count in write
+  attempts, the pin tree's count
+  standing on its second extraction
+  attempt after its first died on a
+  credential surrogate timeout with
+  nine files landed and no figure
+  taken from it, disclosed in the
+  attempts ledger. The storefront
+  opening read was taken live at this
+  lane's hand in the base tree's own
+  blobs. Item 3 passes outright, the
+  canonical description byte-identical
+  at 225 chars at the repository
+  description read through the API,
+  the README lede, and the Cargo.toml
+  description. Item 8 stands NOT
+  PASSING by name, the repository
+  homepage standing null on the live
+  read with the topics at ai-agents
+  and rust. Item 9 stands NOT PASSING
+  by name, no release and no tag
+  standing, each read live at count
+  zero at this opening. Item 7 states
+  the LICENSE and CONTRIBUTING.md
+  files present with no conduct file
+  standing anywhere in the tree. The
+  README stands at 12,119 bytes with
+  no rounds sentence standing in it,
+  the storefront draft absent, and
+  book/src/introduction.md at 5,488
+  bytes with no rounds sentence
+  standing in it, and this round
+  writes no rounds sentence into any
+  public text. The lane's /dev/full
+  stands as the genuine character
+  device (major 1, minor 7) in this
+  lane's own process trees, a write to
+  it refused at this lane's own probe
+  with No space left on device, and
+  the name stands only in the
+  contract's record prose at 42
+  occurrences counted mechanically at
+  this hand, no cell in the harness,
+  the oracle tree, the staged trees,
+  or the port's sources referencing
+  it, verified by scan. ST-55(a)
+  stands carried open by name,
+  untouched, its disposition routed as
+  it has stood since the fifty-second
+  round's repair record.
+- ST-477. The base gate ran on the
+  pristine fresh API extraction of the
+  seventy-fifth round's landed tree,
+  the gate tree standing at
+  secondtake-r76base with 84 of 84
+  blobs against tree
+  9233b60808aee160a35792e47a7ed72309ef8a52's
+  manifest, under the family's
+  interpreter of record (this box's
+  CPython 3.12.3) and rustc 1.91.1.
+  Codespaces stands refused
+  account-wide on billing (HTTP 402),
+  established fleet-wide since
+  2026-12-01 and stated from the
+  record this round at the owner's
+  instruction, no fresh attempts
+  burned. The whole gate therefore ran
+  here, the course the programme's
+  gates ran before Codespaces stood
+  adopted. The counted course ran in
+  one launch. The launch queued on the
+  shared build slot from
+  2026-12-27T12:51Z behind another
+  lane's runs for about twenty minutes
+  and acquired it at
+  2026-12-27T13:11:11Z, running whole
+  from there and completing at
+  2026-12-27T13:44:20Z, every segment
+  at exit 0 on its first launch in
+  that launch. The codepoint scan
+  stands clean (U+2014 at 0, U+2013 at
+  0), the format check clean, and
+  clippy clean. The cargo suite stands
+  at 41 tests (2 in the library
+  target, 0 in the binary target, 22
+  in the compare suite, 17 in the
+  judge suite, 0 in the doc tests).
+  The release build's closing pair
+  stands equal, the fresh build and
+  the banked binary each at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes.
+- ST-478. The pin suite and the golden
+  ran on the pinned flighttape tree
+  (commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e,
+  tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e),
+  extracted fresh through the API at
+  50 of 50 blobs. Both segments ran
+  whole on the base gate's launch,
+  each on its first attempt in that
+  launch. The suite stands at 241
+  tests over exactly 19 result lines
+  with 0 failures, the screen target
+  at 13 among them. The golden stands
+  proven by digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  verify exit 0, the tape
+  byte-identical to the oracle fixture
+  tape.
+- ST-479. The verification family ran
+  whole on the base gate's launch,
+  each leg on its first attempt in
+  that launch. The battery stands at
+  34 cells with 0 problems on the
+  fresh build and at 34 cells with 0
+  problems on the banked binary, the
+  count standing as 19 judgment cells
+  and 15 resolver cells per ST-174,
+  the floor mechanism probed exact
+  (0.6 judged tune, 0.600001 judged
+  revert, 0.599999 abstained with the
+  floor named in its reason). The
+  chain-split stderr digest stands
+  computed at this round's own oracle
+  root, the method validated first by
+  reproducing the seventy-fifth
+  round's digest exactly at its root
+  and the seventy-fourth round's
+  digest exactly at its root before
+  the move (stderr 1,084 bytes at
+  SHA-256
+  c3dd8303f907bf44603715a90854b739ce9ab71391c7315fa0f619493f159d21
+  in both battery runs of this round's
+  computation), and the digest is
+  stated root-scoped as the
+  twenty-fifth root of the series, the
+  same digest the battery's own C992
+  cell records in its class prefix at
+  this root. The realistic suite
+  stands at 160 steps with 0 problems
+  in the ST-183 decomposition as
+  corrected by ST-260 (60 keep, 34
+  revert, 22 tune, 32 abstain over 148
+  compare events; 40 judged, 20
+  abstained, 88 not consulted; 148
+  compare events and 12 refusal steps
+  making the 160). The differential
+  suite stands at 33 cases with 0
+  problems. The round total stands at
+  261 in terms (34 + 34 + 160 + 33),
+  asserted in terms and not as a bare
+  figure.
+- ST-480. The round closes at
+  CONTRACT.md standing at 1,363,290
+  bytes in the closure head, the
+  closure gate standing charged to run
+  whole on the closure tree itself
+  under the resolver resolve76c
+  asserting the head and tree it
+  resolves, its outcome standing in
+  the post-closure record at ST-481.
+- ST-481. Post-closure record for
+  Round 76, standing outside the
+  round's Status range. The closure
+  head stands at
+  66e963fe0ea4fc0cb07b089e360f9944d8783e9e
+  on tree
+  001e96750e285513f7720306901c1ef73955306e,
+  the contract standing at 1,363,290
+  bytes there, the figure ST-480
+  carries. The closure gate ran whole
+  on the closure tree itself at a
+  fresh API extraction (84 of 84 blobs
+  against the closure tree's manifest)
+  and stands clean (the codepoint scan
+  clean, the format check clean,
+  clippy clean, the cargo suite at 41
+  tests as 2 + 0 + 22 + 17 + 0, the
+  closing pair equal at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac,
+  the battery at 34 cells with 0
+  disagreements on each build, the
+  realistic at 160 steps with 0
+  disagreements, the differential at
+  33 cases with 0 disagreements, the
+  pin suite at 241 tests over exactly
+  19 result lines, and the golden by
+  digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3).
+  The gate's course ran in one launch
+  under the shared build slot, running
+  from 2026-12-27T13:52:21Z to
+  2026-12-27T14:24:08Z, every segment
+  at exit 0 on its first launch in
+  that launch. The whole-span digest
+  stands in the form ST-436 settled,
+  the SHA-256 of the complete closure
+  contract (1,363,290 bytes, the whole
+  span of the contract at the closure
+  head) standing at
+  0544f9e41e579e427ab9eccc005f2a697f57732d393c4becac1fd1e520fac065.
