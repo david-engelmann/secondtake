@@ -37173,3 +37173,47 @@ ST-61. The CodeRabbit disposition
   contract at the closure head)
   standing at
   73dca7d6758ad452daa07472f1141a93bada9d5e37b2a0be00ae4e5723240e50.
+- ST-467. Repair record for Round 74,
+  standing outside the round's Status
+  range, appended on the bot's one
+  finding in its formal review of this
+  round's pull request (a Minor,
+  correct the base Status range, at
+  the ST-461 lines). The finding
+  stands sustained in substance.
+  ST-461 states the base with the
+  Status range reading ST-1 to ST-459
+  with ST-459 standing outside as the
+  post-closure record, naming ST-459
+  as the range's endpoint in the same
+  sentence that places it outside the
+  range. The range's endpoint in the
+  contract's own settled voice is
+  ST-458: ST-458 records that Round 73
+  closes with the Status range reading
+  ST-1 to ST-458, and ST-460 repeats
+  that value, recording that the last
+  range statement in an item's own
+  voice reads ST-1 to ST-458, standing
+  in ST-458 itself. ST-459 stands
+  outside that range as the
+  seventy-third round's post-closure
+  record, as ST-459 itself states at
+  its opening. The same loose
+  construction stands unrewritten in
+  ST-454 for the seventy-second
+  round's range; the correction here
+  governs this round's opening
+  statement alone. ST-461 stands
+  unrewritten, and its base census in
+  every other particular stands as
+  stated. The finding stands raised as
+  a Minor under Functional Correctness
+  in the bot's formal review
+  6518792952 (COMMENTED) on this
+  round's pull request 135, its
+  finding carried in the review's own
+  body with no inline comment standing
+  on the review-comments endpoint, and
+  stands FIXED by this record in the
+  standing course.
