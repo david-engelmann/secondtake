@@ -37855,3 +37855,79 @@ ST-61. The CodeRabbit disposition
   asserting the head and tree it
   resolves, its outcome standing in
   the post-closure record at ST-474.
+- ST-474. Post-closure record for
+  Round 75, standing outside the
+  round's Status range. The closure
+  head stands at
+  7a5e37653fe2a4f81cdeb44660aa46d3dc48c99d
+  on tree
+  009c16738433519b88a8466c33d2e6e7844899a9,
+  the contract standing at 1,340,452
+  bytes there, the figure ST-473
+  carries. The closure gate ran whole
+  on the closure tree itself at a
+  fresh API extraction (84 of 84 blobs
+  against the closure tree's manifest)
+  and stands clean (the codepoint scan
+  clean, the format check clean,
+  clippy clean, the cargo suite at 41
+  tests as 2 + 0 + 22 + 17 + 0, the
+  closing pair equal at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac,
+  the battery at 34 cells with 0
+  disagreements on each build, the
+  realistic at 160 steps with 0
+  disagreements, the differential at
+  33 cases with 0 disagreements, the
+  pin suite at 241 tests over exactly
+  19 result lines, and the golden by
+  digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3).
+  The gate's course ran in two lanes.
+  The first build lane ran the gate's
+  segments from the codepoint scan
+  through the differential whole on
+  its first launch under the shared
+  build slot, every segment at exit 0,
+  and the pin suite's first launch
+  began at 2026-12-27T07:42:19Z; that
+  lane then died on a database write
+  admission timeout mid pin suite, no
+  exit line standing for that launch
+  and no test result flushed by it,
+  the golden unlaunched, and the round
+  stood handed back at the pin suite.
+  The completion seating verified the
+  standing chain whole at its own hand
+  (prefix law whole, the trailer
+  exactly once in each round commit,
+  the whole-span digest reproduced at
+  the figure below), re-verified the
+  closure tree's extraction whole at
+  its own hand (84 of 84 blobs
+  matching on content by recomputed
+  git blob ids and on mode, no extras
+  on disk) before running anything on
+  it, launched the completion under
+  the shared build slot at 08:02Z,
+  and, the queue standing behind
+  another lane's runs for about
+  thirty-six minutes, killed its own
+  queued wrapper by exact PID and
+  relaunched the completion under this
+  lane's own lock on the standing
+  precedent form this round itself
+  used for the base gate, disclosed
+  here and in the attempts ledger. The
+  completion ran from
+  2026-12-27T08:38:38Z to 08:39:42Z,
+  the pin suite at exit 0 on its
+  completing run and the golden
+  standing OK on its first attempt.
+  The whole-span digest stands in the
+  form ST-436 settled, the SHA-256 of
+  the complete closure contract
+  (1,340,452 bytes, the whole span of
+  the contract at the closure head)
+  standing at
+  e3c85a891ef0f0717c70fdecb8916c7f00d3403270ae29216721aeb5f638b9b9.
