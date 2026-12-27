@@ -38488,3 +38488,12 @@ ST-61. The CodeRabbit disposition
   261 in terms (34 + 34 + 160 + 33),
   asserted in terms and not as a bare
   figure.
+- ST-480. The round closes at
+  CONTRACT.md standing at 1,363,290
+  bytes in the closure head, the
+  closure gate standing charged to run
+  whole on the closure tree itself
+  under the resolver resolve76c
+  asserting the head and tree it
+  resolves, its outcome standing in
+  the post-closure record at ST-481.
