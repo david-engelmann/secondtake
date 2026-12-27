@@ -38271,3 +38271,116 @@ ST-61. The CodeRabbit disposition
   disposition routed as it has stood
   since the fifty-second round's
   repair record.
+- ST-476. The seventy-sixth round
+  opens on main
+  1409352e1158fd8d1e73321ddc3a803ded06055c,
+  verified whole before anything was
+  built. The base is the seventy-fifth
+  round's merge, the single parent
+  fe0f08f6f155f41215ac2ebf794ef2c9d3d229db
+  behind it, on tree
+  9233b60808aee160a35792e47a7ed72309ef8a52
+  with 84 blobs, CONTRACT.md at blob
+  c2bfc07a3748fbee2f9781b2e0883cd7aa8a47c4
+  and 1,343,171 bytes, the Status
+  range reading ST-1 to ST-473 with
+  ST-474 standing outside as the
+  post-closure record, the fuller
+  census standing at ST-475. The
+  branch refine/st-round76 was created
+  server-side at that base and read
+  back at it before any item was
+  pushed. This lane is the round's
+  second seating. A first seating of
+  the lane died in a daemon restart
+  before banking anything, and this
+  seating verified that live at its
+  own hand before building: the first
+  seating's scratch stood empty of
+  round state, no refine/st-round76
+  branch stood, and no round pull
+  request stood open, the only open
+  pull request on the repository
+  standing as the Grokbot pull request
+  116 dispositioned at ST-475. The
+  coordination notices were read first
+  and whole. The notices directory was
+  enumerated through the pulled
+  fleet-records clone at 5,382 files,
+  106 naming secondtake, and the Round
+  75 landing and this round's claim
+  were read whole, with the Grokbot
+  coordination dispositioned at
+  ST-475: no notice claims this
+  round's surface beyond the owner's
+  own claim, the Grokbot side claiming
+  the pull request 116 docs surfaces
+  only, and no notice flags this
+  lane's assembled gate inputs. The
+  pinned flighttape tree stands
+  verified at the opening by its own
+  hand. The commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  resolves to tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e
+  at exactly 50 blobs, and the false
+  form 74a83298cfd9 answers no object.
+  The round's staging stands verified
+  blob for blob and mode for mode
+  against the merged base and the pin.
+  The base worktree took 84 of 84
+  blobs on first attempts, the
+  pristine gate tree 84 of 84, the
+  oracle tree 35 of 35 against tree
+  b1ea368b770c7731bcc84af71ce138ff02411049,
+  and the pin tree 50 of 50, each at
+  exactly its blob count in write
+  attempts, the pin tree's count
+  standing on its second extraction
+  attempt after its first died on a
+  credential surrogate timeout with
+  nine files landed and no figure
+  taken from it, disclosed in the
+  attempts ledger. The storefront
+  opening read was taken live at this
+  lane's hand in the base tree's own
+  blobs. Item 3 passes outright, the
+  canonical description byte-identical
+  at 225 chars at the repository
+  description read through the API,
+  the README lede, and the Cargo.toml
+  description. Item 8 stands NOT
+  PASSING by name, the repository
+  homepage standing null on the live
+  read with the topics at ai-agents
+  and rust. Item 9 stands NOT PASSING
+  by name, no release and no tag
+  standing, each read live at count
+  zero at this opening. Item 7 states
+  the LICENSE and CONTRIBUTING.md
+  files present with no conduct file
+  standing anywhere in the tree. The
+  README stands at 12,119 bytes with
+  no rounds sentence standing in it,
+  the storefront draft absent, and
+  book/src/introduction.md at 5,488
+  bytes with no rounds sentence
+  standing in it, and this round
+  writes no rounds sentence into any
+  public text. The lane's /dev/full
+  stands as the genuine character
+  device (major 1, minor 7) in this
+  lane's own process trees, a write to
+  it refused at this lane's own probe
+  with No space left on device, and
+  the name stands only in the
+  contract's record prose at 42
+  occurrences counted mechanically at
+  this hand, no cell in the harness,
+  the oracle tree, the staged trees,
+  or the port's sources referencing
+  it, verified by scan. ST-55(a)
+  stands carried open by name,
+  untouched, its disposition routed as
+  it has stood since the fifty-second
+  round's repair record.
