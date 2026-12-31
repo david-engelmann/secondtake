@@ -39820,3 +39820,72 @@ ST-61. The CodeRabbit disposition
   round's closure item itself, the
   form settled at ST-436 and carried
   since. Round 79 opens at ST-497.
+- ST-497. Repair record for Round 78,
+  standing outside the round's Status
+  range, appended on the bot's one
+  finding in its formal review of this
+  round's pull request (a Minor, the
+  last recorded Status range, at
+  ST-490's census sentence), the
+  finding sustained in substance at
+  this lane's own hand on the tracing
+  below and the original standing
+  unrewritten. ST-490's census
+  sentence reads: The last range
+  statement in an item's own voice
+  reads ST-1 to ST-473, standing in
+  ST-476 itself. That sentence carries
+  forward the figure ST-489 settled
+  for the seventy-sixth round's head,
+  where it stood true, without
+  re-resolving the census at the head
+  ST-490 settles. Traced whole in the
+  head contract, the range statements
+  in an item's own voice stand in the
+  opening items' base records, each in
+  the one construction: ST-476 records
+  the seventy-sixth round's base with
+  the Status range reading ST-1 to
+  ST-473 and ST-474 standing outside
+  as the post-closure record, and
+  ST-483 records the seventy-seventh
+  round's base in the identical
+  construction with the Status range
+  reading ST-1 to ST-480 and ST-481
+  standing outside as the post-closure
+  record. ST-489's correction resolved
+  the seventy-sixth round's census to
+  ST-476's statement expressly as the
+  last range statement in an item's
+  own voice standing at the
+  seventy-sixth round's head; at the
+  seventy-seventh round's head, which
+  is the head ST-490 settles, the last
+  range statement in an item's own
+  voice reads ST-1 to ST-480, standing
+  in ST-483 itself. The census
+  sentences of ST-475 and ST-482, and
+  ST-489's own correction account with
+  its quotations of them, stand in the
+  census construction and are not
+  range statements in an item's own
+  voice, as ST-489's tracing
+  established for the earlier head.
+  ST-490 stands unrewritten, and its
+  census in every other particular
+  stands as stated. This record stands
+  at ST-497, the number the
+  seventy-ninth round would have
+  opened at by the standing sequence,
+  and restates the pointer in the
+  standing form: Round 79 opens at
+  ST-498. The finding stands raised as
+  a Minor under Functional Correctness
+  in the bot's formal review
+  6575084865 (COMMENTED) on this
+  round's pull request 144, its
+  finding carried in the review's one
+  inline comment 5109952561 at
+  contract lines 39433-39435, and
+  stands FIXED by this record in the
+  standing course.
