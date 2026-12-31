@@ -39103,3 +39103,94 @@ ST-61. The CodeRabbit disposition
   span of the contract at the closure
   head) standing at
   fb365268ec154cd2a9b4f98371d68855efab9602622319a9d7093d02fb4548cc.
+- ST-489. Repair record for Round 77,
+  standing outside the round's Status
+  range, appended on the bot's one
+  finding in its formal review of this
+  round's pull request (a Minor, the
+  historical status range, at ST-482's
+  census sentence), sustained in
+  substance by the round's spec
+  fidelity axis at its F-1 against the
+  build lane's not-upheld disposition
+  of it. The finding stands sustained
+  in substance. ST-482 records the
+  census of the base contract in these
+  words: the last range statement in
+  an item's own voice reads ST-1 to
+  ST-474, standing in ST-475 itself.
+  No range statement reading ST-1 to
+  ST-474 stands anywhere in the
+  contract; ST-475's only ST-474
+  figure is its headings endpoint, its
+  headings covering every item ST-1 to
+  ST-474. The census line's settled
+  convention, traced over every range
+  statement and every settlement
+  census sentence in the contract,
+  resolves at every instance to the
+  last standing range statement in an
+  item's own voice: ST-414 reads ST-1
+  to ST-411 standing in ST-412 itself,
+  ST-421 reads ST-1 to ST-419 standing
+  in ST-420 itself, ST-429 reads ST-1
+  to ST-426 standing in ST-426 itself,
+  ST-438 reads ST-1 to ST-434 standing
+  in ST-434 itself, ST-445 reads ST-1
+  to ST-443 standing in ST-443 itself,
+  ST-453 reads ST-1 to ST-450 standing
+  in ST-450 itself, ST-460 reads ST-1
+  to ST-458 standing in ST-458 itself
+  with its own headings figure
+  standing at ST-1 to ST-459 in the
+  same item, and ST-468 reads ST-1 to
+  ST-458 standing in ST-458 itself
+  with its own headings figure at ST-1
+  to ST-467 in the same item and
+  ST-461's statement of ST-1 to ST-459
+  recorded there as standing corrected
+  by ST-467; the headings figure stood
+  available at both settlements and
+  was taken at neither. The last range
+  statement in an item's own voice
+  standing at the seventy-sixth
+  round's head reads ST-1 to ST-473,
+  standing in ST-476 itself, which
+  records the base with the Status
+  range reading ST-1 to ST-473 and
+  ST-474 standing outside as the
+  post-closure record. The bot's
+  proposed value stands no better: no
+  range statement reading ST-1 to
+  ST-467 stands anywhere in the
+  contract, ST-467 being ST-468's
+  headings endpoint alone. The
+  headings-tracking construction
+  entered the census line at ST-475,
+  whose sentence reads ST-1 to ST-467
+  standing in ST-468 itself on the
+  same unsupported ground; that
+  sentence stands on main as the
+  seventy-sixth round landed it and
+  stands unrewritten, recorded here as
+  the construction's entry, as ST-467
+  recorded the like loose construction
+  at ST-454 standing unrewritten.
+  ST-482 stands unrewritten, and its
+  census in every other particular
+  stands as stated. This record stands
+  at ST-489, the number the
+  seventy-eighth round would have
+  opened at by the standing sequence,
+  and restates the pointer in the
+  standing form: Round 78 opens at
+  ST-490. The finding stands raised as
+  a Minor under Functional Correctness
+  in the bot's formal review
+  6525089657 (COMMENTED) on this
+  round's pull request 142, its
+  finding carried in the review's own
+  body with no inline comment standing
+  on the review-comments endpoint, and
+  stands FIXED by this record in the
+  standing course.
