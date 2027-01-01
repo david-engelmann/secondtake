@@ -40435,3 +40435,22 @@ ST-61. The CodeRabbit disposition
   the battery's cells record them, the
   family's full account standing at
   ST-502.
+- ST-501. The pin suite and the golden
+  ran on the pinned flighttape tree
+  (commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e,
+  tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e),
+  extracted fresh through the API at
+  50 of 50 blobs. Both segments ran
+  whole on the base gate's launch,
+  each on its first attempt in that
+  launch. The suite stands at 241
+  tests over exactly 19 result lines
+  with 0 failures, the screen target
+  at 13 among them. The golden stands
+  proven by digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  verify exit 0, the tape
+  byte-identical to the oracle fixture
+  tape.
