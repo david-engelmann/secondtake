@@ -41119,3 +41119,15 @@ ST-61. The CodeRabbit disposition
   261 in terms (34 + 34 + 160 + 33),
   asserted in terms and not as a bare
   figure.
+- ST-510. The round closes at
+  CONTRACT.md standing at 1,456,780
+  bytes in the closure head, the
+  closure gate standing charged to run
+  on the closure tree itself, the
+  round's items ST-505 to ST-509
+  standing banked and every gate
+  figure standing as the items record.
+  ST-55(a) stands carried open by
+  name, untouched, its disposition
+  routed as it has stood since the
+  fifty-second round's repair record.
