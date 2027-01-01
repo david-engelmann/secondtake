@@ -41005,3 +41005,55 @@ ST-61. The CodeRabbit disposition
   by name, untouched, its disposition
   routed as it has stood since the
   fifty-second round's repair record.
+- ST-507. The base gate ran on the
+  pristine fresh API extraction of the
+  seventy-ninth round's landed tree,
+  the gate tree standing at
+  secondtake-r80base with 84 of 84
+  blobs against tree
+  d6fc4c46763013508cd1b96808a69ff61d221dfd's
+  manifest, under the family's
+  interpreter of record (this box's
+  CPython 3.12.3) and rustc 1.91.1.
+  Codespaces stands refused
+  account-wide on billing (HTTP 402),
+  established fleet-wide since
+  2026-12-01 and stated from the
+  record this round at the owner's
+  instruction, no fresh attempts
+  burned. The whole gate therefore ran
+  here, the course the programme's
+  gates ran before Codespaces stood
+  adopted. The counted course ran in
+  one launch under flock on the shared
+  build slot, the slot acquired at
+  once at 2027-01-01T05:25:39Z and the
+  gate completing at
+  2027-01-01T05:29:10Z, every segment
+  at exit 0 on its first launch in
+  that launch. The codepoint scan
+  stands clean (U+2014 at 0, U+2013 at
+  0), the format check clean, and
+  clippy clean. The cargo suite stands
+  at 41 tests (2 in the library
+  target, 0 in the binary target, 22
+  in the compare suite, 17 in the
+  judge suite, 0 in the doc tests).
+  The release build's closing pair
+  stands equal, the fresh build and
+  the banked binary each at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes. The judgment law
+  stands verified in the battery's
+  cells on both builds in the same
+  launch, the contested band only, the
+  floor mechanism of ST-106 as
+  qualified by ST-110 with the 0.6
+  floor inclusive and probed exact,
+  the resolver's one shared walk
+  standing as ST-57 records it, the
+  chain split at 991/992 and the
+  re-meetings at 4096/4097 standing as
+  the battery's cells record them, the
+  family's full account standing at
+  ST-509.
