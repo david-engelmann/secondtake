@@ -43174,3 +43174,55 @@ ST-61. The CodeRabbit disposition
   name, untouched, its disposition
   routed as it has stood since the
   fifty-second round's repair record.
+- ST-532. Post-closure record for
+  Round 83, standing outside the
+  round's Status range. The closure
+  head stands at
+  d4d2bec8c77830f7088c3a922fd66be7b99378fb
+  on tree
+  b8377c5ea979a3ffac49ae60bda2d7466b3b4d18,
+  resolve83c.py executed against those
+  exact identifiers before the closure
+  gate ran, and the closure gate ran
+  whole on the closure tree itself in
+  the local course in one counted
+  launch under this lane's own lock on
+  the standing precedent form,
+  Codespaces standing refused
+  account-wide on billing, every
+  segment at exit 0 on its first
+  launch in that launch: the codepoint
+  scan clean (U+2014 at 0, U+2013 at
+  0), the format check clean, clippy
+  clean, cargo at 41 tests in the
+  standing decomposition, the closing
+  pair equal at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes, the battery at 34
+  cells with 0 problems on the closure
+  build and at 34 cells with 0
+  problems on the banked binary, the
+  realistic at 160 steps with 0
+  problems in the standing
+  decomposition, the differential at
+  33 cases with 0 problems, the pin
+  suite at 241 tests over exactly 19
+  result lines with screen at 13, and
+  the golden by digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  at 1,663 bytes. The closure item's
+  stated figure of 1,529,710 bytes was
+  solved by the standing placeholder
+  method, a draft carrying 9,999,999
+  solved at identical digit width and
+  asserted before the item was
+  appended, and the figure is
+  disclosed here so the record shows
+  its own construction. The whole-span
+  closure digest stands at SHA-256
+  8b0a68ecfbac518b3cffa9ec5979240753101cb647ec0ec8be6b3825cb49342d
+  over the complete closure contract
+  of 1,529,710 bytes including this
+  round's closure item itself, the
+  form settled at ST-436 and carried
+  since. Round 84 opens at ST-533.
