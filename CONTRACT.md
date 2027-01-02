@@ -44567,3 +44567,92 @@ ST-61. The CodeRabbit disposition
   name, untouched, its disposition
   routed as it has stood since the
   fifty-second round's repair record.
+- ST-546. Post-closure record of the
+  eighty-fifth round, standing outside
+  the Status range. The closure head
+  stands at
+  80742f4d0dcb20b42c0c0aee0c3291d4895aea7c
+  on tree
+  1ac0f8a121f29054e9681fb6c6cf235df6e359b7,
+  and the closure gate ran whole on
+  the closure tree itself, extracted
+  fresh through the API at 84 of 84
+  blobs, the resolver resolve85c.py
+  executed clean against those exact
+  identifiers before the gate ran and
+  the extracted closure contract
+  standing byte-identical to the
+  pushed closure contract. The gate's
+  course stands stated truly: its
+  first launch waited on the shared
+  build slot under a bounded wait of
+  five minutes without acquiring it,
+  the wait expiring with the gate
+  unrun, and the gate then ran whole
+  in one counted launch under the
+  lane's own lock on the standing
+  precedent form, every segment at
+  exit 0 on its first attempt. The
+  closure gate's figures stand as
+  follows: the codepoint scan clean,
+  the format check clean, clippy
+  clean, cargo at 41 tests (2 library,
+  0 binary, 22 compare, 17 judge, 0
+  doc), the closing pair equal at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes, the battery at 34
+  cells and 0 problems on both builds,
+  the realistic at 160 steps and 0
+  problems, the differential at 33
+  cases and 0 problems, the pin suite
+  at 241 tests over exactly 19 result
+  lines with 0 failures, and the
+  golden proven by digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  with verify exit 0 and the tape
+  byte-identical to the oracle fixture
+  tape. The closure push's course
+  stands stated truly: the solver's
+  write of the solved closure item to
+  the worktree contract was refused
+  silently under this box's write
+  fault, the solver printing its
+  success from its in-memory figure,
+  and the push that followed carried
+  the unchanged contract as a commit
+  whose tree stood identical to its
+  parent's; a second push of the
+  unchanged contract followed from the
+  same cause after a hand-built span
+  failed its own size assertion before
+  any write; the lane reset its own
+  branch ref back to ST-544's head
+  after each, before any pull request
+  stood and before any state was taken
+  from either commit, re-appended the
+  item through the append script with
+  the appended file verified on disk
+  at the solved size and blob before
+  the push, and the closure head
+  recorded above stands as the round's
+  single closure commit, the two reset
+  commits standing unreachable from
+  the branch, the course disclosed in
+  this lane's attempts ledger. The
+  closure figure stands disclosed in
+  its construction: the closure item
+  was drafted carrying the placeholder
+  figure 9,999,999, the solver
+  replaced it with the true total of
+  1,579,576 bytes at identical digit
+  width, and the construction asserted
+  the equality of the wrapped lengths
+  before the item was appended, the
+  figure in the final tree standing as
+  the true size of the closure head's
+  contract. The whole-span closure
+  digest stands at SHA-256
+  483c6e3ef20d1616ffa8274fd01a1f2e5788282798ce68b7f0b952d659f8c62c
+  over the complete closure contract
+  of 1,579,576 bytes including ST-545
+  itself. Round 86 opens at ST-547.
