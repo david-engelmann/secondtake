@@ -44479,3 +44479,25 @@ ST-61. The CodeRabbit disposition
   copied from the eighty-fourth
   round's gate stands at the same
   digest and size.
+- ST-543. The pin suite and the golden
+  ran whole against the pinned
+  flighttape tree at
+  afd4d7d13520411e003762548fc79082a1b9cf6e,
+  extracted fresh through the API and
+  verified at 50 of 50 blobs as ST-541
+  records, in the same base gate
+  course as ST-542. The pin suite
+  stands at 241 tests over exactly 19
+  result lines with 0 failures, screen
+  standing at 13 of them. The golden
+  stands proven by digest alone. The
+  flighttape binary built from the
+  pinned tree converts the oracle
+  fixture tape, the convert exiting 0,
+  the converted tape standing at 1,663
+  bytes and byte-identical to the
+  oracle fixture tape, its digest
+  standing at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  and the verify command exiting 0
+  against it.
