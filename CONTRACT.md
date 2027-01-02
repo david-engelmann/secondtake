@@ -43754,3 +43754,46 @@ ST-61. The CodeRabbit disposition
   by name, untouched, its disposition
   routed as it has stood since the
   fifty-second round's repair record.
+- ST-535. The base gate ran whole on
+  the pristine extraction of the
+  landed tree at
+  ~/workspace/secondtake-r84base,
+  extracted fresh through the API and
+  verified blob for blob and mode for
+  mode against the merged base as
+  ST-534 records, and the gate ran in
+  the local course. Its first launch
+  acquired the shared build slot at
+  the launch and the gate ran whole in
+  one counted launch under it, every
+  segment at exit 0 on its first
+  attempt, the slot course stated
+  truly in place of the eighty-third
+  round's, whose first launch waited
+  out a bounded five minutes
+  unacquired before its counted
+  launches under its lane's own lock.
+  Codespaces stands refused
+  account-wide on billing (HTTP 402),
+  stated from the record with no fresh
+  attempts burned. The gate ran under
+  this box's CPython 3.12.3 and rustc
+  1.91.1. The codepoint scan stands
+  clean, U+2014 at 0 and U+2013 at 0
+  with the planted control counted
+  first. The format check stands
+  clean, and clippy stands clean under
+  -D warnings. The cargo suite stands
+  at 41 tests, 2 library, 0 binary, 22
+  compare, 17 judge, and 0 doc, every
+  test passing, and the tree under
+  test is the landed base whole,
+  CONTRACT.md included at the merged
+  bytes. The closing pair stands
+  equal. The fresh release build of
+  the secondtake binary stands at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes, and the banked binary
+  copied from the eighty-third round's
+  gate stands at the same digest and
+  size.
