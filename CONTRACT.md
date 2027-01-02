@@ -43885,3 +43885,66 @@ ST-61. The CodeRabbit disposition
   name, untouched, its disposition
   routed as it has stood since the
   fifty-second round's repair record.
+- ST-539. Post-closure record of the
+  eighty-fourth round, standing
+  outside the Status range. The
+  closure head stands at
+  fc315bc90da75661e21a6b448c576c9c8058c783
+  on tree
+  427159e1df956733f72d5768470f5716c756040e,
+  and the closure gate ran whole on
+  the closure tree itself, extracted
+  fresh through the API at 84 of 84
+  blobs on first attempts, the
+  resolver resolve84c.py executed
+  clean against those exact
+  identifiers before the gate ran and
+  the extracted closure contract
+  standing byte-identical to the
+  pushed closure contract. The gate's
+  course stands stated truly: its
+  first launch waited on the shared
+  build slot under a bounded wait of
+  five minutes without acquiring it,
+  the wait expiring with the gate
+  unrun, and the gate then ran whole
+  in one counted launch under the
+  lane's own lock on the standing
+  precedent form, every segment at
+  exit 0 on its first attempt. The
+  closure gate's figures stand as
+  follows: the codepoint scan clean,
+  the format check clean, clippy
+  clean, cargo at 41 tests (2 library,
+  0 binary, 22 compare, 17 judge, 0
+  doc), the closing pair equal at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes, the battery at 34
+  cells and 0 problems on both builds,
+  the realistic at 160 steps and 0
+  problems, the differential at 33
+  cases and 0 problems, the pin suite
+  at 241 tests over exactly 19 result
+  lines with 0 failures, and the
+  golden proven by digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  with verify exit 0 and the tape
+  byte-identical to the oracle fixture
+  tape. The closure figure stands
+  disclosed in its construction: the
+  closure item was drafted carrying
+  the placeholder figure 9,999,999,
+  the solver replaced it with the true
+  total of 1,555,144 bytes at
+  identical digit width, and the
+  construction asserted the equality
+  of the wrapped lengths before the
+  item was appended, the figure in the
+  final tree standing as the true size
+  of the closure head's contract. The
+  whole-span closure digest stands at
+  SHA-256
+  f7c46ad78d1659875b2e9aab2aabc3ced72c9c9c3df68ce8295d387cc07077c5
+  over the complete closure contract
+  of 1,555,144 bytes including ST-538
+  itself. Round 85 opens at ST-540.
