@@ -43819,3 +43819,57 @@ ST-61. The CodeRabbit disposition
   cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
   and the verify command exiting 0
   against it.
+- ST-537. The verification family ran
+  whole against the landed base in the
+  same base gate launch as ST-535. The
+  battery stands at 34 cells and 0
+  problems on the fresh build, and at
+  34 cells and 0 problems on the
+  banked binary, the judgment cells
+  and the resolver cells agreeing
+  across the two builds. The 0.6 floor
+  stands probed exact in the battery's
+  own cells: J06 judged tune at a
+  confidence of 0.6, J08 judged revert
+  at 0.600001, and J09 abstained at
+  0.599999 with the floor named in its
+  reason. The chain split stands at
+  991/992, the C992 cell's Python-side
+  stderr standing at 1,084 bytes with
+  SHA-256
+  34f37b2a57da216f9774b6f029d2a6c4d196b9f53cc0473b3738bb551ab4e600,
+  the digest stated root-scoped to
+  this round's own oracle root as the
+  thirty-third root of its series, the
+  method standing validated before the
+  move by reproducing the
+  eighty-second round's digest
+  b163e2c93691298cdcb592ecf4c951014868959ce007c918f8d21018ef71e6fd
+  at its own oracle root over the same
+  1,084 bytes and the eighty-third
+  round's
+  1527288768d6140922e39580af868f92b21171f71cf0d88331a9eaebd646b38e
+  at its own, each exactly the figure
+  its round carries. The re-meetings
+  stand as contracted, M4096 standing
+  at the named refusal on both arms
+  and M4097 standing split, the Python
+  arm refusing by name where the Rust
+  arm walks on. The realistic stands
+  at 160 steps and 0 problems, in the
+  decomposition ST-183 states as
+  corrected by ST-260: 60 keep, 34
+  revert, 22 tune, and 32 abstain
+  across 148 compare events, 40
+  judged, 20 abstained, and 88 not
+  consulted, the 148 compare events
+  and the 12 refusal steps summing to
+  the 160 steps the harness walks. The
+  differential stands at 33 cases and
+  0 problems. The round total stands
+  at 261 in terms, the battery's 34 on
+  the fresh build, the battery's 34 on
+  the banked binary, the realistic's
+  160, and the differential's 33,
+  asserted in terms and not as a bare
+  figure.
