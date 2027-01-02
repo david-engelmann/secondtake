@@ -44424,3 +44424,58 @@ ST-61. The CodeRabbit disposition
   by name, untouched, its disposition
   routed as it has stood since the
   fifty-second round's repair record.
+- ST-542. The base gate ran whole on
+  the pristine extraction of the
+  landed tree at
+  ~/workspace/secondtake-r85base,
+  extracted fresh through the API and
+  verified blob for blob and mode for
+  mode against the merged base as
+  ST-541 records, and the gate ran in
+  the local course. Its course stands
+  stated truly: the first launch
+  waited on the shared build slot
+  under a bounded wait of five minutes
+  without acquiring it, the slot
+  standing held by another lane's long
+  run, the wait expiring with the gate
+  unrun, and the gate then ran under
+  the lane's own lock (st85-lane.lock)
+  on the standing precedent form in
+  two counted launches, the first
+  completing the scan, the format
+  check, clippy, and the cargo suite
+  before dying in a service restart
+  wave during the release build's
+  launch, no figure taken from the
+  interrupted segment, and the second
+  completing the release build, the
+  closing pair, both battery legs, the
+  realistic, the differential, the pin
+  suite, and the golden whole, every
+  segment at exit 0 on its first
+  attempt within its launch.
+  Codespaces stands refused
+  account-wide on billing (HTTP 402),
+  stated from the record with no fresh
+  attempts burned. The gate ran under
+  this box's CPython 3.12.3 and rustc
+  1.91.1. The codepoint scan stands
+  clean, U+2014 at 0 and U+2013 at 0
+  with the planted control counted
+  first. The format check stands
+  clean, and clippy stands clean under
+  -D warnings. The cargo suite stands
+  at 41 tests, 2 library, 0 binary, 22
+  compare, 17 judge, and 0 doc, every
+  test passing, and the tree under
+  test is the landed base whole,
+  CONTRACT.md included at the merged
+  bytes. The closing pair stands
+  equal. The fresh release build of
+  the secondtake binary stands at MD5
+  7baea629954e167a9d2e1aebf2d7a5ac at
+  822,232 bytes, and the banked binary
+  copied from the eighty-fourth
+  round's gate stands at the same
+  digest and size.
