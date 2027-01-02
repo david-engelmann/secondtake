@@ -7,6 +7,8 @@ use flighttape::value::Value;
 use crate::moments::redo_moments;
 use crate::util::{int_to_i128, obj};
 
+/// How tapes are paired, as written on the comparison
+/// document.
 pub const MATCHING_RULE: &str = "tapes match by task key: the canonical form 1 digest \
 of the text of the first main-chain user message";
 
@@ -31,14 +33,25 @@ pub fn task_key(tape: &Value) -> Option<String> {
 /// own key order.
 #[derive(Clone, Debug)]
 pub struct Measures {
+    /// Input tokens plus output tokens from the run
+    /// totals, or None when either total is missing.
     pub cost: Option<i128>,
+    /// Wall duration of the tape in seconds, or None
+    /// when it cannot be measured.
     pub time_seconds: Option<f64>,
+    /// The number of redo moments in the tape.
     pub rework: i128,
+    /// True when the tape has an error tool result and
+    /// still completed.
     pub rescued: bool,
+    /// True when any tool result in the tape is marked
+    /// as an error.
     pub has_error: bool,
 }
 
 impl Measures {
+    /// The measures as a document object, with missing
+    /// cost or time written as null.
     pub fn to_value(&self) -> Value {
         obj(vec![
             (
@@ -63,6 +76,8 @@ fn totals_int(tape: &Value, key: &str) -> Option<i128> {
     }
 }
 
+/// The four measures of one valid tape, plus the
+/// error and rescue flags the document records.
 pub fn tape_measures(tape: &Value) -> Measures {
     let cost = match (
         totals_int(tape, "input_tokens"),

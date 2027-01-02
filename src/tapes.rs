@@ -22,6 +22,8 @@ use flighttape::value::{Text, Value};
 use crate::pyrepr::{repr_text, repr_value};
 use crate::util::{int_eq_usize, int_is_negative, json_text_depth, nonneg_int_cmp};
 
+/// The eight event kinds a valid tape may record, in
+/// canonical order.
 pub const EVENT_KINDS: [&str; 8] = [
     "session_start",
     "message",
@@ -33,14 +35,20 @@ pub const EVENT_KINDS: [&str; 8] = [
     "session_end",
 ];
 
+/// The four outcome statuses a valid tape may record.
 pub const OUTCOME_STATUSES: [&str; 4] = ["completed", "failed", "aborted", "unknown"];
 
 /// The outcome of reading one tape file: the tape, or
 /// the exclusion record's reason and defects.
 pub enum LoadOutcome {
+    /// The file was a readable tape.
     Tape(Value),
+    /// The file was excluded from scoring.
     Failed {
+        /// Why the tape was set aside.
         reason: String,
+        /// Format or shape defects found while reading
+        /// it, when any were collected.
         defects: Vec<String>,
     },
 }
